@@ -108,6 +108,13 @@ export function centreToResolved(c: Centre): ResolvedCentre {
     landmarks: [...c.landmarks],
     howToReach: [...c.howToReach],
     facilities: [...c.facilities],
+    /* Same trap as the metaTitle note below: declared on Centre and handled
+     * on the CMS side, but dropped here, so a licence set in locations.ts
+     * vanished on every single-centre city page -- those render CenterPage
+     * through resolveCentre(), which falls back to this function. */
+    ...(c.artRegNo ? { artRegNo: c.artRegNo } : {}),
+    ...(c.artRegHolder ? { artRegHolder: c.artRegHolder } : {}),
+    ...(c.accreditations ? { accreditations: [...c.accreditations] } : {}),
     doctors: [...c.doctors],
     treatments: [...c.treatments],
     faqs: c.faqs.map((f) => ({ q: f.q, a: f.a })),
