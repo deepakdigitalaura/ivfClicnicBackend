@@ -69,8 +69,18 @@ fi
 
 # Varnish sits in front of Node and can cache a 404 for a static chunk if a
 # request lands mid-swap (old file gone, new file not yet in place). Ban the
-# static-asset path on every deploy so it always re-fetches fresh from Node.
-echo "[apply-build] $(date): purging Varnish cache for /_next/static/*"
-varnishadm -S /etc/varnish/secret -T localhost:6082 'ban req.url ~ "^/_next/static/"' \
+# static-asset paths on every deploy so they always re-fetch fresh from Node.
+#
+# public/ is included here, not only /_next/static/. Files under public/ keep
+# their path when their contents change: replacing an image rewrites the bytes
+# behind the same URL, with no content hash in the name to break the cache.
+# On 9 December 2026 nine blog images were replaced to clear a copyright
+# problem. The origin served the new files immediately, but Varnish went on
+# serving the old ones (X-Cache: HIT, Last-Modified two days stale) long past
+# the max-age the backend advertises, because Varnish's TTL here is set
+# independently of that header. Without this ban the only ways out are the
+# Cloudways "Purge Varnish" button or waiting an unknown number of hours.
+echo "[apply-build] $(date): purging Varnish cache for static and public assets"
+varnishadm -S /etc/varnish/secret -T localhost:6082   'ban req.url ~ "^/(_next/static|blog-media|newblogmedia|assets)/"' \
   && echo "[apply-build] $(date): Varnish purge OK" \
   || echo "[apply-build] $(date): WARNING — Varnish purge failed, check varnishadm manually"

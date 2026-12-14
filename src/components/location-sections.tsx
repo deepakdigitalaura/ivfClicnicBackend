@@ -1,7 +1,7 @@
 "use client";
 import { useRef, useEffect, useState } from "react";
 import { motion, AnimatePresence, useMotionValue, useAnimationFrame, animate, wrap } from "framer-motion";
-import { Star, MapPin, Phone, Clock, Calendar, MessageCircle, Navigation, CheckCircle2, Quote, ChevronLeft, ChevronRight, Landmark, Route } from "lucide-react";
+import { Star, MapPin, Phone, Clock, Calendar, MessageCircle, Navigation, CheckCircle2, Quote, ChevronLeft, ChevronRight, Landmark, Route, ShieldCheck, BadgeCheck } from "lucide-react";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion";
 import { linkifyReview } from "@/lib/review-links";
 import { SectionHead } from "@/components/ivf-page";
@@ -782,6 +782,74 @@ export function AvailableServicesSection({
           ))}
         </Stagger>
       </div>
+    </section>
+  );
+}
+
+/* ---------- Accreditation & statutory registration ----------
+ * Shows the National ART Registry registration number required of every
+ * registered ART clinic under the ART (Regulation) Act 2021, plus any
+ * accreditation marks held. Renders nothing when no data is set, so a centre
+ * without a confirmed number never shows a placeholder.
+ * `centres` lets the city page list each of its centres in one block. */
+export type AccreditationEntry = {
+  name: string;
+  artRegNo?: string;
+  artRegHolder?: string;
+  accreditations?: string[];
+};
+
+export function AccreditationStrip({ entries, area }: { entries: AccreditationEntry[]; area: string }) {
+  const shown = entries.filter((e) => e.artRegNo || e.accreditations?.length);
+  if (!shown.length) return null;
+  const marks = Array.from(new Set(shown.flatMap((e) => e.accreditations ?? [])));
+  return (
+    <section className="container-px mx-auto max-w-[1400px] py-8 md:py-12">
+      <Reveal>
+        <div className="rounded-3xl border border-border/70 bg-card p-6 shadow-soft md:p-8">
+          <div className="flex items-center gap-3">
+            <ShieldCheck className="h-6 w-6 shrink-0 text-[color:var(--rose)]" />
+            <h2 className="text-xl font-medium text-[color:var(--plum)] md:text-2xl">
+              Accreditation &amp; registration
+            </h2>
+          </div>
+          <p className="mt-2 max-w-[70ch] text-[15px] text-muted-foreground">
+            Registered under the ART (Regulation) Act 2021 and licensed by the Chief District Health Officer.
+          </p>
+
+          <dl className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {shown.map((e) =>
+              e.artRegNo ? (
+                <div key={e.name} className="rounded-2xl border border-border/60 bg-background p-4">
+                  <dt className="text-[13px] font-medium uppercase tracking-wide text-muted-foreground">
+                    {e.name}
+                  </dt>
+                  <dd className="mt-1 text-[15px] font-semibold text-[color:var(--plum)]">
+                    ART licence no. <span className="tabular-nums">{e.artRegNo}</span>
+                  </dd>
+                  <dd className="mt-0.5 text-[13px] text-muted-foreground">
+                    Issued by CDHO{e.artRegHolder ? ` \u00b7 held by ${e.artRegHolder}` : ""}
+                  </dd>
+                </div>
+              ) : null
+            )}
+          </dl>
+
+          {marks.length ? (
+            <div className="mt-5 flex flex-wrap items-center gap-2">
+              {marks.map((m) => (
+                <span
+                  key={m}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-border/70 bg-background px-3 py-1.5 text-[13px] font-medium text-[color:var(--plum)]"
+                >
+                  <BadgeCheck className="h-4 w-4 text-[color:var(--rose)]" />
+                  {m}
+                </span>
+              ))}
+            </div>
+          ) : null}
+        </div>
+      </Reveal>
     </section>
   );
 }
