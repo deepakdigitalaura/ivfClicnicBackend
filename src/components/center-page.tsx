@@ -9,6 +9,7 @@ import { FloatingCTA, MobileBottomBar, ScrollToTop } from "@/components/conversi
 import {
   GoogleReviews, CentreGallery, ContactInfo, CentreMap,
   LocalHighlights, HowToReach, Facilities, TreatmentsOffered, AvailableServicesSection,
+  AccreditationStrip,
 } from "@/components/location-sections";
 import { ReadingCarousel } from "@/components/reading-carousel";
 import { LocalAwards, LocalPress } from "@/components/location-credibility";
@@ -231,6 +232,10 @@ export function CenterPage({ centre, stats }: { centre: Centre | ResolvedCentre;
       <LocalHighlights centre={centre} areaLabel={headingArea} />
       <HowToReach centre={centre} areaLabel={headingArea} />
       <Facilities items={centre.facilities} area={headingArea} labels={sl} />
+      <AccreditationStrip
+        area={headingArea}
+        entries={[{ name: centre.fullName, artRegNo: centre.artRegNo, artRegHolder: centre.artRegHolder, accreditations: centre.accreditations }]}
+      />
       <div className="bg-white"><TreatmentsOffered slugs={centre.treatments} area={headingArea} labels={sl} city={sameAsCity ? undefined : cityName} /></div>
 
       {/* Women's health & maternity services available at this centre (blush

@@ -933,6 +933,9 @@ export type SanityCentre = {
   landmarks?: { value?: string | null }[] | null;
   howToReach?: { value?: string | null }[] | null;
   facilities?: { value?: string | null }[] | null;
+  artRegNo?: string | null;
+  artRegHolder?: string | null;
+  accreditations?: { value?: string | null }[] | null;
   doctors?: { value?: string | null }[] | null;
   treatments?: { value?: string | null }[] | null;
   faqs?: { q?: string | null; a?: string | null }[] | null;
@@ -954,7 +957,7 @@ const CENTRE_FIELDS = `
   opening { opens, closes, days },
   geo { lat, lng },
   mapQuery, image, hero360Url,
-  nearby, landmarks, howToReach, facilities, doctors, treatments,
+  nearby, landmarks, howToReach, facilities, artRegNo, artRegHolder, accreditations, doctors, treatments,
   faqs, reviewsKey, sameAs, intro, gallery, womensHealth,
   metaTitle, metaDescription, ogTitle, ogDescription
 `;

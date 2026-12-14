@@ -48,6 +48,16 @@ export type Centre = {
   faqs: FAQ[];
   reviewsKey?: string;     // review cache key (defaults to slug) → review feed
   sameAs?: string[];       // verified listing URL(s)
+  /** National ART Registry registration number for this centre, as issued under
+   *  the ART (Regulation) Act 2021. Displayed on the page and emitted in schema.
+   *  Only ever set to a number confirmed in writing by the clinic. */
+  artRegNo?: string;
+  /** Name the ART licence is held under, when it differs from this centre's own
+   *  name (e.g. a partner hospital). Shown beside the number so the page matches
+   *  the licence exactly. */
+  artRegHolder?: string;
+  /** Accreditation marks held by this centre, e.g. "NABH", "ISO 9001:2015". */
+  accreditations?: string[];
   intro: string;
   gallery: { src: string; alt: string }[];
   /** Keys into WOMENS_HEALTH_SERVICES (src/lib/womens-health.ts) — women's
@@ -143,6 +153,7 @@ const mumbaiGallery = (area: string): { src: string; alt: string }[] => [
 export const CENTRES: Centre[] = [
   {
     slug: "paldi",
+    artRegNo: "GS/AHD/037",
     metaTitle: "Best IVF Centre in Paldi, Ahmedabad — Bavishi Fertility",
     metaDescription: "IVF, ICSI and IUI at our Paldi, Ahmedabad centre — the institute's head office and flagship Class 1000 lab, with senior doctors since 1998.",
     citySlug: "ahmedabad",
@@ -223,6 +234,7 @@ export const CENTRES: Centre[] = [
   },
   {
     slug: "sindhu-bhavan-road",
+    artRegNo: "GS/AHD/022",
     metaTitle: "Best IVF Centre in Bodakdev & Sindhu Bhavan Road",
     metaDescription: "IVF, ICSI and IUI at our Sindhu Bhavan Road centre in Bodakdev — serving Thaltej, Satellite, Vastrapur and Bopal, with senior doctors since 1998.",
     citySlug: "ahmedabad",
@@ -276,6 +288,7 @@ export const CENTRES: Centre[] = [
   },
   {
     slug: "nikol",
+    artRegNo: "GS/AHD/131",
     metaTitle: "Best IVF Centre in Nikol, Ahmedabad — Bavishi Fertility",
     metaDescription: "IVF, ICSI and IUI at our Nikol centre near Amar Jawan Circle — serving Nikol, Naroda, Vastral and Bapunagar, with senior doctors since 1998.",
     citySlug: "ahmedabad",
@@ -345,6 +358,7 @@ export const CENTRES: Centre[] = [
    * =================================================================== */
   {
     slug: "ghatkopar",
+    artRegNo: "MH/AC/2022/11210/42/MUMBAI/467",
     citySlug: "mumbai",
     name: "Ghatkopar",
     fullName: "Bavishi Fertility Institute — Ghatkopar, Mumbai",
@@ -581,6 +595,7 @@ export const CENTRES: Centre[] = [
    * =================================================================== */
   {
     slug: "jetalpur-road",
+    artRegNo: "JHV/ART/04/23-24",
     citySlug: "vadodara",
     name: "Vadodara",
     fullName: "Bavishi Fertility Institute — Jetalpur Road, Vadodara",
@@ -647,6 +662,7 @@ export const CENTRES: Centre[] = [
   },
   {
     slug: "lal-darwaja",
+    artRegNo: "GJ/ST/ART/I.2/2024/28",
     citySlug: "surat",
     name: "Surat",
     fullName: "Bavishi Fertility Institute — Lal Darwaja, Surat",
@@ -700,6 +716,7 @@ export const CENTRES: Centre[] = [
   },
   {
     slug: "mirjapar",
+    artRegNo: "KUT-48/L2ARTCLINIC/2024",
     citySlug: "bhuj",
     name: "Bhuj",
     fullName: "Bavishi Fertility Institute — Bhuj, Kutch",
@@ -760,6 +777,7 @@ export const CENTRES: Centre[] = [
   },
   {
     slug: "kalubha-road",
+    artRegNo: "GUJ/BVN/I.2/019/2025",
     citySlug: "bhavnagar",
     name: "Bhavnagar",
     fullName: "Bavishi Fertility Institute — Kalubha Road, Bhavnagar",
@@ -807,6 +825,8 @@ export const CENTRES: Centre[] = [
   },
   {
     slug: "nanikhodiyar",
+    artRegNo: "10/AND/ARTClinic/2026",
+    artRegHolder: "IRIS Hospital",
     citySlug: "anand",
     name: "Anand",
     fullName: "Bavishi Fertility Institute — Anand",
@@ -1266,7 +1286,7 @@ export type CentreGraphInput = Pick<
   Centre,
   | "built" | "citySlug" | "slug" | "reviewsKey" | "fullName" | "image" | "phone"
   | "address" | "pin" | "geo" | "mapQuery" | "opening" | "nearby" | "treatments"
-  | "sameAs" | "name" | "faqs"
+  | "sameAs" | "name" | "faqs" | "artRegNo" | "artRegHolder" | "accreditations"
 >;
 
 /** The plain-data subset cityGraph() reads — so a CMS-resolved `ResolvedCity`
@@ -1309,6 +1329,25 @@ export function centerClinicSchema(c: CentreGraphInput): Record<string, unknown>
     ],
     areaServed: c.nearby.map((n) => ({ "@type": "Place", name: `${n}, ${cityName}` })),
     medicalSpecialty: ["Fertility", "ReproductiveMedicine", "Gynecology"],
+    // National ART Registry number — a legal identifier under the ART Act 2021.
+    ...(c.artRegNo
+      ? {
+          identifier: {
+            "@type": "PropertyValue",
+            name: "National ART Registry Registration Number",
+            value: c.artRegNo,
+          },
+        }
+      : {}),
+    ...(c.accreditations?.length
+      ? {
+          hasCredential: c.accreditations.map((name) => ({
+            "@type": "EducationalOccupationalCredential",
+            credentialCategory: "Accreditation",
+            name,
+          })),
+        }
+      : {}),
     availableService: c.treatments.map((slug) => ({ "@type": "MedicalProcedure", name: treatmentRef(slug).name })),
     // sameAs = manually-set links + the real GBP listing URL from Places (when present)
     ...(() => {

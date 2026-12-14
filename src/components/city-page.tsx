@@ -6,7 +6,7 @@ import { SiteHeader } from "@/components/site-header";
 import { Doctors, SuccessStories, VideoHub, StatsStrip, Footer, InquiryForm } from "@/components/home-page";
 import { SectionHead, Eyebrow, Faq } from "@/components/ivf-page";
 import { FloatingCTA, MobileBottomBar, ScrollToTop } from "@/components/conversion";
-import { GoogleReviews, CentreGallery, ContactInfo, TreatmentsOffered, AvailableServicesSection } from "@/components/location-sections";
+import { GoogleReviews, CentreGallery, ContactInfo, TreatmentsOffered, AvailableServicesSection, AccreditationStrip } from "@/components/location-sections";
 import { Editable, EditableImage } from "@/components/editor/Editable";
 import { useEdit } from "@/components/editor/edit-context";
 import type { City } from "@/lib/locations";
@@ -266,6 +266,11 @@ export function CityPage({ city, cmsBlogs, stats }: { city: City | ResolvedCity;
           recognition earned somewhere they can't place, so they keep the
           page they have. */}
       {!heldAtPreviousLayout && <AboutBfiSection city={city.name} />}
+
+      <AccreditationStrip
+        area={city.name}
+        entries={centres.map((c) => ({ name: c.fullName, artRegNo: c.artRegNo, artRegHolder: c.artRegHolder, accreditations: c.accreditations }))}
+      />
 
       {city.region === "Gujarat" && (
         <>

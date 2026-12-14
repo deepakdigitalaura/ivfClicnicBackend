@@ -243,6 +243,9 @@ export type CentreSource =
       landmarks?: ValueItem[] | null;
       howToReach?: ValueItem[] | null;
       facilities?: ValueItem[] | null;
+      artRegNo?: string | null;
+      artRegHolder?: string | null;
+      accreditations?: ValueItem[] | null;
       doctors?: ValueItem[] | null;
       treatments?: ValueItem[] | null;
       faqs?: FaqSource[] | null;
@@ -330,6 +333,9 @@ export function resolveCentre(citySlug: string, slug: string, src: CentreSource)
       landmarks: values(src.landmarks),
       howToReach: values(src.howToReach),
       facilities: values(src.facilities),
+      ...(src.artRegNo ? { artRegNo: src.artRegNo } : {}),
+      ...(src.artRegHolder ? { artRegHolder: src.artRegHolder } : {}),
+      ...(src.accreditations?.length ? { accreditations: values(src.accreditations) } : {}),
       doctors: values(src.doctors),
       treatments: values(src.treatments),
       faqs: toFaqs(src.faqs),
@@ -370,6 +376,11 @@ export function resolveCentre(citySlug: string, slug: string, src: CentreSource)
     landmarks: src.landmarks?.length ? values(src.landmarks) : base.landmarks,
     howToReach: src.howToReach?.length ? values(src.howToReach) : base.howToReach,
     facilities: src.facilities?.length ? values(src.facilities) : base.facilities,
+    ...(src.artRegNo || base.artRegNo ? { artRegNo: src.artRegNo || base.artRegNo } : {}),
+    ...(src.artRegHolder || base.artRegHolder ? { artRegHolder: src.artRegHolder || base.artRegHolder } : {}),
+    ...(src.accreditations?.length || base.accreditations?.length
+      ? { accreditations: src.accreditations?.length ? values(src.accreditations) : base.accreditations }
+      : {}),
     faqs: src.faqs?.length ? toFaqs(src.faqs) : base.faqs,
     gallery: src.gallery?.length ? toGallery(src.gallery) : base.gallery,
     ...(src.hero360Url ? { hero360Url: src.hero360Url } : {}),
@@ -502,6 +513,9 @@ export function materializeCentreSource(citySlug: string, slug: string, src: Cen
     landmarks: r.landmarks.map(v),
     howToReach: r.howToReach.map(v),
     facilities: r.facilities.map(v),
+    ...(r.artRegNo ? { artRegNo: r.artRegNo } : {}),
+    ...(r.artRegHolder ? { artRegHolder: r.artRegHolder } : {}),
+    ...(r.accreditations ? { accreditations: r.accreditations.map(v) } : {}),
     doctors: r.doctors.map(v),
     treatments: r.treatments.map(v),
     faqs: r.faqs.map((f) => ({ q: f.q, a: f.a })),
