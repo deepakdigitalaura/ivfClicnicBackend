@@ -151,6 +151,29 @@ const CENTRE_FIELDS: Field[] = [
     valueArray("howToReach", "Direction"),
     valueArray("facilities", "Facility"),
 
+    // ---- Accreditation & statutory registration (editorial) ----
+    {
+      name: "artRegNo",
+      type: "text",
+      label: "ART Registry Registration Number",
+      admin: {
+        description:
+          "National ART Registry registration number for this centre, as issued under the ART (Regulation) Act 2021. Enter the exact number the clinic has confirmed in writing. Leave blank if you do not have it \u2014 never enter an approximate number.",
+      },
+    },
+    {
+      name: "artRegHolder",
+      type: "text",
+      label: "ART Licence Held By (if not this centre)",
+      admin: {
+        description:
+          "Only fill this in when the ART licence is held under another name, e.g. a partner hospital. Leave blank otherwise.",
+      },
+    },
+    valueArray("accreditations", "Accreditation", {
+      description: 'Accreditation marks held by this centre, one per line \u2014 e.g. "NABH", "ISO 9001:2015".',
+    }),
+
     // ---- Relationships as slug strings (Class A — stored; resolver ignores) ----
     valueArray("doctors", "Linked Doctor ID (website team)", { readOnly: true, description: "Doctor IDs linked to this centre. Managed by the website team." }),
     valueArray("treatments", "Linked Treatment ID (website team)", { readOnly: true, description: "Treatment IDs linked to this centre. Managed by the website team." }),
