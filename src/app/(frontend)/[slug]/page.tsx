@@ -7,6 +7,8 @@ import { PageSeoSchema } from "@/components/page-seo-schema";
 import { abs, WEBSITE_ID, breadcrumbSchema } from "@/lib/seo";
 import { getPageBySlug, getPublishedPageSlugs } from "@/lib/payload";
 import { withPageSeoOverride } from "@/lib/page-seo";
+import { TreatmentPage } from "@/components/treatment-page";
+import { cityTreatment, allCityTreatmentSlugs, isCityTreatmentSlug } from "@/lib/city-treatment";
 
 const KNOWN_SLUGS = new Set([
   "privacy-policy",
@@ -22,11 +24,13 @@ const KNOWN_SLUGS = new Set([
 export const revalidate = 300;
 
 export async function generateStaticParams() {
+  const cityPages = allCityTreatmentSlugs().map((slug) => ({ slug }));
   try {
     const slugs = await getPublishedPageSlugs();
-    return slugs
-      .filter((s) => KNOWN_SLUGS.has(s))
-      .map((slug) => ({ slug }));
+    return [
+      ...slugs.filter((s) => KNOWN_SLUGS.has(s)).map((slug) => ({ slug })),
+      ...cityPages,
+    ];
   } catch {
     return [];
   }
@@ -36,6 +40,21 @@ export async function generateMetadata(
   { params }: { params: Promise<{ slug: string }> },
 ): Promise<Metadata> {
   const { slug } = await params;
+  const ct = cityTreatment(slug);
+  if (ct) {
+    return withPageSeoOverride(`/${slug}`, {
+      title: ct.treatment.meta.title,
+      description: ct.treatment.meta.description,
+      alternates: { canonical: `/${slug}` },
+      openGraph: {
+        title: ct.treatment.meta.ogTitle ?? ct.treatment.meta.title,
+        description: ct.treatment.meta.ogDescription ?? ct.treatment.meta.description,
+        url: abs(`/${slug}`),
+        type: "website",
+        images: [ct.treatment.meta.ogImage],
+      },
+    });
+  }
   if (!KNOWN_SLUGS.has(slug)) return {};
   if (slug === "sitemap") {
     return withPageSeoOverride("/sitemap", {
@@ -64,6 +83,10 @@ export async function generateMetadata(
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  const ct = cityTreatment(slug);
+  if (ct) {
+    return <TreatmentPage slug={slug} />;
+  }
   if (!KNOWN_SLUGS.has(slug)) notFound();
 
   if (slug === "sitemap") {

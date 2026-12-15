@@ -9,7 +9,7 @@ import {
 import { motion } from "framer-motion";
 import { Reveal, Stagger, StaggerItem, Magnetic } from "@/components/motion";
 import { SiteHeader } from "@/components/site-header";
-import { Footer, Locations, Calculators, TreatmentCard, InquiryForm, Suraksha } from "@/components/home-page";
+import { Footer, Locations, Calculators, TreatmentCard, InquiryForm, Suraksha, VideoHub } from "@/components/home-page";
 import { FloatingCTA, MobileBottomBar, ScrollToTop } from "@/components/conversion";
 import { SectionHead, Faq } from "@/components/ivf-page";
 import { MedicalReviewer } from "@/components/medical-reviewer";
@@ -18,6 +18,10 @@ import { Editable, EditableImage } from "@/components/editor/Editable";
 import { useEdit } from "@/components/editor/edit-context";
 import type { Heading, Treatment } from "@/lib/treatments";
 import { treatmentCardData, treatmentBySlug, UNLISTED_TREATMENT_SLUGS } from "@/lib/treatments";
+import { cityTreatment } from "@/lib/city-treatment";
+import { LocalAwards, LocalPress } from "@/components/location-credibility";
+import { GoogleReviews } from "@/components/location-sections";
+import { getReviews } from "@/lib/reviews";
 import { resolveIcon, type IconName } from "@/lib/icon-map";
 import type { ResolvedTreatment } from "@/lib/treatment-content";
 import type { Doctor } from "@/lib/doctors";
@@ -404,8 +408,17 @@ const SURROGACY_DOCTOR_SLUGS = new Set([
 ]);
 
 export function TreatmentPage({ slug, content, editTestimonials, cmsBlogs }: { slug?: string; content?: ResolvedTreatment; editTestimonials?: VideoTestimonial[]; cmsBlogs?: BlogPost[] }) {
-  const t = content ? toView(content) : slug ? treatmentBySlug(slug) : undefined;
+  /* A city slug (/ivf-treatment-in-ahmedabad) resolves to the national
+   * treatment with the city-specific parts swapped in. Resolved here, in
+   * the client component, because the treatment object carries icon
+   * components, which cannot cross the server/client boundary as props. */
+  const t = content
+    ? toView(content)
+    : slug
+      ? cityTreatment(slug)?.treatment ?? treatmentBySlug(slug)
+      : undefined;
   if (!t) return null;
+  const cityCtx = slug ? cityTreatment(slug) : undefined;
   const reviewer = doctorBySlug(t.reviewerSlug);
   const docs = t.slug === "surrogacy"
     ? doctorsForTreatment(t.slug).filter((d) => SURROGACY_DOCTOR_SLUGS.has(d.slug))
@@ -1076,6 +1089,19 @@ export function TreatmentPage({ slug, content, editTestimonials, cmsBlogs }: { s
             </Stagger>
           </div>
         </section>
+      )}
+
+      {/* City pages carry the same credibility blocks as the location pages:
+          awards, local press, Google reviews and the doctor video hub. These
+          render only for /<treatment>-treatment-in-<city>; the national
+          treatment pages are unchanged. */}
+      {cityCtx && (
+        <>
+          <LocalAwards city={cityCtx.cityName} />
+          <LocalPress city={cityCtx.cityName} />
+          <GoogleReviews data={getReviews(cityCtx.reviewsKey)} reviewsKey={cityCtx.reviewsKey} />
+          <VideoHub />
+        </>
       )}
 
       {/* Our network — locations (reused) */}
