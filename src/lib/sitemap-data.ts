@@ -7,6 +7,7 @@ import { SERVICE_CONTENT } from "@/lib/womens-health";
 import { pressHref } from "@/lib/press";
 import { getPressClippings } from "@/lib/press-sanity";
 import { CALCULATOR_SLUGS } from "@/lib/calculators";
+import { allCityTreatmentSlugs } from "@/lib/city-treatment";
 import { getSitemapConfig, getSanityPublishedBlogSlugs } from "@/sanity/lib/fetch";
 
 const STATIC_PATHS = [
@@ -24,6 +25,10 @@ export async function getSitemapEntries(): Promise<MetadataRoute.Sitemap> {
     if (ref.href.startsWith("/") && !ref.href.includes("#")) paths.add(ref.href);
   }
   for (const slug of Object.keys(SERVICE_CONTENT)) paths.add(`/services/${slug}`);
+  /* City treatment pages — /icsi-treatment-in-mumbai and the rest. Without
+   * this they are live but absent from the sitemap, so Google has no list
+   * of them and nothing on the site links to them yet. */
+  for (const slug of allCityTreatmentSlugs()) paths.add(`/${slug}`);
   for (const d of DOCTORS) paths.add(`/doctors/${d.slug}`);
   try {
     const pressClippings = await getPressClippings();
