@@ -1,5 +1,6 @@
 "use client";
 import { useRef, useState } from "react";
+import { ClosingCtaRow } from "@/components/closing-cta";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Calendar,
@@ -803,13 +804,8 @@ export function OvulationPregnancyCalculatorPage({ cms }: { cms?: CalculatorCmsD
                 </p>
               </div>
               <div className="flex flex-wrap items-center justify-center gap-3">
-                <Magnetic as="a" href="/contact" className="btn-luxury inline-flex items-center gap-2 rounded-full bg-[color:var(--rose)] px-7 py-3.5 text-sm font-semibold text-white shadow-glow">
-                  <Calendar className="h-4 w-4" /> Book Consultation
-                </Magnetic>
-                <Magnetic as="a" href="https://wa.me/919712522289" target="_blank" rel="noopener noreferrer" className="btn-luxury inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white">
-                  <MessageCircle className="h-4 w-4" /> WhatsApp Support
-                </Magnetic>
-              </div>
+              <ClosingCtaRow />
+            </div>
             </div>
           </div>
         </Reveal>
