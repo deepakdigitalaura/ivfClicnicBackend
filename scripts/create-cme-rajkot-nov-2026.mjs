@@ -168,5 +168,10 @@ async function main() {
 
 main().catch((e) => {
   console.error("[create-cme-rajkot]", e);
-  process.exit(1);
+  // A content seeder must never veto a deploy. These scripts only write
+  // CMS content - they render no page. A transient Sanity error here used
+  // to exit(1) and kill the build before Next.js compiled anything (failed
+  // deploy, 17 Dec 2026). Same policy as scripts/seed-manual-reviews.mjs:
+  // log loudly, let the deploy carry on.
+  process.exitCode = 0;
 });
