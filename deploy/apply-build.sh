@@ -44,6 +44,15 @@ if [ ! -d "$APP_DIR/public" ]; then
 fi
 cp -r "$APP_DIR/public" "$STAGING/public"
 
+# .env is not in the tarball (it is stored as a GitHub artifact, so it must
+# not carry secrets) — use the server's own copy, the one CI builds against.
+if [ ! -f "$APP_DIR/.env" ]; then
+  echo "[apply-build] $(date): ERROR — $APP_DIR/.env missing; aborting WITHOUT touching the live site"
+  rm -rf "$STAGING"
+  exit 1
+fi
+cp "$APP_DIR/.env" "$STAGING/.env"
+
 if [ -z "$(ls -A "$STAGING" 2>/dev/null)" ] || [ ! -f "$STAGING/server.js" ] || [ ! -d "$STAGING/public" ]; then
   echo "[apply-build] $(date): ERROR — extracted build is empty or missing server.js/public; aborting WITHOUT touching the live site"
   rm -rf "$STAGING"
