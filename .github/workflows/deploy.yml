@@ -7,6 +7,10 @@ on:
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+    # actions:read lets the server download this run's build artifact
+    permissions:
+      contents: read
+      actions: read
     # Retry once on transient SSH/network failures (Cloudways hiccups)
     timeout-minutes: 45
     steps:
@@ -65,7 +69,11 @@ jobs:
       # images made every deploy a ~1.2GB / ~30min transfer that regularly
       # truncated mid-stream. It is tracked in git and the apply step runs
       # `git reset --hard origin/main` before deploy/apply-build.sh, which
-      # copies public/ in from that checkout. Tarball is now ~250MB.
+      # copies public/ in from that checkout.
+      #
+      # .env is NOT in the tarball either: the tarball is stored as a GitHub
+      # artifact, and production secrets must not live there. apply-build.sh
+      # copies the server's own .env (the same file fetched above) into place.
       - name: Package build
         run: |
           rm -rf deploy-package
@@ -74,15 +82,29 @@ jobs:
           rm -rf deploy-package/.next/static
           cp -r .next/static deploy-package/.next/static
           rm -rf deploy-package/public
-          cp .env deploy-package/.env
+          rm -f deploy-package/.env
           tar -C deploy-package -czf deploy-package.tar.gz .
           echo "tarball size: $(du -h deploy-package.tar.gz | cut -f1)"
 
-      # A truncated upload used to sail through as success and only surface
-      # on the server as `tar: Unexpected EOF in archive`, failing the deploy
-      # after the slow transfer had already been paid for. Verify the bytes
-      # that landed actually match, and retry the upload if they don't.
-      - name: Upload build to server (staging path)
+      - name: Store build as artifact
+        id: artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: deploy-package
+          path: deploy-package.tar.gz
+          compression-level: 0
+          retention-days: 1
+
+      # The server PULLS the build from GitHub instead of CI pushing it.
+      # Since 17 Dec 2026, GitHub runner -> server uploads crawl at ~6-9 KB/s
+      # (47MB needs ~2h, past the job timeout), while server -> GitHub
+      # downloads run at 10-15 MB/s. Same bytes, other direction.
+      # The job token goes over stdin so it never appears in the server's
+      # process list or shell history; it expires when this job ends.
+      - name: Server downloads build (staging path)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ARTIFACT_URL: ${{ github.api_url }}/repos/${{ github.repository }}/actions/artifacts/${{ steps.artifact.outputs.artifact-id }}/zip
         run: |
           SSH_OPTS="-i ~/.ssh/deploy_key -o StrictHostKeyChecking=no -o ConnectTimeout=30 -o ServerAliveInterval=15 -o ServerAliveCountMax=8"
           REMOTE="${{ secrets.CLOUDWAYS_USER }}@${{ secrets.CLOUDWAYS_HOST }}"
@@ -93,17 +115,20 @@ jobs:
           # Every ssh here is `|| true`: the step runs under `bash -e`, so an
           # unguarded blip would kill the job instead of taking the retry.
           for i in 1 2 3; do
-            ssh $SSH_OPTS "$REMOTE" "rm -f $DEST" || true
-            cat deploy-package.tar.gz | ssh $SSH_OPTS "$REMOTE" "cat > $DEST" || true
+            echo "$GH_TOKEN" | ssh $SSH_OPTS "$REMOTE" "
+              read -r T
+              rm -f $DEST $DEST.zip
+              curl -sSfL --max-time 600 -H \"Authorization: Bearer \$T\" -o $DEST.zip '$ARTIFACT_URL'                 && unzip -p $DEST.zip deploy-package.tar.gz > $DEST
+              rm -f $DEST.zip" || true
             REMOTE_SUM=$(ssh $SSH_OPTS "$REMOTE" "md5sum $DEST 2>/dev/null | cut -d' ' -f1" || true)
             if [ "$LOCAL_SUM" = "$REMOTE_SUM" ]; then
-              echo "upload verified on attempt $i"
+              echo "download verified on attempt $i"
               exit 0
             fi
             echo "attempt $i: checksum mismatch (remote '$REMOTE_SUM'), retrying in 15s..."
             sleep 15
           done
-          echo "upload failed integrity check after 3 attempts — not touching the live site"
+          echo "download failed integrity check after 3 attempts — not touching the live site"
           exit 1
 
       - name: Apply build + restart (via SSH)
