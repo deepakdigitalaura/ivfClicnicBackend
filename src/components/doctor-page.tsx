@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import { ClosingCtaRow } from "@/components/closing-cta";
 import {
   Calendar, Phone, MessageCircle, MapPin, GraduationCap, Award, Users,
   Languages, Sparkles, ArrowRight, Stethoscope, BadgeCheck, CheckCircle2,
@@ -451,8 +452,7 @@ export function DoctorProfile({ doctor: d, centres }: { doctor: Doctor; centres:
           </Reveal>
           <Reveal delay={0.15}>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <Magnetic as="a" href="/contact#book" className="btn-luxury inline-flex items-center gap-2 rounded-full bg-[color:var(--rose)] px-6 py-3.5 text-sm font-semibold text-white shadow-glow"><Calendar className="h-4 w-4" /> Book Consultation</Magnetic>
-              <Magnetic as="a" href="https://wa.me/919712522289" target="_blank" rel="noopener noreferrer" className="btn-luxury inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white"><MessageCircle className="h-4 w-4" /> WhatsApp Us</Magnetic>
+              <ClosingCtaRow />
             </div>
           </Reveal>
         </div>

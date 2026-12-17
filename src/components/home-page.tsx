@@ -1,5 +1,6 @@
 "use client";
 import React, { useState, useEffect, useRef, useMemo, memo, Fragment } from "react";
+import { ClosingCtaRow } from "@/components/closing-cta";
 import { readAttribution } from "@/components/attribution-capture";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
@@ -2158,20 +2159,7 @@ function FinalCTA({ content = HOMEPAGE_DEFAULTS.finalCta }: { content?: FinalCta
 
           <Reveal delay={0.5}>
             <div className="mt-10 flex flex-wrap justify-center gap-3">
-              {content.ctas.map((label, i) => {
-                const Icon = ctaIcons[i] ?? Calendar;
-                const hrefs = ["#book", "https://wa.me/919712522289", "tel:+919712622288"];
-                const isExternal = i === 1;
-                const cls =
-                  i === 0
-                    ? "btn-luxury inline-flex items-center gap-2 rounded-full bg-[color:var(--rose)] px-6 py-3.5 text-sm font-semibold text-white shadow-glow"
-                    : "btn-luxury inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white";
-                return (
-                  <Magnetic key={label} as="a" href={hrefs[i]} className={cls} {...(isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
-                    <Icon className="h-4 w-4" /> {label}
-                  </Magnetic>
-                );
-              })}
+              <ClosingCtaRow />
             </div>
           </Reveal>
         </div>
