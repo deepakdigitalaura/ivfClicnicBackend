@@ -1,0 +1,113 @@
+/* =====================================================================
+ * The registry for the rewritten city x treatment pages.
+ * Shared types and helpers live in city-pages/kit.ts; each treatment's
+ * three city pages live in their own file under city-pages/.
+ * ===================================================================== */
+
+export type { CityTreatmentView, CitySectionKey } from "./city-pages/kit";
+export { CENTRES } from "./city-pages/kit";
+
+import type { CityTreatmentView } from "./city-pages/kit";
+import { ivfAhmedabad, ivfMumbai, ivfSurat } from "./city-pages/ivf";
+import { iuiAhmedabad, iuiMumbai, iuiSurat } from "./city-pages/iui";
+import { icsiAhmedabad, icsiMumbai, icsiSurat } from "./city-pages/icsi";
+import { pgtAhmedabad, pgtMumbai, pgtSurat } from "./city-pages/pgt";
+import { picsiAhmedabad, picsiMumbai, picsiSurat } from "./city-pages/picsi";
+import { imsiAhmedabad, imsiMumbai, imsiSurat } from "./city-pages/imsi";
+import { spindleAhmedabad, spindleMumbai, spindleSurat } from "./city-pages/spindle-view";
+import { blastoAhmedabad, blastoMumbai, blastoSurat } from "./city-pages/blastocyst";
+import { laserAhmedabad, laserMumbai, laserSurat } from "./city-pages/laser-hatching";
+import { failureAhmedabad, failureMumbai, failureSurat } from "./city-pages/ivf-failure";
+import { ssrAhmedabad, ssrMumbai, ssrSurat } from "./city-pages/ssr";
+import { azooAhmedabad, azooMumbai, azooSurat } from "./city-pages/azoospermia";
+import { oligoAhmedabad, oligoMumbai, oligoSurat } from "./city-pages/oligospermia";
+import { asthenoAhmedabad, asthenoMumbai, asthenoSurat } from "./city-pages/asthenospermia";
+import { varicoceleAhmedabad, varicoceleMumbai, varicoceleSurat } from "./city-pages/varicocele";
+import { edAhmedabad, edMumbai, edSurat } from "./city-pages/erectile-dysfunction";
+import { macsAhmedabad, macsMumbai, macsSurat } from "./city-pages/macs";
+
+const BUILDERS: Record<string, () => CityTreatmentView> = {
+  "ivf-treatment-in-ahmedabad": ivfAhmedabad,
+  "ivf-treatment-in-mumbai": ivfMumbai,
+  "ivf-treatment-in-surat": ivfSurat,
+
+  "iui-treatment-in-ahmedabad": iuiAhmedabad,
+  "iui-treatment-in-mumbai": iuiMumbai,
+  "iui-treatment-in-surat": iuiSurat,
+
+  "icsi-treatment-in-ahmedabad": icsiAhmedabad,
+  "icsi-treatment-in-mumbai": icsiMumbai,
+  "icsi-treatment-in-surat": icsiSurat,
+
+  "pgt-treatment-in-ahmedabad": pgtAhmedabad,
+  "pgt-treatment-in-mumbai": pgtMumbai,
+  "pgt-treatment-in-surat": pgtSurat,
+
+  "picsi-treatment-in-ahmedabad": picsiAhmedabad,
+  "picsi-treatment-in-mumbai": picsiMumbai,
+  "picsi-treatment-in-surat": picsiSurat,
+
+  "imsi-treatment-in-ahmedabad": imsiAhmedabad,
+  "imsi-treatment-in-mumbai": imsiMumbai,
+  "imsi-treatment-in-surat": imsiSurat,
+
+  "spindle-view-icsi-treatment-in-ahmedabad": spindleAhmedabad,
+  "spindle-view-icsi-treatment-in-mumbai": spindleMumbai,
+  "spindle-view-icsi-treatment-in-surat": spindleSurat,
+
+  "blastocyst-transfer-treatment-in-ahmedabad": blastoAhmedabad,
+  "blastocyst-transfer-treatment-in-mumbai": blastoMumbai,
+  "blastocyst-transfer-treatment-in-surat": blastoSurat,
+
+  "laser-hatching-treatment-in-ahmedabad": laserAhmedabad,
+  "laser-hatching-treatment-in-mumbai": laserMumbai,
+  "laser-hatching-treatment-in-surat": laserSurat,
+
+  "ivf-failure-treatment-in-ahmedabad": failureAhmedabad,
+  "ivf-failure-treatment-in-mumbai": failureMumbai,
+  "ivf-failure-treatment-in-surat": failureSurat,
+
+  "surgical-sperm-retrieval-treatment-in-ahmedabad": ssrAhmedabad,
+  "surgical-sperm-retrieval-treatment-in-mumbai": ssrMumbai,
+  "surgical-sperm-retrieval-treatment-in-surat": ssrSurat,
+
+  "azoospermia-treatment-in-ahmedabad": azooAhmedabad,
+  "azoospermia-treatment-in-mumbai": azooMumbai,
+  "azoospermia-treatment-in-surat": azooSurat,
+
+  "oligospermia-treatment-in-ahmedabad": oligoAhmedabad,
+  "oligospermia-treatment-in-mumbai": oligoMumbai,
+  "oligospermia-treatment-in-surat": oligoSurat,
+
+  "asthenospermia-treatment-in-ahmedabad": asthenoAhmedabad,
+  "asthenospermia-treatment-in-mumbai": asthenoMumbai,
+  "asthenospermia-treatment-in-surat": asthenoSurat,
+
+  "varicocele-treatment-in-ahmedabad": varicoceleAhmedabad,
+  "varicocele-treatment-in-mumbai": varicoceleMumbai,
+  "varicocele-treatment-in-surat": varicoceleSurat,
+
+  "erectile-dysfunction-treatment-in-ahmedabad": edAhmedabad,
+  "erectile-dysfunction-treatment-in-mumbai": edMumbai,
+  "erectile-dysfunction-treatment-in-surat": edSurat,
+
+  "macs-treatment-in-ahmedabad": macsAhmedabad,
+  "macs-treatment-in-mumbai": macsMumbai,
+  "macs-treatment-in-surat": macsSurat,
+};
+
+/** The slugs that have hand-written city copy and use the new template. */
+export const REWRITTEN_SLUGS = Object.keys(BUILDERS);
+
+export function cityTreatmentView(slug: string): CityTreatmentView | undefined {
+  const build = BUILDERS[slug];
+  return build ? build() : undefined;
+}
+
+/** Guard used by the route so a typo in CENTRES can't silently ship an
+ *  empty page — every rewritten page must have centres and doctors. */
+export function assertUsable(v: CityTreatmentView): CityTreatmentView {
+  if (!v.centres.length) throw new Error(`city-ivf: no centres for ${v.slug}`);
+  if (!v.doctors.length) throw new Error(`city-ivf: no doctors for ${v.slug}`);
+  return v;
+}
