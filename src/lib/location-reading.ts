@@ -104,6 +104,22 @@ export const ahmedabadReading = (max = 60): ReadingItem[] =>
 export const suratReading = (max = 60): ReadingItem[] =>
   pick(["surat", "gujarat", "ahmedabad"], max);
 
+/* The Gujarat list on its own: the CME programmes, conference write-ups and
+ * award reports the institute's doctors run. These are network-wide rather
+ * than city-specific, so any city page can carry them honestly - the card
+ * keeps its own tag, so a reader always sees where a programme was held. */
+export const gujaratReading = (max = 60): ReadingItem[] => pick(["gujarat"], max);
+
+/** The list for a city TREATMENT page. Unlike readingForCity, this never
+ *  returns an empty list: a city with no posts of its own (Mumbai and the
+ *  rest) still shows the Gujarat CME and conference material, which is what
+ *  the client asked for on 18 Dec 2026. The location pages keep the older
+ *  hide-when-empty behaviour, which is why this is a separate function. */
+export const readingForTreatmentCity = (citySlug: string, max = 60): ReadingItem[] => {
+  const own = readingForCity(citySlug, max);
+  return own.length > 0 ? own : gujaratReading(max);
+};
+
 /** The list for a location page, or [] for a city with nothing scoped to it
  *  (which hides the carousel rather than showing another city's articles). */
 export const readingForCity = (citySlug: string, max = 60): ReadingItem[] =>
