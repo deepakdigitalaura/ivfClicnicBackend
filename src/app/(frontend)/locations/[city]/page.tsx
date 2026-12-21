@@ -102,11 +102,15 @@ export default async function Page({ params }: { params: Promise<{ city: string 
     if (!soleCentreSlug) notFound();
     const centre = await getCentre(city, soleCentreSlug!);
     if (!centre) notFound();
+    // Single-centre cities get their location-tagged posts too. Without this
+    // a post tagged "bhavnagar" linked out to the Bhavnagar page and the
+    // page showed nothing back — the link only ever ran one way.
+    const soleCentreBlogs = (await getBlogsByLocationSlug(c.slug)).map(toBlogPost);
     return (
       <>
         <JsonLd graph={centerGraph(centre)} />
         <PageSeoSchema path={`/locations/${c.slug}`} />
-        <CenterPage centre={centre} stats={homepageData.stats} />
+        <CenterPage centre={centre} cmsBlogs={soleCentreBlogs} stats={homepageData.stats} />
       </>
     );
   }

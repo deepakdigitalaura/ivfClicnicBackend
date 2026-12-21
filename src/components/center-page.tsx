@@ -18,6 +18,8 @@ import { readingForCity } from "@/lib/location-reading";
 import { CentreLocationMaps } from "@/components/centre-location-maps";
 import { AboutBfiSection } from "@/components/about-bfi-section";
 import { CalculatorCrossLinks } from "@/components/calculator-cross-links";
+import { LocationArticles } from "@/components/location-articles";
+import type { BlogPost } from "@/lib/blogs";
 import { Editable, EditableImage } from "@/components/editor/Editable";
 import { useEdit } from "@/components/editor/edit-context";
 import type { Centre } from "@/lib/locations";
@@ -44,7 +46,7 @@ const em = (t: string, soft = false) => `<em ${soft ? EMS : EM}>${t}</em>`;
  * One Centre object renders the entire page: NAP, map, geo, hours,
  * facilities, treatments, doctors, areas served, landmarks, how-to-reach,
  * FAQs and verified reviews. Reused by every centre, every city. */
-export function CenterPage({ centre, stats }: { centre: Centre | ResolvedCentre; stats?: { value: string; l: string }[] }) {
+export function CenterPage({ centre, cmsBlogs, stats }: { centre: Centre | ResolvedCentre; cmsBlogs?: BlogPost[]; stats?: { value: string; l: string }[] }) {
   const editing = !!useEdit()?.editMode;
   const sl = (centre as ResolvedCentre).sectionLabels ?? {};
   const city = cityBySlug(centre.citySlug);
@@ -340,6 +342,13 @@ export function CenterPage({ centre, stats }: { centre: Centre | ResolvedCentre;
           "what do I do next", and it is the page's strongest internal-link
           block. */}
       <CalculatorCrossLinks />
+
+      {/* Articles & Guides — posts tagged to this centre's city in the CMS.
+          Placed here to mirror the city hub, which puts the same block after
+          the calculators. Renders nothing at all when the city has no
+          published posts tagged to it, so an untagged centre page is
+          byte-for-byte what it was before. */}
+      <LocationArticles posts={cmsBlogs ?? []} areaLabel={headingArea} />
 
       {/* CTA */}
       <section className="container-px mx-auto max-w-[1400px] py-8 md:py-14">
