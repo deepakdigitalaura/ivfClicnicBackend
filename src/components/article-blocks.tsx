@@ -101,6 +101,19 @@ function getNumericSuffix(value: string): string {
  * ══════════════════════════════════════════════════════════════════════ */
 const isPlaceholderValue = (v: string) => /^0[\s%+×/\d]*$/.test(v.trim());
 
+/* Pick a type size for a stat value. Numeric stats (and very short strings)
+   keep the original 3xl/4xl headline treatment; longer word values step down
+   so they wrap inside a narrow grid column instead of spilling over into the
+   neighbouring stat. */
+const valueSizeCls = (value: string, isNumeric: boolean) => {
+  const len = value.trim().length;
+  if (isNumeric || len <= 4) return "text-3xl md:text-4xl";
+  if (len <= 7) return "text-2xl md:text-3xl";
+  if (len <= 12) return "text-lg md:text-xl";
+  if (len <= 18) return "text-base md:text-lg";
+  return "text-sm md:text-base";
+};
+
 export function AnimatedStatStrip({ node }: { node: { fields: unknown } }) {
   const raw = (node.fields as StatStripBlock).items ?? [];
   const items = raw.filter((item) => !isPlaceholderValue(item.value));
@@ -130,9 +143,14 @@ export function AnimatedStatStrip({ node }: { node: { fields: unknown } }) {
             const numeric = parseNumeric(item.value);
             const suffix = numeric !== null ? getNumericSuffix(item.value) : "";
             return (
-              <StaggerItem key={i}>
-                <div className="flex flex-col items-center px-5 py-7 text-center">
-                  <p className="font-display text-3xl font-bold tracking-tight text-white md:text-4xl">
+              <StaggerItem key={i} className="min-w-0">
+                <div className="flex min-w-0 flex-col items-center px-5 py-7 text-center">
+                  <p
+                    className={cn(
+                      "font-display w-full font-bold tracking-tight text-white break-words",
+                      valueSizeCls(item.value, numeric !== null),
+                    )}
+                  >
                     {numeric !== null ? (
                       <><Counter to={numeric} duration={1.8} />{suffix}</>
                     ) : (
@@ -505,7 +523,10 @@ export function AnimatedExternalImage({ node }: { node: { fields: unknown } }) {
           src={url}
           alt={alt ?? ""}
           loading="lazy"
-          className="w-full object-cover max-h-[480px]"
+          /* object-contain + auto width: portrait and square photos are scaled
+             down whole instead of being cropped top and bottom by object-cover.
+             Landscape photos still fill the column width as before. */
+          className="mx-auto block h-auto max-h-[620px] w-auto max-w-full object-contain"
         />
         {(caption || credit) && (
           <figcaption className="bg-gray-50 px-4 py-2 text-xs text-gray-500 leading-snug">
