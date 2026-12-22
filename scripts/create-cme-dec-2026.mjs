@@ -212,13 +212,13 @@ const pracheecon = {
   title: PRACHEECON_TITLE,
   status: "published",
   publishedAt: "2026-12-21T10:00:00.000Z",
-  lastUpdatedAt: "2026-12-21T17:30:00.000Z",
+  lastUpdatedAt: "2026-12-22T06:30:00.000Z",
   categorySlug: "cme",
   categoryTitle: "CME",
   readMins: 3,
   excerpt:
     "Dr. Himanshu Bavishi moderated the Master Mind Meet session at PRACHEECON, the 2nd International Conclave organised by the Prachee Education Foundation in Bhubaneswar, where the panel worked through management of complex fertility problems.",
-  heroImageUrl: "/blog-media/dec-2026/pracheecon-bhubaneswar-hero.webp",
+  heroImageUrl: "/blog-media/dec-2026/pracheecon-bhubaneswar-hero-tall.webp",
   heroImageAlt:
     "Faculty on stage at PRACHEECON, the 2nd International Conclave of the Prachee Education Foundation in Bhubaneswar",
   heroImagePosition: "center center",
@@ -372,13 +372,13 @@ const bhavnagar = {
   title: BHAVNAGAR_TITLE,
   status: "published",
   publishedAt: "2026-12-21T11:00:00.000Z",
-  lastUpdatedAt: "2026-12-21T17:30:00.000Z",
+  lastUpdatedAt: "2026-12-22T06:30:00.000Z",
   categorySlug: "cme",
   categoryTitle: "CME",
   readMins: 4,
   excerpt:
     "At a Master Class in Infertility organised by the Bhavnagar Obstetric & Gynaecological Society with the Gujarat Chapter of ISAR on 20 December 2026, Dr. Himanshu Bavishi spoke on choosing ovulation induction strategies for different clinical situations, and on what the guidelines say about recurrent early pregnancy loss.",
-  heroImageUrl: "/blog-media/dec-2026/bhavnagar-masterclass-hero.webp",
+  heroImageUrl: "/blog-media/dec-2026/bhavnagar-masterclass-hero-tall.webp",
   heroImageAlt:
     "Dr. Himanshu Bavishi speaking on recurrent early pregnancy loss at the Master Class in Infertility in Bhavnagar",
   heroImagePosition: "center center",
