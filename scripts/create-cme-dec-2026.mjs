@@ -212,7 +212,7 @@ const pracheecon = {
   title: PRACHEECON_TITLE,
   status: "published",
   publishedAt: "2026-12-21T10:00:00.000Z",
-  lastUpdatedAt: "2026-12-21T10:00:00.000Z",
+  lastUpdatedAt: "2026-12-21T17:30:00.000Z",
   categorySlug: "cme",
   categoryTitle: "CME",
   readMins: 3,
@@ -255,10 +255,13 @@ const pracheecon = {
   seoOgDescription:
     "A case-based panel on complex fertility problems at the 2nd International Conclave of the Prachee Education Foundation, Bhubaneswar.",
   contentRaw: doc([
+    // Three short values, not four long ones. At four columns the grid cell
+    // is ~159px and values like "Bhubaneswar" / "2nd International" ran past
+    // it into the neighbouring stat. Every fact dropped here is still shown
+    // in full in the highlight card immediately below.
     statStrip([
-      { value: "Bhubaneswar", label: "Venue" },
-      { value: "PRACHEECON", label: "Conclave" },
-      { value: "2nd International", label: "Edition" },
+      { value: "Odisha", label: "Bhubaneswar, Odisha" },
+      { value: "Panel", label: "Case-based session format" },
       { value: "Moderator", label: "Dr. Himanshu Bavishi's role" },
     ]),
     highlightCard({
@@ -283,7 +286,7 @@ const pracheecon = {
       ),
     ),
     image(
-      "/blog-media/dec-2026/pracheecon-bhubaneswar-master-mind-meet.webp",
+      "/blog-media/dec-2026/pracheecon-bhubaneswar-master-mind-meet-fit.webp",
       "Faculty and organisers on stage at PRACHEECON, the 2nd International Conclave of the Prachee Education Foundation, Bhubaneswar",
       "Faculty and organisers at PRACHEECON, the 2nd International Conclave, Bhubaneswar.",
     ),
@@ -369,7 +372,7 @@ const bhavnagar = {
   title: BHAVNAGAR_TITLE,
   status: "published",
   publishedAt: "2026-12-21T11:00:00.000Z",
-  lastUpdatedAt: "2026-12-21T11:00:00.000Z",
+  lastUpdatedAt: "2026-12-21T17:30:00.000Z",
   categorySlug: "cme",
   categoryTitle: "CME",
   readMins: 4,
@@ -423,10 +426,11 @@ const bhavnagar = {
   seoOgDescription:
     "A Master Class in Infertility organised by the Bhavnagar Obstetric & Gynaecological Society with the Gujarat Chapter of ISAR, 20 December 2026.",
   contentRaw: doc([
+    // See the note on the PRACHEECON strip above. "BOGS & ISAR Gujarat" and
+    // the full date are both carried by the highlight card below.
     statStrip([
-      { value: "20 Dec 2026", label: "Date" },
-      { value: "Bhavnagar", label: "Venue" },
-      { value: "BOGS & ISAR Gujarat", label: "Organised by" },
+      { value: "Bhavnagar", label: "Venue, Gujarat" },
+      { value: "20 Dec", label: "Master Class date, 2026" },
       { value: "2", label: "Topics presented" },
     ]),
     highlightCard({
@@ -454,7 +458,7 @@ const bhavnagar = {
       ),
     ),
     image(
-      "/blog-media/dec-2026/bhavnagar-masterclass-himanshu-bavishi-podium.webp",
+      "/blog-media/dec-2026/bhavnagar-masterclass-himanshu-bavishi-podium-fit.webp",
       "Dr. Himanshu Bavishi presenting at the Master Class in Infertility organised by BOGS and the Gujarat ISAR Chapter, Bhavnagar",
       "Dr. Himanshu Bavishi, Founder & Chief IVF Specialist, Bavishi Fertility Institute.",
     ),
@@ -504,7 +508,7 @@ const bhavnagar = {
       ),
     ),
     image(
-      "/blog-media/dec-2026/bhavnagar-masterclass-recurrent-pregnancy-loss-slide.webp",
+      "/blog-media/dec-2026/bhavnagar-masterclass-recurrent-pregnancy-loss-slide-fit.webp",
       "Slide on ASRM guidance for PGT-A in recurrent pregnancy loss, presented by Dr. Himanshu Bavishi at the Bhavnagar master class",
       "Current ASRM guidance on the role of PGT-A in recurrent early pregnancy loss.",
     ),
