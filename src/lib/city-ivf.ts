@@ -25,8 +25,53 @@ import { asthenoAhmedabad, asthenoMumbai, asthenoSurat } from "./city-pages/asth
 import { varicoceleAhmedabad, varicoceleMumbai, varicoceleSurat } from "./city-pages/varicocele";
 import { edAhmedabad, edMumbai, edSurat } from "./city-pages/erectile-dysfunction";
 import { macsAhmedabad, macsMumbai, macsSurat } from "./city-pages/macs";
+import { pcosAhmedabad, pcosMumbai, pcosSurat } from "./city-pages/pcos";
+import { endoAhmedabad, endoMumbai, endoSurat } from "./city-pages/endometriosis";
+import { lowAmhAhmedabad, lowAmhMumbai, lowAmhSurat } from "./city-pages/low-amh";
+import { eggFreezingAhmedabad, eggFreezingMumbai, eggFreezingSurat } from "./city-pages/egg-freezing";
+import { fibroidAhmedabad, fibroidMumbai, fibroidSurat } from "./city-pages/fibroid";
+import { ovarianRejuvAhmedabad, ovarianRejuvMumbai, ovarianRejuvSurat } from "./city-pages/ovarian-rejuvenation";
+import { prpAhmedabad, prpMumbai, prpSurat } from "./city-pages/prp";
+import { cryoAhmedabad, cryoMumbai, cryoSurat } from "./city-pages/cryopreservation";
+import { naturalAhmedabad, naturalMumbai, naturalSurat } from "./city-pages/conceive-naturally";
 
 const BUILDERS: Record<string, () => CityTreatmentView> = {
+  "pcos-treatment-in-ahmedabad": pcosAhmedabad,
+
+  "endometriosis-treatment-in-ahmedabad": endoAhmedabad,
+  "endometriosis-treatment-in-mumbai": endoMumbai,
+  "endometriosis-treatment-in-surat": endoSurat,
+
+  "low-amh-treatment-in-ahmedabad": lowAmhAhmedabad,
+  "low-amh-treatment-in-mumbai": lowAmhMumbai,
+  "low-amh-treatment-in-surat": lowAmhSurat,
+
+  "egg-freezing-treatment-in-ahmedabad": eggFreezingAhmedabad,
+  "egg-freezing-treatment-in-mumbai": eggFreezingMumbai,
+  "egg-freezing-treatment-in-surat": eggFreezingSurat,
+
+  "fibroid-treatment-in-ahmedabad": fibroidAhmedabad,
+  "fibroid-treatment-in-mumbai": fibroidMumbai,
+  "fibroid-treatment-in-surat": fibroidSurat,
+
+  "ovarian-rejuvenation-treatment-in-ahmedabad": ovarianRejuvAhmedabad,
+  "ovarian-rejuvenation-treatment-in-mumbai": ovarianRejuvMumbai,
+  "ovarian-rejuvenation-treatment-in-surat": ovarianRejuvSurat,
+
+  "prp-treatment-in-ahmedabad": prpAhmedabad,
+  "prp-treatment-in-mumbai": prpMumbai,
+  "prp-treatment-in-surat": prpSurat,
+
+  "cryopreservation-treatment-in-ahmedabad": cryoAhmedabad,
+  "cryopreservation-treatment-in-mumbai": cryoMumbai,
+  "cryopreservation-treatment-in-surat": cryoSurat,
+
+  "conceive-naturally-treatment-in-ahmedabad": naturalAhmedabad,
+  "conceive-naturally-treatment-in-mumbai": naturalMumbai,
+  "conceive-naturally-treatment-in-surat": naturalSurat,
+  "pcos-treatment-in-mumbai": pcosMumbai,
+  "pcos-treatment-in-surat": pcosSurat,
+
   "ivf-treatment-in-ahmedabad": ivfAhmedabad,
   "ivf-treatment-in-mumbai": ivfMumbai,
   "ivf-treatment-in-surat": ivfSurat,

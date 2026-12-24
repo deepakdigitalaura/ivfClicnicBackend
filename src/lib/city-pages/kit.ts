@@ -41,6 +41,8 @@ export type CitySectionKey =
   | "process"
   | "cost"
   | "siblings"
+  | "whyBfi"
+  | "videos"
   | "proof"
   | "blogs"
   | "calculators"
@@ -65,6 +67,18 @@ export type CityTreatmentView = {
   intro: string[];
   areasServed: { heading: string; blurb: string; areas: string[] };
   why: { heading: string; cards: { title: string; body: string }[] };
+  /** "Why Choose Bavishi" - reasons to choose the CLINIC (experience,
+   *  laboratory, centres, doctors, honesty), not the clinical method. The
+   *  `why` block above stays the treatment explanation; this is separate so
+   *  neither has to do the other's job. Optional: only the newer pages set it. */
+  whyBfi?: {
+    heading: string;
+    blurb?: string;
+    /** Scannable pillars, not paragraphs: an icon, a short title and three
+     *  one-line points. Each point is written as "Label - short text"; the
+     *  part before the dash is rendered bold. */
+    cards: { icon: "award" | "lab" | "map" | "shield"; title: string; points: string[] }[];
+  };
   centres: {
     name: string;
     fullName: string;
@@ -133,15 +147,30 @@ export type CityTreatmentView = {
    *  alike. The data and the heading levels are identical whichever
    *  variant runs - only the arrangement and the styling change. */
   layout: {
-    hero: "gradient" | "centred" | "split";
+    hero:
+      | "gradient" | "centred" | "split"
+      | "editorial" | "answer" | "ledger" | "band" | "mosaic" | "rule"
+      /* Dec 2026 additions, used only by the 27 pages added that month so
+       * that none of them shares a hero with the 51 older city pages. */
+      | "frame" | "overlap" | "marquee";
     why: "cards" | "splitList" | "band";
-    areas: "chips" | "grouped";
+    areas: "chips" | "grouped" | "band";
     centres: "mapCards" | "rows" | "feature";
     doctors: "grid" | "rows" | "tiles";
-    eligibility: "checklist" | "split";
+    eligibility: "checklist" | "split" | "rail";
     process: "cards" | "timeline" | "stepper";
     cost: "table" | "cards" | "panel";
-    siblings: "cards" | "list";
+    siblings: "cards" | "list" | "strip";
+    /** Optional: only the pages that put "videos" in their order set this.
+     *  The 51 earlier city pages leave it out and render no video section. */
+    whyBfi?: "cards" | "rows" | "panel";
+    videos?: "grid" | "carousel" | "tint";
+    /** Visual skin, 1-27. Changes only the colour rhythm, the card corner
+     *  radius, the section-head style and the section rhythm - never a
+     *  heading, a link or a word. Two pages built from the same section
+     *  variants therefore still do not look like each other. Omitted on the
+     *  51 pre-December city pages, which render exactly as they always have. */
+    skin?: number;
     order: CitySectionKey[];
   };
 

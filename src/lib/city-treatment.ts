@@ -42,6 +42,16 @@ export const CITY_TREATMENT_SLUGS = [
   "surgical-sperm-retrieval",
   "erectile-dysfunction",
   "varicocele",
+  /* Female factor and fertility preservation (Dec 2026) */
+  "pcos",
+  "endometriosis",
+  "low-amh",
+  "egg-freezing",
+  "fibroid",
+  "ovarian-rejuvenation",
+  "prp",
+  "cryopreservation",
+  "conceive-naturally",
 ] as const;
 
 /** The cities that get them. */
@@ -74,6 +84,15 @@ const SEO: Record<string, { term: (c: string) => string; h: string }> = {
   "surgical-sperm-retrieval": { term: (c) => `PESA, TESA and TESE in ${c}`, h: "PESA, TESA & TESE" },
   "erectile-dysfunction": { term: (c) => `erectile dysfunction treatment in ${c}`, h: "Erectile Dysfunction Treatment" },
   "varicocele": { term: (c) => `varicocele treatment in ${c}`, h: "Varicocele Treatment" },
+  "pcos": { term: (c) => `PCOS treatment in ${c}`, h: "PCOS Treatment" },
+  "endometriosis": { term: (c) => `endometriosis treatment in ${c}`, h: "Endometriosis Treatment" },
+  "low-amh": { term: (c) => `low AMH treatment in ${c}`, h: "Low AMH Treatment" },
+  "egg-freezing": { term: (c) => `egg freezing in ${c}`, h: "Egg Freezing" },
+  "fibroid": { term: (c) => `fibroid treatment in ${c}`, h: "Fibroid Treatment" },
+  "ovarian-rejuvenation": { term: (c) => `ovarian rejuvenation in ${c}`, h: "Ovarian Rejuvenation" },
+  "prp": { term: (c) => `PRP treatment in ${c}`, h: "PRP Treatment" },
+  "cryopreservation": { term: (c) => `cryopreservation in ${c}`, h: "Cryopreservation" },
+  "conceive-naturally": { term: (c) => `natural conception care in ${c}`, h: "Natural Conception Care" },
 };
 
 /** `ivf` + `ahmedabad` → `ivf-treatment-in-ahmedabad`. A few use a shorter or
