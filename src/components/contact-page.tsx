@@ -7,6 +7,7 @@ import { InquiryForm, Footer } from "@/components/home-page";
 import { SectionHead, Eyebrow, Faq } from "@/components/ivf-page";
 import { FloatingCTA, MobileBottomBar, ScrollToTop } from "@/components/conversion";
 import { Editable } from "@/components/editor/Editable";
+import { SocialLinks } from "@/components/social-links";
 
 /* `<Editable>` is inert on the public site (byte-identical) and click-to-edit
  * inside /edit/contact. `path` is the dot-path into the contact `pages` doc
@@ -133,6 +134,23 @@ export function ContactPage({ hero, faqs, cards, sectionLabels, directory: propD
             );
           })}
         </Stagger>
+      </section>
+
+      {/* Social profiles */}
+      <section className="container-px mx-auto max-w-[1400px] pb-4 md:pb-8">
+        <Reveal>
+          <div className="flex flex-col items-start gap-5 rounded-3xl border border-border/70 bg-card p-6 shadow-soft md:flex-row md:items-center md:justify-between md:p-8">
+            <div>
+              <div className="text-xs font-semibold uppercase tracking-wider text-[color:var(--rose)]">
+                Follow us
+              </div>
+              <p className="mt-1 text-base text-[color:var(--plum)]">
+                Patient stories, doctor explainers and clinic updates.
+              </p>
+            </div>
+            <SocialLinks variant="page" />
+          </div>
+        </Reveal>
       </section>
 
       {/* Contact form (reused InquiryForm) */}
