@@ -13,6 +13,8 @@
  *    gets correct, consistent schema — no hand-rolled JSON per page.
  * ===================================================================== */
 
+import { SOCIAL_SAME_AS } from "@/lib/social";
+
 export const SITE = {
   /** Canonical origin — keep in sync with next metadataBase. */
   url: "https://ivfclinic.com",
@@ -27,11 +29,12 @@ export const SITE = {
   email: "drbavishi@ivfclinic.com",
   /** WhatsApp digits for wa.me links. */
   whatsapp: "919712522289",
-  sameAs: [
-    "https://www.instagram.com/bavishifertility/",
-    "https://www.facebook.com/BavishiFertilityInstitute/",
-    "https://www.youtube.com/@BavishiFertilityInstitute",
-  ],
+  /* The clinic's six official profiles, kept in src/lib/social.ts so the
+   * footer, the contact page and this sameAs list can never drift apart.
+   * Replaces three hard-coded URLs, one of which pointed at a different
+   * Instagram handle (bavishifertility) than the clinic's own
+   * (Bavishi_ivf). Flagged to the client 30 Dec 2026. */
+  sameAs: SOCIAL_SAME_AS,
   /** Head-office address — the canonical postal address for #organization. */
   address: {
     streetAddress: "Paldi Cross Roads, Opp. Manjulal Municipal Garden",

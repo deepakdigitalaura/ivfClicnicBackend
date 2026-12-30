@@ -28,6 +28,7 @@ import { FloatingCTA, MobileBottomBar, ScrollToTop } from "@/components/conversi
 import type { Review, ReviewData, AggregateRating } from "@/lib/reviews";
 import { getBrandReviews, BRAND_LISTING_URL } from "@/lib/reviews";
 import { useFooter } from "@/components/footer-provider";
+import { SocialLinks } from "@/components/social-links";
 import { OPEN_COOKIE_PREFERENCES_EVENT } from "@/components/cookie-consent";
 import { cityHref, centresForCity, centreHref } from "@/lib/locations";
 import { PRESS_CLIPPINGS, pressHref, type PressClipping } from "@/lib/press";
@@ -2205,6 +2206,15 @@ export function Footer() {
               </ul>
             </div>
           ))}
+        </div>
+
+        {/* Social profiles. Supplied by the clinic 30 Dec 2026; the same
+            list feeds Organization.sameAs in the JSON-LD graph. */}
+        <div className="flex flex-col items-center gap-3 border-t border-border pt-8 sm:flex-row sm:justify-between">
+          <span className="text-[13px] font-semibold uppercase tracking-wider text-[color:var(--plum)]">
+            Follow Bavishi Fertility Institute
+          </span>
+          <SocialLinks variant="footer" className="justify-center sm:justify-end" />
         </div>
 
         {/* Bottom */}
