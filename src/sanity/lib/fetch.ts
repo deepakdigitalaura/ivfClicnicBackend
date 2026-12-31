@@ -140,11 +140,22 @@ export type SanityReviewData = {
  * so no centre borrows another's score. A key that isn't listed here reads
  * only its own reviews, which is what every other city does today. */
 const AHMEDABAD_CENTRES = ["paldi", "nikol", "sindhu-bhavan-road"];
+
+/* Mumbai, pooled the same way as Ahmedabad and for the same reason: the hub
+ * key held no reviews of its own, so /locations/mumbai rendered its Google
+ * section with nothing in it while its five centres had 72 reviews between
+ * them. Added 31 Dec 2026 - the client asked for the Mumbai page to show the
+ * reviews of every Mumbai location. Each centre PAGE keeps its own rating
+ * badge, which comes from that centre's own listing, so no centre borrows
+ * another's score. */
+const MUMBAI_CENTRES = ["ghatkopar", "thane", "vile-parle", "borivali", "vashi"];
+
 const REVIEW_POOLS: Record<string, string[]> = {
   ahmedabad: AHMEDABAD_CENTRES,
   paldi: AHMEDABAD_CENTRES,
   nikol: AHMEDABAD_CENTRES,
   "sindhu-bhavan-road": AHMEDABAD_CENTRES,
+  mumbai: MUMBAI_CENTRES,
 };
 
 /** Public/cached read of the accumulated Google reviews for one key. Busted

@@ -318,14 +318,14 @@ export function CenterPage({ centre, cmsBlogs, stats }: { centre: Centre | Resol
           sees the same proof without having to go up a level. */}
       {cityName && !heldAtPreviousLayout && <AboutBfiSection city={cityName} />}
 
-      {city?.region === "Gujarat" && cityName && (
+      {(city?.region === "Gujarat" || city?.region === "Maharashtra") && cityName && (
         <>
-          <LocalAwards city={cityName} />
-          <LocalPress city={cityName} />
+          <LocalAwards city={cityName} region={city.region} />
+          <LocalPress city={cityName} region={city.region} />
         </>
       )}
 
-      <ContactInfo centres={[centre]} withMap={centre.citySlug === "ahmedabad"} title={ed("sectionLabels.contactTitle", sl.contactTitle || `Contact the ${em(headingArea + " centre")}`)} subtitle={ed("sectionLabels.contactSubtitle", sl.contactSubtitle || "Call, WhatsApp or visit — we're here to help.")} />
+      <ContactInfo centres={[centre]} withMap title={ed("sectionLabels.contactTitle", sl.contactTitle || `Contact the ${em(headingArea + " centre")}`)} subtitle={ed("sectionLabels.contactSubtitle", sl.contactSubtitle || "Call, WhatsApp or visit — we're here to help.")} />
 
       {/* FAQ */}
       <section className="container-px mx-auto max-w-3xl px-0 py-8 md:py-14">
