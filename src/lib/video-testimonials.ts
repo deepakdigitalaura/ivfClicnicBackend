@@ -142,10 +142,18 @@ export const CITY_TESTIMONIALS: Record<string, VideoTestimonial[]> = {
    * sees. Previously this city rendered only the two videos that came from
    * its doctors' own lists. */
   surat: [...GUJARAT_STORIES],
-  // mumbai / vadodara: city-tagged videos exist but their YouTube IDs were
-  // not in the current channel export — add here once collected. Vadodara
-  // could draw on GUJARAT_STORIES too; left alone because nobody has asked
-  // for it and it is not in the current brief.
+
+  /* Mumbai has no city-named video of its own yet either, so it draws on
+   * the same shared stories, exactly as Surat does. Every card still shows
+   * the family's own town, and the section heading is about the centre
+   * rather than about where the families live, so nothing claims these are
+   * Mumbai patients. Added 31 Dec 2026 at the client's request; replace
+   * with Mumbai families' own videos as soon as their YouTube IDs exist. */
+  mumbai: [...GUJARAT_STORIES],
+
+  // vadodara: city-tagged videos exist but their YouTube IDs were not in
+  // the current channel export — add here once collected. It could draw on
+  // GUJARAT_STORIES too; left alone because nobody has asked for it.
 };
 
 /* ---------------------------------------------------------------------

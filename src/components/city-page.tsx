@@ -20,7 +20,6 @@ import { testimonialsForCity } from "@/lib/video-testimonials";
 import { blogsForLocation, type BlogPost } from "@/lib/blogs";
 import { ReadingCarousel } from "@/components/reading-carousel";
 import { readingForCity } from "@/lib/location-reading";
-import { CentreLocationMaps } from "@/components/centre-location-maps";
 import { AboutBfiSection } from "@/components/about-bfi-section";
 import { LocalAwards, LocalPress } from "@/components/location-credibility";
 import { CalculatorCrossLinks } from "@/components/calculator-cross-links";
@@ -31,6 +30,20 @@ const trust = [
   { icon: HeartPulse, t: "Senior promoter doctors", d: "Consult experienced fertility specialists across convenient locations." },
   { icon: Building2, t: "One-stop fertility care", d: "Tests, sonography, andrology, surgery and IVF — everything under one roof." },
 ];
+
+/* A city whose story is genuinely its own gets its own four cards rather
+ * than the institute-wide set above, which every city page was repeating
+ * word for word. Mumbai's case is the spread of centres and the award it
+ * won for this city; both are facts already on file (src/lib/locations.ts
+ * and src/lib/awards.ts). Added 31 Dec 2026 at the client's request. */
+const CITY_TRUST: Record<string, typeof trust> = {
+  mumbai: [
+    { icon: Building2, t: "Five centres across Mumbai", d: "Ghatkopar, Thane, Vile Parle, Borivali and Vashi — so scans and injections stay close to home." },
+    { icon: Award, t: "Most Trusted IVF Clinic in Mumbai", d: "Global Times Awards 2026, for excellence and leadership in healthcare." },
+    { icon: FlaskConical, t: "One embryology standard", d: "Every Mumbai centre follows the same Class 1000 lab protocol used across the institute." },
+    { icon: HeartPulse, t: "The same team through the cycle", d: "Your consultant, your scans and your transfer stay with one Mumbai team from start to finish." },
+  ],
+};
 
 /* CityPage — data-driven template for /locations/[city].
  * One City object renders the hub: overview, all centres (linked), city-wide
@@ -174,15 +187,12 @@ export function CityPage({ city, cmsBlogs, stats }: { city: City | ResolvedCity;
                 </StaggerItem>
               ))}
             </Stagger>
-            {/* No map here on Ahmedabad: each of its three centres now carries
-                its own map inside the Contact section further down, so a
-                combined map of the same three pins only repeats it. Other
-                cities keep the map they have. */}
-            {!heldAtPreviousLayout && (
-              <div className="mt-10">
-                <CentreLocationMaps centres={centres} />
-              </div>
-            )}
+            {/* No combined map here on any city. Every centre now carries its
+                own map inside the Contact section further down - that was
+                already true of Ahmedabad and became true of the rest on
+                31 Dec 2026 - so a combined map of the same pins only repeats
+                it. Mumbai briefly rendered both, which meant ten Google Maps
+                iframes on one page. */}
           </div>
         </section>
       )}
@@ -250,7 +260,7 @@ export function CityPage({ city, cmsBlogs, stats }: { city: City | ResolvedCity;
       <section className="container-px mx-auto max-w-[1400px] py-8 md:py-14">
         <SectionHead center eyebrow={ed("sectionLabels.whyEyebrow", sl.whyEyebrow || `Why Bavishi Fertility Institute ${city.name}`)} title={ed("sectionLabels.whyTitle", sl.whyTitle || `Why choose Bavishi Fertility Institute in ${em(city.name)}`)} />
         <Stagger className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {trust.map((t) => (
+          {(CITY_TRUST[city.slug] ?? trust).map((t) => (
             <StaggerItem key={t.t}>
               <div className="flex h-full flex-col rounded-3xl border border-border/70 bg-card p-7 shadow-soft transition-shadow duration-500 hover:shadow-lift">
                 <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[color:var(--rose)]/10 text-[color:var(--rose)]"><t.icon className="h-6 w-6" /></div>
@@ -273,15 +283,15 @@ export function CityPage({ city, cmsBlogs, stats }: { city: City | ResolvedCity;
         entries={centres.map((c) => ({ name: c.fullName, artRegNo: c.artRegNo, artRegHolder: c.artRegHolder, accreditations: c.accreditations }))}
       />
 
-      {city.region === "Gujarat" && (
+      {(city.region === "Gujarat" || city.region === "Maharashtra") && (
         <>
-          <LocalAwards city={city.name} />
-          <LocalPress city={city.name} />
+          <LocalAwards city={city.name} region={city.region} />
+          <LocalPress city={city.name} region={city.region} />
         </>
       )}
 
       {centres.length > 0 && (
-        <ContactInfo centres={centres} withMap={city.slug === "ahmedabad"} title={ed("sectionLabels.contactTitle", sl.contactTitle || `Contact our ${em(city.name + " centres")}`)} subtitle={ed("sectionLabels.contactSubtitle", sl.contactSubtitle || "Call, WhatsApp or visit — whichever is easiest for you.")} />
+        <ContactInfo centres={centres} withMap title={ed("sectionLabels.contactTitle", sl.contactTitle || `Contact our ${em(city.name + " centres")}`)} subtitle={ed("sectionLabels.contactSubtitle", sl.contactSubtitle || "Call, WhatsApp or visit — whichever is easiest for you.")} />
       )}
 
       {/* FAQ */}
