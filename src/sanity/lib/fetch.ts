@@ -15,7 +15,9 @@ import {
 // ponytail: time-based revalidate, not revalidateTag — sidesteps the disk
 // fetch-cache tag-busting bug on the PM2/Cloudways deploy, and keeps Sanity
 // CDN request volume bounded (free-tier quota) instead of fetching on every hit.
-const SANITY_CACHE = { next: { revalidate: 60 } } as const;
+// 300s, not 60s: at 60s the server alone made ~28k apicdn req/day (Dec 2026
+// request logs), blowing the 1M/month free quota. Content edits lag <=5 min.
+const SANITY_CACHE = { next: { revalidate: 300 } } as const;
 
 async function sanityFetch<T>(query: string, params?: Record<string, unknown>): Promise<T | null> {
   if (!process.env.NEXT_PUBLIC_SANITY_PROJECT_ID) return null;

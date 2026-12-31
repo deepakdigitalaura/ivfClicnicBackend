@@ -12,7 +12,7 @@ import type { NextRequest } from "next/server";
 type SanityRule = { source: string; destination: string; permanent: boolean };
 
 let ruleCache: { at: number; rules: SanityRule[] } | null = null;
-const CACHE_TTL = 60_000; // 1 minute
+const CACHE_TTL = 300_000; // 5 minutes — matches SANITY_CACHE, keeps apicdn quota in check
 
 async function loadSanityRules(): Promise<SanityRule[]> {
   if (ruleCache && Date.now() - ruleCache.at < CACHE_TTL) return ruleCache.rules;
