@@ -20,7 +20,8 @@ import Image from "next/image";
 import {
   MapPin, Phone, Clock, ShieldCheck, FlaskConical, CheckCircle2,
   ArrowRight, Stethoscope, ChevronRight, ExternalLink, Navigation, Quote,
-  Award, Building2, ChevronLeft,
+  Award, Building2, ChevronLeft, Microscope, Layers, Dna, Droplet,
+  RefreshCcw, TestTube,
 } from "lucide-react";
 import { useRef } from "react";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion";
@@ -1049,96 +1050,88 @@ export function EligibilityRail({ v }: { v: V }) {
 
 /* ===================== SIBLINGS ==================================== */
 
-/** Siblings as a single horizontal strip of linked rows, two per line on
- *  desktop, with the note under the label. Third variant, added 23 Dec
- *  2026 alongside EligibilityRail and AreasBand. */
-export function SiblingsStrip({ v }: { v: V }) {
+/* All three siblings variants render the same card grid as of 31 Dec
+ * 2026: the client asked for the "IVF and its related techniques" grid
+ * on /treatments/ivf to be used for this section on every city page.
+ * The three exports are kept so CityTreatmentView["layout"].siblings and
+ * the dispatcher in city-treatment-page.tsx do not have to change, and
+ * so the per-page section TONE (set by the skin, from the section's
+ * position) still varies. Only the card design is now shared.
+ * The words, links and heading levels are untouched. */
+
+/** Icon per related-treatment slug. ICSI, blastocyst transfer and PGT
+ *  deliberately reuse the icons /treatments/ivf already gives them, so a
+ *  reader moving between the two pages sees the same mark. */
+const SIBLING_ICONS: Record<string, typeof Microscope> = {
+  ivf: FlaskConical,
+  icsi: Microscope,
+  iui: Droplet,
+  pgt: Dna,
+  "ivf-failure": RefreshCcw,
+  "blastocyst-transfer": Layers,
+  azoospermia: TestTube,
+};
+
+/** Pulls the treatment slug out of "/icsi-treatment-in-ahmedabad". Any
+ *  slug without its own icon falls back to the stethoscope rather than
+ *  rendering an empty chip. */
+function siblingIcon(href: string) {
+  const m = /^\/(.+?)-treatment-in-/.exec(href);
+  return (m && SIBLING_ICONS[m[1]]) || Stethoscope;
+}
+
+function SiblingsGrid({ v }: { v: V }) {
   return (
-    <Shell tone="ivory">
-      <Reveal>
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <h2 className="font-display text-3xl leading-tight text-[color:var(--plum)] md:text-4xl">
-            {v.siblings.heading}
-          </h2>
-          <p className="max-w-md text-sm leading-relaxed text-muted-foreground">{v.siblings.blurb}</p>
-        </div>
-      </Reveal>
-      <Stagger className="mt-8 grid gap-px overflow-hidden rounded-[var(--ct-r2,1rem)] border border-border bg-border md:grid-cols-2">
-        {v.siblings.items.map((sx) => (
-          <StaggerItem key={sx.href}>
-            <a
-              href={sx.href}
-              className="group flex h-full items-start gap-4 bg-white px-6 py-5 transition hover:bg-[color:var(--color-ivory)]"
-            >
-              <ArrowRight className="mt-1 h-4 w-4 shrink-0 text-[color:var(--rose)] transition-transform group-hover:translate-x-1" />
-              <span>
-                <span className="block text-[15px] font-semibold text-[color:var(--plum)]">{sx.label}</span>
-                <span className="mt-1 block text-sm leading-relaxed text-muted-foreground">{sx.note}</span>
-              </span>
-            </a>
-          </StaggerItem>
-        ))}
+    <>
+      <SectionHead eyebrow="More options" title={v.siblings.heading} subtitle={v.siblings.blurb} />
+      <Stagger className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {v.siblings.items.map((s) => {
+          const Icon = siblingIcon(s.href);
+          return (
+            <StaggerItem key={s.href}>
+              <a
+                href={s.href}
+                className="group flex h-full flex-col rounded-3xl border border-border/70 bg-card p-7 shadow-soft transition-all duration-300 hover:-translate-y-1.5 hover:shadow-lift"
+              >
+                <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[color:var(--rose)]/10 text-[color:var(--rose)]">
+                  <Icon className="h-6 w-6" />
+                </div>
+                <h3 className="mt-5 text-lg font-semibold text-[color:var(--plum)] transition-colors group-hover:text-[color:var(--rose)]">
+                  {s.label}
+                </h3>
+                <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">{s.note}</p>
+                <span className="mt-auto inline-flex items-center gap-1.5 pt-5 text-xs font-semibold text-[color:var(--rose)]">
+                  Read more <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                </span>
+              </a>
+            </StaggerItem>
+          );
+        })}
       </Stagger>
-    </Shell>
+    </>
   );
 }
 
 export function SiblingsCards({ v }: { v: V }) {
   return (
     <Shell tone="plain">
-      <SectionHead eyebrow="More options" title={v.siblings.heading} subtitle={v.siblings.blurb} />
-      <Stagger className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-        {v.siblings.items.map((s) => (
-          <StaggerItem key={s.href}>
-            <a
-              href={s.href}
-              className="group flex h-full flex-col rounded-[var(--ct-r2,1rem)] border border-border bg-white p-6 shadow-soft transition hover:shadow-lift"
-            >
-              <h3 className="text-base font-semibold text-[color:var(--plum)] group-hover:text-[color:var(--rose)]">
-                {s.label}
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.note}</p>
-              <span className="mt-auto inline-flex items-center gap-1.5 pt-4 text-xs font-semibold text-[color:var(--rose)]">
-                Read more <ArrowRight className="h-3.5 w-3.5" />
-              </span>
-            </a>
-          </StaggerItem>
-        ))}
-      </Stagger>
+      <SiblingsGrid v={v} />
     </Shell>
   );
 }
 
-/** A compact linked list — lighter than the card grid. Heading sits on
- *  top rather than in a left column, which used to scroll empty. */
 export function SiblingsList({ v }: { v: V }) {
   return (
     <Shell tone="rose">
-      <Reveal>
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[color:var(--rose)]">More options</p>
-        <h2 className="mt-3 max-w-3xl font-display text-3xl leading-tight text-[color:var(--plum)]">
-          {v.siblings.heading}
-        </h2>
-        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">{v.siblings.blurb}</p>
-      </Reveal>
-      <ul className="mt-8 grid gap-3 md:grid-cols-2">
-        {v.siblings.items.map((s) => (
-          <li key={s.href}>
-            <a
-              href={s.href}
-              className="group flex h-full items-center gap-4 rounded-[var(--ct-r2,1rem)] border border-border bg-white px-5 py-4 shadow-soft transition hover:shadow-lift"
-            >
-              <div className="min-w-0 flex-1">
-                <h3 className="text-sm font-semibold text-[color:var(--plum)] group-hover:text-[color:var(--rose)]">
-                  {s.label}
-                </h3>
-                <p className="mt-1 text-[13px] leading-relaxed text-muted-foreground">{s.note}</p>
-              </div>
-              <ChevronRight className="h-4 w-4 shrink-0 text-[color:var(--rose)]" />
-            </a>
-          </li>
-        ))}
-      </ul>
+      <SiblingsGrid v={v} />
+    </Shell>
+  );
+}
+
+export function SiblingsStrip({ v }: { v: V }) {
+  return (
+    <Shell tone="ivory">
+      <SiblingsGrid v={v} />
     </Shell>
   );
 }
