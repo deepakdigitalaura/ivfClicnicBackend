@@ -1,5 +1,6 @@
 import "server-only";
-import { client } from "./client";
+import { client, directClient, isCdnQuotaError } from "./client";
+import type { SanityClient } from "next-sanity";
 import {
   ROBOTS_QUERY,
   SCRIPTS_QUERY,
@@ -17,10 +18,22 @@ import {
 // CDN request volume bounded (free-tier quota) instead of fetching on every hit.
 const SANITY_CACHE = { next: { revalidate: 60 } } as const;
 
+/** Runs a read on the CDN client, and repeats it against the uncached API
+ *  host if - and only if - the CDN refused because the plan's CDN request
+ *  quota is exhausted. Any other error is left to the caller. */
+async function withCdnFallback<T>(run: (c: SanityClient) => Promise<T>): Promise<T> {
+  try {
+    return await run(client);
+  } catch (err) {
+    if (!isCdnQuotaError(err)) throw err;
+    return await run(directClient);
+  }
+}
+
 async function sanityFetch<T>(query: string, params?: Record<string, unknown>): Promise<T | null> {
   if (!process.env.NEXT_PUBLIC_SANITY_PROJECT_ID) return null;
   try {
-    return await client.fetch<T>(query, params ?? {}, SANITY_CACHE);
+    return await withCdnFallback((c) => c.fetch<T>(query, params ?? {}, SANITY_CACHE));
   } catch {
     return null;
   }
@@ -379,14 +392,16 @@ export const getSanityBlogsPage = async (page: number, limit: number, categorySl
     ? `_type == "blog" && status != "draft" && categorySlug == $categorySlug`
     : `_type == "blog" && status != "draft" && categorySlug != "cme"`;
   try {
-    const [docs, total] = await Promise.all([
-      client.fetch<SanityBlog[]>(
-        `*[${filter}] | order(publishedAt desc)[${offset}...${offset + limit}]{ ${BLOG_FIELDS} }`,
-        { categorySlug },
-        SANITY_CACHE,
-      ),
-      client.fetch<number>(`count(*[${filter}])`, { categorySlug }, SANITY_CACHE),
-    ]);
+    const [docs, total] = await withCdnFallback((c) =>
+      Promise.all([
+        c.fetch<SanityBlog[]>(
+          `*[${filter}] | order(publishedAt desc)[${offset}...${offset + limit}]{ ${BLOG_FIELDS} }`,
+          { categorySlug },
+          SANITY_CACHE,
+        ),
+        c.fetch<number>(`count(*[${filter}])`, { categorySlug }, SANITY_CACHE),
+      ]),
+    );
     return { docs: docs ?? [], total: total ?? 0 };
   } catch {
     return { docs: [], total: 0 };
@@ -398,10 +413,12 @@ export type BlogCategoryCount = { slug: string; title: string; count: number };
 export const getSanityBlogCategories = async () => {
   if (!process.env.NEXT_PUBLIC_SANITY_PROJECT_ID) return [];
   try {
-    const rows = await client.fetch<{ categorySlug: string | null; categoryTitle: string | null }[]>(
-      `*[_type == "blog" && status != "draft" && defined(categorySlug)]{ categorySlug, categoryTitle }`,
-      {},
-      SANITY_CACHE,
+    const rows = await withCdnFallback((c) =>
+      c.fetch<{ categorySlug: string | null; categoryTitle: string | null }[]>(
+        `*[_type == "blog" && status != "draft" && defined(categorySlug)]{ categorySlug, categoryTitle }`,
+        {},
+        SANITY_CACHE,
+      ),
     );
     const counts = new Map<string, BlogCategoryCount>();
     for (const r of rows) {
@@ -714,10 +731,12 @@ export const getSanityRelatedBlogs = async (currentSlug: string, categorySlug: s
     const params = categorySlug ? { currentSlug, categorySlug } : { currentSlug };
 
     const candidates =
-      (await client.fetch<{ slug: string }[]>(
-        `*[${filter}] | order(publishedAt desc){ slug }`,
-        params,
-        SANITY_CACHE,
+      (await withCdnFallback((c) =>
+        c.fetch<{ slug: string }[]>(
+          `*[${filter}] | order(publishedAt desc){ slug }`,
+          params,
+          SANITY_CACHE,
+        ),
       )) ?? [];
 
     // The assigned under-linked page is ADDED to the usual three rather than
