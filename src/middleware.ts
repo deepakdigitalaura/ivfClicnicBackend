@@ -25,9 +25,14 @@ async function loadSanityRules(): Promise<SanityRule[]> {
     const query = encodeURIComponent(
       `*[_type == "redirectsConfig"][0]{rules[enabled == true]{source,destination,permanent}}`,
     );
-    const res = await fetch(
-      `https://${projectId}.apicdn.sanity.io/v2024-01-01/data/query/${dataset}?query=${query}`,
-    );
+    const path = `/v2024-01-01/data/query/${dataset}?query=${query}`;
+    let res = await fetch(`https://${projectId}.apicdn.sanity.io${path}`);
+    /* 402 = the plan's CDN request quota is spent. The API host has its own
+     * separate quota, so retry there rather than dropping every redirect.
+     * On 31 Dec 2026 this exact 402 silently disabled all 627 rules. */
+    if (res.status === 402) {
+      res = await fetch(`https://${projectId}.api.sanity.io${path}`);
+    }
     if (!res.ok) return ruleCache?.rules ?? [];
     const data = (await res.json()) as { result?: { rules?: SanityRule[] } };
     const rules = data?.result?.rules ?? [];
