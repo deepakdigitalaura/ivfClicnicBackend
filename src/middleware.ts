@@ -45,6 +45,33 @@ async function loadSanityRules(): Promise<SanityRule[]> {
 
 const norm = (p: string) => (p.length > 1 && p.endsWith("/") ? p.slice(0, -1) : p);
 
+/* Puts a path into one comparable form before it is matched against a rule.
+ * For an ASCII URL this is just norm(). For the 18 live rules whose source
+ * is Gujarati or Hindi it is the whole ball game, because two things stop a
+ * plain string compare from ever succeeding:
+ *   - the browser sends the path percent-encoded, while the rule saved in
+ *     Sanity holds raw Unicode, so "/gu/%E0%AA%AA..." never equalled
+ *     "/gu/પીસીઓએસ";
+ *   - the same Gujarati or Hindi text can be stored in two Unicode forms
+ *     (NFC and NFD) that look identical on screen but compare unequal.
+ * Both sides go through this, so either form of either side matches. Those
+ * 18 rules had never once fired - they returned 404 from the day the
+ * Next.js site replaced WordPress until this was fixed on 31 Dec 2026. */
+function canon(p: string): string {
+  let s = p;
+  try {
+    s = decodeURIComponent(s);
+  } catch {
+    /* a malformed %-escape: leave it as it came in rather than throwing */
+  }
+  try {
+    s = s.normalize("NFC");
+  } catch {
+    /* normalize is universally available on this runtime; belt and braces */
+  }
+  return norm(s);
+}
+
 export async function middleware(request: NextRequest): Promise<NextResponse> {
   const host = request.headers.get("x-forwarded-host") ?? request.headers.get("host");
   const proto = request.headers.get("x-forwarded-proto");
@@ -73,16 +100,20 @@ export async function middleware(request: NextRequest): Promise<NextResponse> {
 
   const rawPathname = request.nextUrl.pathname;
   const pathname = norm(rawPathname);
+  /* The decoded, NFC-normalised form of the same path - what rule sources
+   * are compared against. Kept separate from `pathname`, which the
+   * self-redirect guard below still uses for the destination check. */
+  const canonPathname = canon(rawPathname);
   const rules = await loadSanityRules();
 
   for (const rule of rules) {
     if (!rule.source || !rule.destination) continue;
-    if (norm(rule.source) !== pathname) continue;
+    if (canon(rule.source) !== canonPathname) continue;
     // A rule whose destination normalizes to the same path as its source
     // (e.g. "/x/" -> "/x") would just redirect a page to itself once
     // trailing slashes are normalized on both sides above — skip it rather
     // than issuing a pointless (and potentially looping) redirect.
-    if (!/^https?:\/\//i.test(rule.destination) && norm(rule.destination) === pathname) continue;
+    if (!/^https?:\/\//i.test(rule.destination) && canon(rule.destination) === canonPathname) continue;
 
     if (/^https?:\/\//i.test(rule.destination)) {
       return NextResponse.redirect(rule.destination, { status: rule.permanent ? 301 : 302 });
