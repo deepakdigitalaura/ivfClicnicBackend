@@ -7,7 +7,7 @@ import { SiteHeader } from "@/components/site-header";
 import { Doctors, SuccessStories, VideoHub, StatsStrip, Footer, InquiryForm } from "@/components/home-page";
 import { SectionHead, Eyebrow, Faq } from "@/components/ivf-page";
 import { FloatingCTA, MobileBottomBar, ScrollToTop } from "@/components/conversion";
-import { GoogleReviews, CentreGallery, ContactInfo, TreatmentsOffered, AvailableServicesSection, AccreditationStrip } from "@/components/location-sections";
+import { GoogleReviews, CentreGallery, ContactInfo, TreatmentsOffered, AvailableServicesSection, AccreditationStrip, CityTreatmentPages } from "@/components/location-sections";
 import { Editable, EditableImage } from "@/components/editor/Editable";
 import { useEdit } from "@/components/editor/edit-context";
 import type { City } from "@/lib/locations";
@@ -225,6 +225,12 @@ export function CityPage({ city, cmsBlogs, stats }: { city: City | ResolvedCity;
           subtitle={ed("sectionLabels.doctorsSubtitle", sl.doctorsSubtitle || `Fertility specialists across our ${city.name} centres.`)}
         />
       )}
+
+      {/* The city's own treatment pages - every "<treatment> in <city>" page this
+          city has. Sits after the doctors so the page reads people-first and the
+          link grid does not interrupt Treatments -> Maternity -> Doctors.
+          Renders nothing for a city with no such pages. */}
+      <CityTreatmentPages citySlug={city.slug} tone="white" />
 
       {cityStories.length > 0 && (
         <SuccessStories

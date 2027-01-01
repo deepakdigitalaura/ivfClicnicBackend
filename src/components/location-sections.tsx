@@ -12,6 +12,7 @@ import { cityBySlug } from "@/lib/locations";
 import type { LocationSectionLabels } from "@/lib/location-content";
 import type { Review, ReviewData, AggregateRating } from "@/lib/reviews";
 import { treatmentCardData } from "@/lib/treatments";
+import { cityTreatmentLinks, cityTreatmentPageName } from "@/lib/city-treatment-pages";
 import { type WomensHealthService, serviceHref } from "@/lib/womens-health";
 
 /* ---------- Google "G" logo (official 4-colour) ---------- */
@@ -718,6 +719,46 @@ export function TreatmentsOffered({ slugs, area, labels, city }: {
           );
         })}
       </Stagger>
+    </section>
+  );
+}
+
+/* ---------- City treatment pages (real internal links to the 78 city pages) ----------
+ * The city-specific treatment pages (/ivf-treatment-in-ahmedabad and the rest) had no
+ * link from any location page: they were reachable only from the sitemap and from each
+ * other. This section closes that, listing every such page for the city this location
+ * belongs to. It reuses the homepage <TreatmentCard> verbatim, so it reads as part of
+ * the page rather than a link dump, and each card is a crawlable internal link which
+ * strengthens Location -> City treatment page relevance in both directions.
+ *
+ * Distinct from <TreatmentsOffered> above: that one links the city-neutral /treatments
+ * hub pages for the handful of services this centre lists. This one links the city
+ * pages, which answer the "<treatment> in <city>" searches. */
+export function CityTreatmentPages({ citySlug, tone = "white" }: {
+  citySlug: string;
+  tone?: "plain" | "tint" | "white";
+}) {
+  const links = cityTreatmentLinks(citySlug);
+  const cityName = cityTreatmentPageName(citySlug);
+  if (!links.length || !cityName) return null;
+  const bg = tone === "white" ? "bg-white" : tone === "tint" ? "bg-[color:var(--rose-soft)]/40" : "";
+  return (
+    <section className={`${bg} py-8 md:py-14`}>
+      <div className="container-px mx-auto max-w-[1400px]">
+        <SectionHead
+          center
+          eyebrow={`Treatments in ${cityName}`}
+          title={<>Fertility Treatments at <em className="font-display italic text-[color:var(--rose)]">Bavishi Fertility Institute, {cityName}</em></>}
+          subtitle={`Each page covers one treatment in detail: who it helps, how the cycle works, what it costs, and the doctors and centres in ${cityName} who provide it.`}
+        />
+        <Stagger className="mt-9 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3" stagger={0.03}>
+          {links.map((l) => (
+            <StaggerItem key={l.slug}>
+              <TreatmentCard icon={l.icon} title={l.title} desc={l.desc} href={l.href} />
+            </StaggerItem>
+          ))}
+        </Stagger>
+      </div>
     </section>
   );
 }
