@@ -29,7 +29,7 @@ export function macsAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "MACS Sperm Selection in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "MACS Sperm Selection in",
       h1Em: "Ahmedabad",
       lead:
@@ -40,8 +40,8 @@ export function macsAhmedabad(): CityTreatmentView {
     introHeading: "MACS Sperm Selection in Ahmedabad - What It Does",
     intro: [
       "MACS stands for magnetic-activated cell sorting. It addresses a problem that an ordinary semen report cannot see. Count, motility and morphology tell you how many sperm there are, how well they swim and what shape they are - but none of those reveal whether the DNA inside is intact. A sperm can look and swim perfectly while carrying fragmented genetic material, and that fragmentation is one of the explanations for embryos that arrest, fail to implant, or miscarry.",
-      "The technique works on a biological marker. When a cell begins the process of programmed death, apoptosis, it exposes a molecule called phosphatidylserine on its outer surface long before it stops moving. MACS uses magnetic beads coated with annexin V, which binds specifically to that molecule. The prepared sample is passed through a magnetic column: sperm that have begun to die are held back, and those that have not pass through. The embryologist then performs ICSI from a population with a meaningfully lower proportion of apoptotic cells.",
-      "We are deliberate about when to offer it. The evidence is reasonable but not overwhelming, and it is strongest in the men it was designed for - those with documented high DNA fragmentation, or a history of good eggs producing poor embryos. Offering MACS to every couple regardless of their test results would be selling a sorting step to men whose sperm do not need sorting. At Paldi it is added to an ICSI cycle when the fragmentation index, or the pattern of previous cycles, supports it.",
+      "The technique works on a biological marker. When a cell begins the process of programmed death, apoptosis, it exposes a molecule called phosphatidylserine on its outer surface long before it stops moving. MACS uses magnetic beads coated with annexin V, which binds specifically to that molecule. The prepared sample is passed through a magnetic column: sperm that have begun to die are held back, and those that have not pass through. The embryologist then performs ICSI from a population with a meaningfully lower proportion of apoptotic cells. If you want to read further: [PICSI, IMSI, MACS & Spindle View ICSI: Which Technique, and When](/blogs/picsi-imsi-macs-spindle-view-icsi-compared).",
+      "We are deliberate about when to offer it. The evidence is reasonable but not overwhelming, and it is strongest in the men it was designed for - those with documented high DNA fragmentation, or a history of good eggs producing poor embryos. Offering MACS to every couple regardless of their test results would be selling a sorting step to men whose sperm do not need sorting. At Paldi it is added to an ICSI cycle when the fragmentation index, or the pattern of previous cycles, supports it. We explain it in full on our [MACS](/treatments/macs) page. You can see each centre, with maps, on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -61,8 +61,8 @@ export function macsAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Where MACS Is Performed in Ahmedabad",
-    doctorsHeading: "Embryology and Andrology Team in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Embryology and Andrology Team at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "The decision to use MACS is made jointly by the clinician and the embryologist, on the fragmentation result and the cycle history.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "MACS Sperm Selection"),
 
@@ -81,7 +81,7 @@ export function macsAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "How a MACS Cycle Runs",
+      heading: "The MACS Sperm Selection Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Test, decide, sort, inject - the sorting step sits between preparation and ICSI.",
       steps: [
         { title: "DNA fragmentation testing", body: "The index is measured on a fresh sample. This is the test that justifies the technique, and it is done before the cycle rather than during it." },
@@ -93,7 +93,7 @@ export function macsAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "The other laboratory techniques used alongside or instead of MACS.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "macs"),
     },
@@ -144,7 +144,7 @@ export function macsMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "MACS Sperm Selection in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "MACS Sperm Selection for IVF in",
       h1Em: "Mumbai",
       lead:
@@ -155,8 +155,8 @@ export function macsMumbai(): CityTreatmentView {
     introHeading: "MACS in Mumbai - An Add-On We Use Selectively",
     intro: [
       "Advanced sperm selection techniques are among the most heavily sold items in Indian IVF, and MACS is one of them. That is unfortunate, because it is a genuinely useful technique for a specific group of men - and bundling it into every cycle as standard both wastes money and undermines the credibility of the evidence behind it.",
-      "What it does is precise. A conventional semen analysis measures count, motility and morphology, none of which say anything about whether the DNA inside the sperm is intact. Fragmented DNA is one of the recognised reasons that embryos arrest, fail to implant or miscarry despite good eggs. MACS targets this by exploiting a marker of early cell death: sperm entering apoptosis expose phosphatidylserine on their surface before they lose motility. Magnetic beads coated with annexin V bind to it, and a magnetic column holds those sperm back while the others pass through.",
-      "The result is that the embryologist performing ICSI is choosing from a population with fewer apoptotic sperm. The published evidence for improved outcomes is reasonable rather than conclusive, and it is strongest where fragmentation is genuinely raised. So at Ghatkopar, where our Mumbai embryology laboratory sits, MACS is offered on the basis of a DNA fragmentation index or a cycle history that clearly points to a sperm DNA problem - and declined where neither is present. We would rather tell you it does not apply than add it to the invoice.",
+      "What it does is precise. A conventional semen analysis measures count, motility and morphology, none of which say anything about whether the DNA inside the sperm is intact. Fragmented DNA is one of the recognised reasons that embryos arrest, fail to implant or miscarry despite good eggs. MACS targets this by exploiting a marker of early cell death: sperm entering apoptosis expose phosphatidylserine on their surface before they lose motility. Magnetic beads coated with annexin V bind to it, and a magnetic column holds those sperm back while the others pass through. Related reading: [When is MACS most useful? Indications, Ideal candidates & Limitations](/blogs/when-is-macs-most-useful-indications-ideal-candidates-limitations).",
+      "The result is that the embryologist performing ICSI is choosing from a population with fewer apoptotic sperm. The published evidence for improved outcomes is reasonable rather than conclusive, and it is strongest where fragmentation is genuinely raised. So at Ghatkopar, where our **Mumbai** embryology laboratory sits, MACS is offered on the basis of a DNA fragmentation index or a cycle history that clearly points to a sperm DNA problem - and declined where neither is present. We would rather tell you it does not apply than add it to the invoice. Full detail sits on our [MACS](/treatments/macs) page. Addresses and timings for all our centres are on the [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -176,8 +176,8 @@ export function macsMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "MACS and Embryology Across Mumbai",
-    doctorsHeading: "Embryology and Male Fertility Team in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Embryology and Male Fertility Team at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "The clinician and the embryologist decide together whether MACS is justified for your cycle, on the fragmentation result and the history.",
     doctors: doctorsFor("mumbai", "Mumbai", "MACS Sperm Selection"),
 
@@ -195,7 +195,7 @@ export function macsMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Laboratory Steps",
+      heading: "The MACS Sperm Selection Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Where the sorting sits in an ICSI cycle, and what happens at each stage.",
       steps: [
         { title: "Fragmentation index measured", body: "Tested on a fresh sample ahead of the cycle, so the decision is made on data rather than during the egg collection." },
@@ -207,7 +207,7 @@ export function macsMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "The other sperm selection and embryology techniques we use.",
       items: siblingsFor("mumbai", "Mumbai", "macs"),
     },
@@ -269,8 +269,8 @@ export function macsSurat(): CityTreatmentView {
     introHeading: "MACS Sperm Selection for Surat Patients",
     intro: [
       "Couples arrive at Lal Darwaja having been offered a list of laboratory add-ons elsewhere, usually without anybody explaining which of them applies to their particular problem. MACS is a real technique with a real indication, and it is worth understanding what that indication is before agreeing to it.",
-      "The problem MACS addresses is invisible to a standard semen report. Count, motility and morphology describe how many sperm there are, how well they move and what they look like. None of them say whether the DNA inside is intact. Fragmented sperm DNA is one of the recognised explanations for embryos that arrest, fail to implant or miscarry when the eggs are good - and a sperm with fragmented DNA often swims and looks entirely normal, which is why neither the report nor the embryologist's microscope can exclude it.",
-      "MACS works by catching a marker of early cell death. Sperm entering apoptosis expose phosphatidylserine on their surface before motility fails. Magnetic beads coated with annexin V bind to it, and a magnetic column holds those sperm back while the rest pass through, so ICSI is performed from a cleaner population. We decide on it from a DNA fragmentation index, or from a cycle history that points clearly at a sperm DNA problem - and alongside it we look for the treatable causes of fragmentation, because industrial heat exposure, tobacco and untreated varicocele are common in the men we see here and all of them raise the index.",
+      "The problem MACS addresses is invisible to a standard semen report. Count, motility and morphology describe how many sperm there are, how well they move and what they look like. None of them say whether the DNA inside is intact. Fragmented sperm DNA is one of the recognised explanations for embryos that arrest, fail to implant or miscarry when the eggs are good - and a sperm with fragmented DNA often swims and looks entirely normal, which is why neither the report nor the embryologist's microscope can exclude it. We cover this in more depth here: [PICSI, IMSI, MACS & Spindle View ICSI: Which Technique, and When](/blogs/picsi-imsi-macs-spindle-view-icsi-compared).",
+      "MACS works by catching a marker of early cell death. Sperm entering apoptosis expose phosphatidylserine on their surface before motility fails. Magnetic beads coated with annexin V bind to it, and a magnetic column holds those sperm back while the rest pass through, so ICSI is performed from a cleaner population. We decide on it from a DNA fragmentation index, or from a cycle history that points clearly at a sperm DNA problem - and alongside it we look for the treatable causes of fragmentation, because industrial heat exposure, tobacco and untreated varicocele are common in the men we see here and all of them raise the index. See our [MACS](/treatments/macs) page for the full picture. Every Bavishi centre in the city is listed on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -290,8 +290,8 @@ export function macsSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "Our Surat Centre",
-    doctorsHeading: "Fertility and Andrology Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Fertility and Andrology Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The Lal Darwaja team assesses the fragmentation result with institute embryology input before MACS is added to a cycle.",
     doctors: doctorsFor("surat", "Surat", "MACS Sperm Selection"),
 
@@ -309,7 +309,7 @@ export function macsSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "What Happens, Step by Step",
+      heading: "The MACS Sperm Selection Process at Bavishi Fertility Institute, Surat",
       blurb: "The sorting step sits between sample preparation and the injection itself.",
       steps: [
         { title: "DNA fragmentation testing", body: "Measured on a fresh sample before the cycle, so the decision rests on a result rather than on the day's convenience." },
@@ -321,7 +321,7 @@ export function macsSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "What else is considered when sperm DNA is the suspected problem.",
       items: siblingsFor("surat", "Surat", "macs"),
     },

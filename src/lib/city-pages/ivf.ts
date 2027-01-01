@@ -40,19 +40,19 @@ export function ivfAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "IVF Centre in Ahmedabad",
-      h1: "Best IVF and Fertility Centre in",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
+      h1: "IVF Treatment in",
       h1Em: "Ahmedabad",
       lead:
         "Three centres across the city, one flagship laboratory, and the same senior doctors who have practised IVF in Ahmedabad since 1998.",
       badges: ["Since 1998", "3 centres in Ahmedabad", "Class 1000 IVF laboratory", "3 ART-registered clinics"],
     },
 
-    introHeading: "IVF Treatment in Ahmedabad at Bavishi Fertility Institute",
+    introHeading: "IVF Centre in Ahmedabad \u2014 Paldi, Sindhu Bhavan Road and Nikol",
     intro: [
-      "Bavishi Fertility Institute has run an IVF centre in Ahmedabad since 1998, longer than any other private fertility practice in the city. The head office at Paldi Cross Roads is still where the laboratory sits, and it is still where most of the city's complex cases are handled.",
-      "There are three Bavishi centres in Ahmedabad — Paldi, Sindhu Bhavan Road in Bodakdev, and Nikol on the east side. All three are registered under the National ART Registry, and all three are staffed by the same clinical team, so where you consult is a question of which side of the city you live on rather than which doctors you get.",
-      "If you are comparing IVF centres in Ahmedabad, the two questions worth asking any clinic are who runs the embryology laboratory and how long they have been doing it. Our laboratory at Paldi is a Class 1000 clean-room facility, and the embryology team reports to Dr Himanshu Bavishi, who performed Gujarat's early IVF work and still reviews cycles here.",
+      "Bavishi Fertility Institute has run an **IVF centre in Ahmedabad** since 1998, longer than any other private fertility practice in the city. The head office at Paldi Cross Roads is still where the laboratory sits, and it is still where most of the city's complex cases are handled.",
+      "There are three Bavishi centres in [Ahmedabad](/locations/ahmedabad) — Paldi, Sindhu Bhavan Road in Bodakdev, and Nikol on the east side. All three are registered under the National ART Registry, and all three are staffed by the same clinical team, so where you consult is a question of which side of the city you live on rather than which doctors you get. We cover this in more depth here: [Best IVF Centres in Gujarat: What to Compare in 2026](/blogs/best-ivf-centres-in-gujarat-how-to-compare).",
+      "If you are comparing the **best IVF centres in Ahmedabad**, the two questions worth asking any clinic are who runs the embryology laboratory and how long they have been doing it. Couples looking for the **best IVF doctor in Ahmedabad** usually find their answer in those two replies. Our laboratory at Paldi is a Class 1000 clean-room facility, and the embryology team reports to Dr Himanshu Bavishi, who performed Gujarat's early [IVF](/treatments/ivf) work and still reviews cycles here.",
     ],
 
     areasServed: {
@@ -63,7 +63,7 @@ export function ivfAhmedabad(): CityTreatmentView {
     },
 
     why: {
-      heading: "Why Couples Choose Our IVF Hospital in Ahmedabad",
+      heading: "Why Couples Choose Bavishi Fertility Institute for IVF in Ahmedabad",
       cards: [
         {
           title: "The longest-running IVF practice in the city",
@@ -85,14 +85,14 @@ export function ivfAhmedabad(): CityTreatmentView {
     },
 
     centres,
-    centresHeading: "Our IVF Clinics and Fertility Centres in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute IVF Centres in Ahmedabad",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "IVF"),
-    doctorsHeading: "Best IVF Doctors in Ahmedabad",
+    doctorsHeading: "IVF Doctors at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb:
       "These are the specialists who consult at our Ahmedabad centres. Several of them have practised here since the institute opened, and the founding doctors still take cases personally rather than only supervising.",
 
     eligibility: {
-      heading: "When Is IVF the Right Infertility Treatment in Ahmedabad?",
+      heading: "Who Should Consider IVF Treatment in Ahmedabad?",
       intro:
         "IVF is not the first answer for every couple, and a good clinic will say so. These are the situations where it is usually the appropriate treatment rather than an escalation:",
       items: [
@@ -107,7 +107,7 @@ export function ivfAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "IVF Treatment Process in Ahmedabad, Step by Step",
+      heading: "The IVF Treatment Process at Bavishi Fertility Institute, Ahmedabad",
       blurb:
         "A full cycle takes roughly three weeks from the start of stimulation to the transfer, with eight to ten visits. Scans and consultations happen at whichever centre you have chosen; retrieval and transfer happen at Paldi, where the laboratory is.",
       steps: [
@@ -134,7 +134,7 @@ export function ivfAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Other Fertility Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "IVF is one route. Depending on the diagnosis, one of these may be the better or the cheaper first step.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "ivf"),
     },
@@ -225,19 +225,19 @@ export function ivfMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "IVF Centre in Mumbai",
-      h1: "Best IVF and Fertility Centre in",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
+      h1: "IVF Treatment in",
       h1Em: "Mumbai",
       lead:
         "Five centres from Borivali to Vashi, so the eight to ten visits an IVF cycle needs do not turn into a daily journey across the city.",
       badges: ["5 centres across MMR", "ART-registered laboratory", "Ghatkopar · Borivali · Vile Parle", "Thane · Navi Mumbai"],
     },
 
-    introHeading: "IVF Treatment in Mumbai, Thane and Navi Mumbai",
+    introHeading: "IVF Centre in Mumbai \u2014 Ghatkopar, Thane, Vile Parle, Borivali and Vashi",
     intro: [
-      "Bavishi Fertility Institute runs five fertility centres across the Mumbai metropolitan region — Ghatkopar and Vile Parle in the city, Borivali in the north-west, Thane, and Vashi in Navi Mumbai. The IVF laboratory is at Ghatkopar East.",
-      "The reason for five locations rather than one flagship is practical. An IVF cycle is not a single appointment: it is eight to ten visits over roughly three weeks, several of them early-morning scans at short notice. In Mumbai, a clinic an hour away in traffic is a clinic you will come to resent by day twelve. Consultations and monitoring happen at whichever centre is nearest you; only retrieval and transfer need the laboratory.",
-      "If you are searching for an IVF centre in Mumbai or a fertility specialist near you, it is worth separating the two things you are actually buying — the clinical judgement of the doctor, and the quality of the embryology laboratory. Ours is one laboratory serving all five centres, under the same embryology standards used at the institute's Gujarat units, which have run since 1998.",
+      "Bavishi Fertility Institute runs five **IVF centres in Mumbai** and the wider metropolitan region — Ghatkopar and Vile Parle in the city, Borivali in the north-west, Thane, and Vashi in Navi [Mumbai](/locations/mumbai). The [IVF](/treatments/ivf) laboratory is at Ghatkopar East.",
+      "The reason for five locations rather than one flagship is practical. An IVF cycle is not a single appointment: it is eight to ten visits over roughly three weeks, several of them early-morning scans at short notice. In Mumbai, a clinic an hour away in traffic is a clinic you will come to resent by day twelve. Consultations and monitoring happen at whichever centre is nearest you; only retrieval and transfer need the laboratory. If you want to read further: [Can IVF Work with Low AMH?](/blogs/can-ivf-work-with-low-amh).",
+      "If you are searching for the **best IVF centre in Mumbai** or the **best IVF doctor in Mumbai**, it is worth separating the two things you are actually buying — the clinical judgement of the doctor, and the quality of the embryology laboratory. Ours is one laboratory serving all five centres, under the same embryology standards used at the institute's Gujarat units, which have run since 1998.",
     ],
 
     areasServed: {
@@ -248,7 +248,7 @@ export function ivfMumbai(): CityTreatmentView {
     },
 
     why: {
-      heading: "Why Mumbai Couples Choose This Fertility Clinic",
+      heading: "Why Mumbai Couples Choose Bavishi Fertility Institute",
       cards: [
         {
           title: "Five centres, one laboratory",
@@ -270,14 +270,14 @@ export function ivfMumbai(): CityTreatmentView {
     },
 
     centres,
-    centresHeading: "Our IVF Hospitals and Fertility Clinics in Mumbai",
+    centresHeading: "Bavishi Fertility Institute IVF Centres in Mumbai",
     doctors: doctorsFor("mumbai", "Mumbai", "IVF"),
-    doctorsHeading: "Best IVF Doctors and Fertility Specialists in Mumbai",
+    doctorsHeading: "IVF Doctors at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb:
       "These specialists consult across our Mumbai, Thane and Navi Mumbai centres. Each of them covers more than one location, so you can usually continue with the same doctor even if you switch centres mid-cycle for convenience.",
 
     eligibility: {
-      heading: "Is IVF Right for You? Signs Mumbai Couples Should Not Ignore",
+      heading: "Who Should Consider IVF Treatment in Mumbai?",
       intro:
         "Plenty of couples who walk into a Mumbai fertility clinic do not need IVF yet. These are the situations where it genuinely is the appropriate treatment:",
       items: [
@@ -292,7 +292,7 @@ export function ivfMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The IVF Procedure Across Our Mumbai Centres, Step by Step",
+      heading: "The IVF Treatment Process at Bavishi Fertility Institute, Mumbai",
       blurb:
         "Roughly three weeks from the first injection to the transfer. Most of the visits can be at your nearest centre; two of them have to be at Ghatkopar, where the laboratory is.",
       steps: [
@@ -319,7 +319,7 @@ export function ivfMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Other Fertility Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "Depending on what the tests show, one of these may be the better first step — or the cheaper one.",
       items: siblingsFor("mumbai", "Mumbai", "ivf"),
     },
@@ -411,8 +411,8 @@ export function ivfSurat(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "IVF Centre in Surat",
-      h1: "Best IVF and Fertility Centre in",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Lal Darwaja, Surat",
+      h1: "IVF and Fertility Centre in",
       h1Em: "Surat",
       lead:
         "One centre at Lal Darwaja, ART-registered, serving Surat and South Gujarat — with the same laboratory standards the institute has run since 1998.",
@@ -422,8 +422,8 @@ export function ivfSurat(): CityTreatmentView {
     introHeading: "IVF Treatment in Surat at Bavishi Fertility Institute",
     intro: [
       "Our Surat centre is at Lal Darwaja, near Station Road, and it serves Surat city along with the surrounding districts of South Gujarat. It is registered under the National ART Registry as GJ/ST/ART/I.2/2024/28.",
-      "Surat is a city where a great many couples have historically travelled to Ahmedabad or Mumbai for IVF, and plenty still do. The reason we opened here is that the travel itself is a burden on a treatment that already asks a lot — eight to ten visits over three weeks, several at short notice. Being able to do the consultations, scans and monitoring in Surat changes what the cycle costs you in time off work and in money spent getting there.",
-      "If you are looking for an IVF centre in Surat, the practical questions are the same anywhere: is the clinic ART registered, who is the specialist you will actually see, and what laboratory will handle your embryos. Our Surat unit runs to the institute's laboratory protocols, and the founding doctors from Ahmedabad review complex cases here.",
+      "Surat is a city where a great many couples have historically travelled to Ahmedabad or Mumbai for IVF, and plenty still do. The reason we opened here is that the travel itself is a burden on a treatment that already asks a lot — eight to ten visits over three weeks, several at short notice. Being able to do the consultations, scans and monitoring in Surat changes what the cycle costs you in time off work and in money spent getting there. Related reading: [ICSI vs IVF: Do you actually need ICSI or is it being upsold to you?](/blogs/icsi-vs-ivf-do-you-actually-need-icsi-or-is-it-being-upsold-to-you).",
+      "If you are looking for an **IVF centre in Surat**, the practical questions are the same anywhere: is the clinic ART registered, who is the specialist you will actually see, and what laboratory will handle your embryos. Our Surat unit runs to the institute's laboratory protocols, and the founding doctors from Ahmedabad review complex cases here. If you are comparing the **best IVF centre in Surat**, those three answers tell you more than any ranking list. Full detail sits on our [IVF](/treatments/ivf) page. Addresses and timings for all our centres are on the [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -434,7 +434,7 @@ export function ivfSurat(): CityTreatmentView {
     },
 
     why: {
-      heading: "Why Surat Couples Choose This IVF Hospital",
+      heading: "Why Surat Couples Choose Bavishi Fertility Institute",
       cards: [
         {
           title: "Treatment in Surat, not a trip to Ahmedabad",
@@ -456,9 +456,9 @@ export function ivfSurat(): CityTreatmentView {
     },
 
     centres,
-    centresHeading: "Our IVF Clinic and Fertility Centre in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
     doctors: doctorsFor("surat", "Surat", "IVF"),
-    doctorsHeading: "Best IVF Doctors and Infertility Specialists in Surat",
+    doctorsHeading: "IVF Doctors and Infertility Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb:
       "Dr Deep Gajiwala leads the Surat centre. Dr Himanshu Bavishi, who founded the institute and has practised IVF since 1998, reviews complex cases across all units including Surat.",
 
@@ -478,7 +478,7 @@ export function ivfSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "Your IVF Journey at Our Surat Fertility Centre, Step by Step",
+      heading: "The IVF Process at Bavishi Fertility Institute, Surat",
       blurb:
         "About three weeks from the first injection to the transfer, with eight to ten visits. Your doctor will tell you at the planning stage exactly which parts happen in Surat and what, if anything, needs to be done elsewhere.",
       steps: [
@@ -505,7 +505,7 @@ export function ivfSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Other Fertility Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "Not every couple needs IVF. Depending on the diagnosis, one of these may be the right place to start.",
       items: siblingsFor("surat", "Surat", "ivf"),
     },

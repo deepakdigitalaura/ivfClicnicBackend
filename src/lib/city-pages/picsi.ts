@@ -33,7 +33,7 @@ export function picsiAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "PICSI in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "PICSI - Physiological Sperm Selection in",
       h1Em: "Ahmedabad",
       lead:
@@ -44,8 +44,8 @@ export function picsiAhmedabad(): CityTreatmentView {
     introHeading: "PICSI Treatment in Ahmedabad - What It Adds to ICSI",
     intro: [
       "In a standard ICSI cycle the embryologist picks each sperm by eye: how it moves, how it is shaped, how it behaves under high magnification. That judgement is good, but it is a judgement about the outside of a cell whose most important contents - its DNA - cannot be seen.",
-      "PICSI, physiological ICSI, adds a biological test to that choice. The prepared sperm are placed on a dish coated with hyaluronan, the same molecule that surrounds an egg in the body. Mature sperm with intact DNA bind to it; immature sperm and those with fragmented DNA largely do not. The embryologist then injects the sperm that bound, so the selection is made by the sperm's own biology rather than by appearance.",
-      "We offer it where there is a reason - raised DNA fragmentation, poor fertilisation or poor embryo quality in a previous cycle, or unexplained recurrent loss - and not as a routine upgrade. At our Ahmedabad centres the charge is ₹15,000 in addition to the IVF cycle, and the selection itself is performed in the Paldi embryology laboratory.",
+      "PICSI, physiological ICSI, adds a biological test to that choice. The prepared sperm are placed on a dish coated with hyaluronan, the same molecule that surrounds an egg in the body. Mature sperm with intact DNA bind to it; immature sperm and those with fragmented DNA largely do not. The embryologist then injects the sperm that bound, so the selection is made by the sperm's own biology rather than by appearance. Related reading: [PICSI, IMSI, MACS & Spindle View ICSI: Which Technique, and When](/blogs/picsi-imsi-macs-spindle-view-icsi-compared).",
+      "We offer it where there is a reason - raised DNA fragmentation, poor fertilisation or poor embryo quality in a previous cycle, or unexplained recurrent loss - and not as a routine upgrade. At our **Ahmedabad** centres the charge is ₹15,000 in addition to the IVF cycle, and the selection itself is performed in the Paldi embryology laboratory. Full detail sits on our [PICSI](/treatments/picsi) page. Addresses and timings for all our centres are on the [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -65,8 +65,8 @@ export function picsiAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Where PICSI Is Performed in Ahmedabad",
-    doctorsHeading: "Fertility and Andrology Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Fertility and Andrology Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "Your consultant decides whether PICSI belongs in the plan, working from the DNA fragmentation report and your previous cycle history.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "PICSI"),
 
@@ -84,7 +84,7 @@ export function picsiAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "How PICSI Is Done",
+      heading: "The PICSI Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "PICSI changes one hour of the ICSI day. Nothing else about your cycle moves.",
       steps: [
         { title: "Decision before the cycle", body: "The DNA fragmentation result and the history of previous cycles are reviewed, and PICSI is added to the plan in writing with its cost." },
@@ -104,7 +104,7 @@ export function picsiAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "The other selection techniques and investigations that come up in the same conversation.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "picsi"),
     },
@@ -155,7 +155,7 @@ export function picsiMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "PICSI in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "PICSI Sperm Selection in",
       h1Em: "Mumbai",
       lead:
@@ -166,8 +166,8 @@ export function picsiMumbai(): CityTreatmentView {
     introHeading: "PICSI in Mumbai - When Choosing Sperm by Eye Is Not Enough",
     intro: [
       "A sperm that swims well and looks right can still carry fragmented DNA. That is the uncomfortable fact behind a particular pattern couples describe to us: eggs fertilise, embryos form, and then everything stalls - poor blastocyst development, failed transfers, or an early loss that keeps repeating. The female investigation comes back normal each time.",
-      "PICSI addresses that specific pattern. Hyaluronan is the substance surrounding an egg in the body, and only mature sperm with largely intact DNA carry the receptor needed to bind it. By offering the prepared sample a hyaluronan-coated surface first, the laboratory lets the sperm demonstrate a property that cannot be judged visually, and injects only those that pass.",
-      "In Mumbai the selection is performed at our Ghatkopar embryology laboratory, where all our micromanipulation is centralised; consultations and monitoring run at Ghatkopar, Thane, Vile Parle, Borivali or Vashi. The charge is ₹15,000 above the IVF cycle. We recommend it on the strength of a DNA fragmentation result or a clear cycle history, and we will say plainly when neither supports it.",
+      "PICSI addresses that specific pattern. Hyaluronan is the substance surrounding an egg in the body, and only mature sperm with largely intact DNA carry the receptor needed to bind it. By offering the prepared sample a hyaluronan-coated surface first, the laboratory lets the sperm demonstrate a property that cannot be judged visually, and injects only those that pass. We cover this in more depth here: [PICSI, IMSI, MACS & Spindle View ICSI: Which Technique, and When](/blogs/picsi-imsi-macs-spindle-view-icsi-compared).",
+      "In **Mumbai** the selection is performed at our Ghatkopar embryology laboratory, where all our micromanipulation is centralised; consultations and monitoring run at Ghatkopar, Thane, Vile Parle, Borivali or Vashi. The charge is ₹15,000 above the IVF cycle. We recommend it on the strength of a DNA fragmentation result or a clear cycle history, and we will say plainly when neither supports it. See our [PICSI](/treatments/picsi) page for the full picture. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -187,8 +187,8 @@ export function picsiMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Our Mumbai Centres and the Ghatkopar Laboratory",
-    doctorsHeading: "PICSI and Male Fertility Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "PICSI and Male Fertility Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "The consultant who holds your cycle history decides whether PICSI is justified, with the Ghatkopar embryology team advising on what the sample will support.",
     doctors: doctorsFor("mumbai", "Mumbai", "PICSI"),
 
@@ -206,7 +206,7 @@ export function picsiMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "What PICSI Changes on the Day",
+      heading: "The PICSI Process at Bavishi Fertility Institute, Mumbai",
       blurb: "One additional laboratory step, inserted between sample preparation and injection.",
       steps: [
         { title: "Planned in advance", body: "PICSI is agreed before stimulation begins, with its cost set out, so nothing is decided under pressure on the morning of collection." },
@@ -226,7 +226,7 @@ export function picsiMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "The other ways we address a difficult sperm sample, and the tests that guide the choice.",
       items: siblingsFor("mumbai", "Mumbai", "picsi"),
     },
@@ -288,8 +288,8 @@ export function picsiSurat(): CityTreatmentView {
     introHeading: "PICSI at Our Surat Centre",
     intro: [
       "Most couples hear about PICSI after a cycle that did not behave as expected. The count was reasonable, fertilisation happened, and then the embryos were disappointing - or a pregnancy started and did not continue. When the female investigations come back clear twice over, attention turns to what is inside the sperm rather than how it looks.",
-      "PICSI uses hyaluronan, the substance that surrounds an egg naturally. Sperm that are mature and carry largely undamaged DNA can bind to it; immature and damaged sperm mostly cannot. The embryologist injects only the sperm that bound, so the selection reflects a property of the cell rather than an impression of it.",
-      "At Lal Darwaja the charge is ₹15,000 on top of the IVF cycle - exactly what our Ahmedabad and Mumbai centres publish. We will recommend it where a DNA fragmentation report or a clear cycle history supports it, and we will tell you when it would be money spent for no likely gain.",
+      "PICSI uses hyaluronan, the substance that surrounds an egg naturally. Sperm that are mature and carry largely undamaged DNA can bind to it; immature and damaged sperm mostly cannot. The embryologist injects only the sperm that bound, so the selection reflects a property of the cell rather than an impression of it. If you want to read further: [PICSI, IMSI, MACS & Spindle View ICSI: Which Technique, and When](/blogs/picsi-imsi-macs-spindle-view-icsi-compared).",
+      "At Lal Darwaja the charge is ₹15,000 on top of the IVF cycle - exactly what our Ahmedabad and Mumbai centres publish. We will recommend it where a DNA fragmentation report or a clear cycle history supports it, and we will tell you when it would be money spent for no likely gain. We explain it in full on our [PICSI](/treatments/picsi) page. You can see each centre, with maps, on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -309,8 +309,8 @@ export function picsiSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "Our PICSI and IVF Centre in Surat",
-    doctorsHeading: "Fertility and Male Infertility Doctors in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Fertility and Male Infertility Doctors at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The Lal Darwaja consultants assess the male side properly before adding a selection technique, with the institute's embryology team advising on the sample.",
     doctors: doctorsFor("surat", "Surat", "PICSI"),
 
@@ -327,7 +327,7 @@ export function picsiSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "The PICSI Step at Lal Darwaja",
+      heading: "The PICSI Process at Bavishi Fertility Institute, Surat",
       blurb: "An extra hour in the laboratory on the day of egg collection - nothing else about the cycle changes.",
       steps: [
         { title: "Testing and the decision", body: "DNA fragmentation and the previous cycle history are reviewed, and PICSI is agreed in writing with its cost before stimulation." },
@@ -347,7 +347,7 @@ export function picsiSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "What else we would consider for a difficult sperm sample, and the investigations behind the choice.",
       items: siblingsFor("surat", "Surat", "picsi"),
     },

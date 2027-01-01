@@ -68,7 +68,7 @@ export function pcosAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "PCOS Treatment in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "PCOS Treatment in",
       h1Em: "Ahmedabad",
       lead:
@@ -76,11 +76,11 @@ export function pcosAhmedabad(): CityTreatmentView {
       badges: ["Rotterdam criteria applied", "Ovulation tracked, not assumed", "IVF only when needed", "Paldi · SBR · Nikol"],
     },
 
-    introHeading: "PCOS Treatment in Ahmedabad - How the Diagnosis and Treatment Work",
+    introHeading: "How PCOS Is Diagnosed and Treated in Ahmedabad",
     intro: [
-      "Polycystic ovary syndrome is the single commonest reason for irregular ovulation, and in Ahmedabad it is also the single commonest label applied without the tests that justify it. A scan showing multiple small follicles is not PCOS. The diagnosis needs two of three things present - irregular or absent ovulation, clinical or biochemical signs of excess androgen, and the characteristic ovarian appearance - with thyroid disease, raised prolactin and late-onset adrenal hyperplasia excluded first. We start every PCOS consultation by checking whether that work was actually done.",
-      "It matters because the treatment follows the finding. A woman who is ovulating regularly and has polycystic-looking ovaries needs reassurance and nothing else. A woman who has not had a period in four months needs ovulation induction and an endometrial safety plan. A woman with insulin resistance and a BMI in the obese range gains more from eight per cent weight loss than from any tablet we can write. Treating all three as 'PCOS patients' is how people end up in an IVF cycle that was never necessary.",
-      "Bavishi Fertility Institute has run in Ahmedabad since 1998, and the PCOS pathway here is deliberately conservative at the front end. Letrozole first, tracked with scans rather than assumed. Gonadotrophins and IUI next if that fails. IVF after that - and when PCOS does reach IVF, it is treated as a high-response cycle from day one, because PCOS ovaries are the ones that over-respond and OHSS is the complication we are working hardest to avoid.",
+      "Polycystic ovary syndrome is the single commonest reason for irregular ovulation, and in **Ahmedabad** it is also the single commonest label applied without the tests that justify it. A scan showing multiple small follicles is not [PCOS](/treatments/pcos). The diagnosis needs two of three things present - irregular or absent ovulation, clinical or biochemical signs of excess androgen, and the characteristic ovarian appearance - with thyroid disease, raised prolactin and late-onset adrenal hyperplasia excluded first. We start every PCOS consultation by checking whether that work was actually done.",
+      "It matters because the treatment follows the finding. A woman who is ovulating regularly and has polycystic-looking ovaries needs reassurance and nothing else. A woman who has not had a period in four months needs ovulation induction and an endometrial safety plan. A woman with insulin resistance and a BMI in the obese range gains more from eight per cent weight loss than from any tablet we can write. Treating all three as 'PCOS patients' is how people end up in an IVF cycle that was never necessary. Related reading: [From diagnosis to conception: Managing PCOS for a healthy pregnancy](/blogs/from-diagnosis-to-conception-managing-pcos-for-a-healthy-pregnancy).",
+      "Couples comparing the **best PCOS treatment in Ahmedabad** are usually comparing how conservative each clinic is. **Bavishi Fertility Institute** has run in [Ahmedabad](/locations/ahmedabad) since 1998, and the PCOS pathway here is deliberately conservative at the front end. Letrozole first, tracked with scans rather than assumed. Gonadotrophins and IUI next if that fails. IVF after that - and when PCOS does reach IVF, it is treated as a high-response cycle from day one, because PCOS ovaries are the ones that over-respond and OHSS is the complication we are working hardest to avoid.",
     ],
 
     areasServed: {
@@ -90,7 +90,7 @@ export function pcosAhmedabad(): CityTreatmentView {
     },
 
     why: {
-      heading: "How PCOS Is Treated at Our Ahmedabad Centres",
+      heading: "How PCOS Is Treated at Bavishi Fertility Institute, Ahmedabad",
       cards: [
         { title: "The label gets checked first", body: "Rotterdam criteria applied properly, with thyroid, prolactin and adrenal causes excluded. Polycystic-looking ovaries on a scan, by themselves, are not a diagnosis and are not treated as one." },
         { title: "Weight is discussed honestly, not moralised", body: "Where BMI is raised, a five to ten per cent reduction restores ovulation in a meaningful proportion of women. We say so plainly, give a realistic target, and do not withhold treatment while waiting for it." },
@@ -110,13 +110,13 @@ export function pcosAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "PCOS and Fertility Centres in Ahmedabad",
-    doctorsHeading: "PCOS Doctors and Fertility Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "PCOS Doctors at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "PCOS sits between gynaecology and endocrinology. The consultation covers cycles, androgen symptoms, metabolic risk and fertility together, rather than treating only the part you came in about.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "PCOS Treatment"),
 
     eligibility: {
-      heading: "Who Should Be Assessed for PCOS in Ahmedabad",
+      heading: "Who Should Be Assessed for PCOS?",
       intro: "A PCOS assessment is worth doing if any of these apply, whether or not you are trying to conceive right now:",
       items: [
         "Cycles longer than 35 days, or fewer than eight periods a year",
@@ -131,7 +131,7 @@ export function pcosAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "The PCOS Treatment Process, Step by Step",
+      heading: "The PCOS Treatment Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Confirm, correct, track, and escalate only when the previous step has had a genuine trial.",
       steps: [
         { title: "Confirming the diagnosis", body: "History, examination, day 2-3 bloods including FSH, LH, AMH, testosterone, TSH and prolactin, and a transvaginal scan for antral follicle count. Thyroid and prolactin disorders are excluded before PCOS is accepted as the answer." },
@@ -144,7 +144,7 @@ export function pcosAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "What a PCOS work-up commonly leads to, and what sits alongside it.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "pcos"),
     },
@@ -215,7 +215,7 @@ export function pcosMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "PCOS Treatment in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "PCOS Treatment in",
       h1Em: "Mumbai",
       lead:
@@ -225,9 +225,9 @@ export function pcosMumbai(): CityTreatmentView {
 
     introHeading: "PCOS Treatment in Mumbai - What the Assessment Covers",
     intro: [
-      "Mumbai's PCOS patients arrive differently from Ahmedabad's. By the time a woman books here she has usually had two or three courses of clomiphene or letrozole from a local gynaecologist, sometimes metformin alongside, and a scan report she has read many times. What she rarely has is evidence that she actually ovulated on any of those cycles. A tablet taken is not a cycle tracked, and the distinction decides whether the last six months were a treatment failure or simply an untested assumption.",
-      "So the first visit here is a reassessment rather than a new prescription. We repeat the hormone profile if it is old or incomplete, count antral follicles ourselves, and look hard at whether anything other than PCOS is in the picture - thyroid disease and raised prolactin both mimic it, and both are easy to treat once named. Where previous letrozole cycles were genuinely ovulatory and still did not produce a pregnancy, that is useful information and it moves the plan forward rather than repeating it.",
-      "The practical side matters here more than in the other two cities. Ovulation tracking means three or four short scan visits inside a ten-day window, and a Borivali to Ghatkopar trip in peak traffic is not a small thing to ask four times. With centres at Ghatkopar, Thane, Vile Parle, Borivali and Vashi, tracking scans are done at whichever is nearest to you, and only the laboratory work is centralised. Cycles do not get abandoned because the appointments were in the wrong part of the city.",
+      "**Mumbai**'s [PCOS](/treatments/pcos) patients arrive differently from Ahmedabad's. By the time a woman books here she has usually had two or three courses of clomiphene or letrozole from a local gynaecologist, sometimes metformin alongside, and a scan report she has read many times. What she rarely has is evidence that she actually ovulated on any of those cycles. A tablet taken is not a cycle tracked, and the distinction decides whether the last six months were a treatment failure or simply an untested assumption.",
+      "So the first visit here is a reassessment rather than a new prescription. We repeat the hormone profile if it is old or incomplete, count antral follicles ourselves, and look hard at whether anything other than PCOS is in the picture - thyroid disease and raised prolactin both mimic it, and both are easy to treat once named. Where previous letrozole cycles were genuinely ovulatory and still did not produce a pregnancy, that is useful information and it moves the plan forward rather than repeating it. We cover this in more depth here: [How Long Does Femara Stay in Your System?](/blogs/how-long-does-femara-stay-in-your-system).",
+      "The practical side matters here more than in the other two cities. Ovulation tracking means three or four short scan visits inside a ten-day window, and a Borivali to Ghatkopar trip in peak traffic is not a small thing to ask four times. With centres at Ghatkopar, Thane, Vile Parle, Borivali and Vashi, tracking scans are done at whichever is nearest to you, and only the laboratory work is centralised. Cycles do not get abandoned because the appointments were in the wrong part of the city. Women searching for the **best PCOS doctor in Mumbai** are usually looking for someone who will confirm the diagnosis properly before treating it. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -257,8 +257,8 @@ export function pcosMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "PCOS Clinics Across Mumbai and Navi Mumbai",
-    doctorsHeading: "PCOS Doctors and Fertility Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "PCOS Doctors and Fertility Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "PCOS is a reproductive and a metabolic condition at the same time. The consultation covers both, and where a dedicated endocrinology opinion is genuinely needed we say so rather than managing around it.",
     doctors: doctorsFor("mumbai", "Mumbai", "PCOS Treatment"),
 
@@ -278,7 +278,7 @@ export function pcosMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The PCOS Treatment Process in Mumbai, Step by Step",
+      heading: "The PCOS Treatment Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Rebuild the picture from evidence, then decide whether to repeat, escalate or change direction.",
       steps: [
         { title: "Reviewing what has already been done", body: "Previous prescriptions, scan reports and blood results are read in order. The question being answered is narrow: on which of those cycles did ovulation actually occur?" },
@@ -291,7 +291,7 @@ export function pcosMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "Where PCOS care commonly leads once induction has been given a fair trial.",
       items: siblingsFor("mumbai", "Mumbai", "pcos"),
     },
@@ -362,7 +362,7 @@ export function pcosSurat(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "PCOS Treatment in Surat",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Lal Darwaja, Surat",
       h1: "PCOS Treatment in",
       h1Em: "Surat",
       lead:
@@ -372,9 +372,9 @@ export function pcosSurat(): CityTreatmentView {
 
     introHeading: "PCOS Treatment in Surat - Restoring Ovulation Safely",
     intro: [
-      "Almost everyone who comes to the Surat centre about PCOS comes because of the periods. Four cycles a year, or two, or none since a stopped contraceptive - the fertility concern usually arrives second, once the irregularity has been going on long enough to worry about. Both deserve attention, and the order matters less than the fact that the investigation is the same: confirm whether ovulation is happening, confirm why not, and exclude the conditions that look identical from the outside.",
-      "PCOS is the likeliest answer but not the only one. Thyroid disease and raised prolactin produce the same picture and have far simpler treatments. Absent periods with a low antral follicle count is a different problem altogether and must not be managed as PCOS. We do the bloods and the scan before accepting the label, because a wrong label here leads to months of the wrong drug.",
-      "Once PCOS is confirmed, the defining feature of these ovaries is how briskly they respond. A high antral follicle count is an advantage when the aim is egg numbers and a hazard when the aim is a single mature follicle. Every dosing decision here is made with that in mind - starting low, scanning rather than assuming, and cancelling a cycle that has recruited too many follicles instead of proceeding with it. Ovarian hyperstimulation is the one complication of fertility treatment that can land a healthy young woman in hospital, and it is nearly always preventable.",
+      "Almost everyone who comes to the **Surat** centre about [PCOS](/treatments/pcos) comes because of the periods. Four cycles a year, or two, or none since a stopped contraceptive - the fertility concern usually arrives second, once the irregularity has been going on long enough to worry about. Both deserve attention, and the order matters less than the fact that the investigation is the same: confirm whether ovulation is happening, confirm why not, and exclude the conditions that look identical from the outside.",
+      "PCOS is the likeliest answer but not the only one. Thyroid disease and raised prolactin produce the same picture and have far simpler treatments. Absent periods with a low antral follicle count is a different problem altogether and must not be managed as PCOS. We do the bloods and the scan before accepting the label, because a wrong label here leads to months of the wrong drug. If you want to read further: [The link between PCOS and Infertility](/blogs/the-link-between-pcos-and-infertility).",
+      "Once PCOS is confirmed, the defining feature of these ovaries is how briskly they respond. A high antral follicle count is an advantage when the aim is egg numbers and a hazard when the aim is a single mature follicle. Every dosing decision here is made with that in mind - starting low, scanning rather than assuming, and cancelling a cycle that has recruited too many follicles instead of proceeding with it. Ovarian hyperstimulation is the one complication of fertility treatment that can land a healthy young woman in hospital, and it is nearly always preventable. You can see each centre, with maps, on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -404,8 +404,8 @@ export function pcosSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "The Bavishi Centre in Surat",
-    doctorsHeading: "PCOS Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "PCOS Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The same team manages the cycle from the first hormone profile through to any eventual IVF, so the dosing history and the ovarian response pattern stay with one set of hands.",
     doctors: doctorsFor("surat", "Surat", "PCOS Treatment"),
 
@@ -425,7 +425,7 @@ export function pcosSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "The PCOS Treatment Process in Surat, Step by Step",
+      heading: "The PCOS Treatment Process at Bavishi Fertility Institute, Surat",
       blurb: "Confirm the cause, protect the endometrium, then induce ovulation at the lowest dose that works.",
       steps: [
         { title: "History and examination", body: "Cycle pattern, androgen symptoms, weight history, family history. The examination looks for the clinical signs that support or argue against the diagnosis." },
@@ -438,7 +438,7 @@ export function pcosSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "What follows a PCOS diagnosis when ovulation induction alone is not enough.",
       items: siblingsFor("surat", "Surat", "pcos"),
     },

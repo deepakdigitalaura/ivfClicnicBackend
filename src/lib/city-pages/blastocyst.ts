@@ -30,7 +30,7 @@ export function blastoAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Blastocyst Transfer in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "Blastocyst (Day 5) Transfer in",
       h1Em: "Ahmedabad",
       lead:
@@ -41,8 +41,8 @@ export function blastoAhmedabad(): CityTreatmentView {
     introHeading: "Blastocyst Transfer in Ahmedabad - Why Day 5 Instead of Day 3",
     intro: [
       "A day-3 embryo has around eight cells and, honestly, looks much like its neighbours. A blastocyst - day 5 or 6 - has differentiated into an inner cell mass that becomes the baby and a trophectoderm that becomes the placenta, with a fluid cavity between them. Two more days of culture is two more days of information, and the embryos that stall in between were never going to implant.",
-      "That self-selection is the real argument for blastocyst transfer. It allows a single embryo to be transferred with confidence, which is how a twin pregnancy - the commonest serious complication of IVF - is avoided. It also matches the natural timing: an embryo conceived in the body reaches the uterus at about day 5, not day 3.",
-      "The argument against is equally plain and we make it where it applies. If you have three embryos, culturing them to day 5 may leave you with one, or none, and transferring on day 3 would have given you a chance. At our Ahmedabad centres blastocyst culture and transfer is ₹20,000 to ₹30,000 on top of the IVF cycle, and the decision is made on day 3 with your actual embryo numbers in front of us.",
+      "That self-selection is the real argument for blastocyst transfer. It allows a single embryo to be transferred with confidence, which is how a twin pregnancy - the commonest serious complication of IVF - is avoided. It also matches the natural timing: an embryo conceived in the body reaches the uterus at about day 5, not day 3. If you want to read further: [Who should consider a blastocyst transfer in IVF?](/blogs/who-should-consider-a-blastocyst-transfer-in-ivf).",
+      "The argument against is equally plain and we make it where it applies. If you have three embryos, culturing them to day 5 may leave you with one, or none, and transferring on day 3 would have given you a chance. At our **Ahmedabad** centres blastocyst culture and transfer is ₹20,000 to ₹30,000 on top of the IVF cycle, and the decision is made on day 3 with your actual embryo numbers in front of us. We explain it in full on our [Blastocyst Transfer](/treatments/blastocyst-transfer) page. You can see each centre, with maps, on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -52,7 +52,7 @@ export function blastoAhmedabad(): CityTreatmentView {
     },
 
     why: {
-      heading: "Why Choose Us for Blastocyst Culture",
+      heading: "Why Choose Bavishi Fertility Institute for Blastocyst Culture",
       cards: [
         { title: "Extended culture is a laboratory test", body: "Embryos only survive to day 5 in stable conditions - air quality, temperature, pH, media. A laboratory that cannot hold those conditions loses embryos it should not. Ours runs to Class 1000." },
         { title: "The decision waits for the data", body: "We do not promise day 5 before we know how many embryos you have and how they are developing. The call is made on day 3." },
@@ -62,8 +62,8 @@ export function blastoAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Where Blastocyst Culture Is Done in Ahmedabad",
-    doctorsHeading: "IVF Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "IVF Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "Your consultant and the Paldi embryology team review embryo development together on day 3 before committing to extended culture.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Blastocyst Transfer"),
 
@@ -81,7 +81,7 @@ export function blastoAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "From Fertilisation to Day 5",
+      heading: "The Blastocyst Transfer Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "The extra two days happen entirely in the laboratory; nothing changes for you except the transfer date.",
       steps: [
         { title: "Fertilisation check, day 1", body: "The morning after collection, the embryologist confirms how many eggs fertilised normally." },
@@ -101,7 +101,7 @@ export function blastoAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "What usually sits alongside a decision about day-5 transfer.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "blastocyst-transfer"),
     },
@@ -152,7 +152,7 @@ export function blastoMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Blastocyst Transfer in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "Day 5 Blastocyst Transfer in",
       h1Em: "Mumbai",
       lead:
@@ -163,8 +163,8 @@ export function blastoMumbai(): CityTreatmentView {
     introHeading: "Blastocyst Transfer in Mumbai - Selection, and Avoiding Twins",
     intro: [
       "For years the way to improve IVF odds was to transfer more embryos. It worked, and it produced a generation of twin pregnancies with all that they carry - prematurity, low birth weight, neonatal intensive care, higher maternal risk. Blastocyst culture is the main reason that trade-off is no longer necessary.",
-      "By day 5 an embryo has either formed a blastocyst - a fluid cavity, an inner cell mass, an outer trophectoderm - or it has stopped. The ones that stop between day 3 and day 5 would not have implanted. So what looks like losing embryos is largely the laboratory revealing information you would otherwise have learnt two weeks later, through a negative test.",
-      "In Mumbai all embryo culture happens at our Ghatkopar laboratory, with monitoring at whichever of the five centres you use. Blastocyst culture and transfer is ₹20,000 to ₹30,000 on top of the IVF cycle. The decision is taken on day 3, when we know how many embryos you actually have - we will not promise day 5 before that.",
+      "By day 5 an embryo has either formed a blastocyst - a fluid cavity, an inner cell mass, an outer trophectoderm - or it has stopped. The ones that stop between day 3 and day 5 would not have implanted. So what looks like losing embryos is largely the laboratory revealing information you would otherwise have learnt two weeks later, through a negative test. Related reading: [The journey to blastocyst stage and Implantation: Understanding your chances and How Bavishi Fertility Institutes can help?](/blogs/the-journey-to-blastocyst-stage-and-implantation-understanding-your-chances-and-how-bavishi-fertility-institutes-can-help).",
+      "In **Mumbai** all embryo culture happens at our Ghatkopar laboratory, with monitoring at whichever of the five centres you use. Blastocyst culture and transfer is ₹20,000 to ₹30,000 on top of the IVF cycle. The decision is taken on day 3, when we know how many embryos you actually have - we will not promise day 5 before that. Full detail sits on our [Blastocyst Transfer](/treatments/blastocyst-transfer) page. Addresses and timings for all our centres are on the [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -184,8 +184,8 @@ export function blastoMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Our Mumbai Centres and Embryology Laboratory",
-    doctorsHeading: "IVF Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "IVF Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "Your consultant reviews the day-3 embryology report with the laboratory before the extended-culture decision is made.",
     doctors: doctorsFor("mumbai", "Mumbai", "Blastocyst Transfer"),
 
@@ -203,7 +203,7 @@ export function blastoMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Five Days After Egg Collection",
+      heading: "The Blastocyst Transfer Process at Bavishi Fertility Institute, Mumbai",
       blurb: "You will hear from the laboratory on day 1, day 3 and day 5 - those are the decision points.",
       steps: [
         { title: "Day 1 - fertilisation", body: "The number of normally fertilised eggs is confirmed the morning after collection." },
@@ -223,7 +223,7 @@ export function blastoMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "The decisions that usually accompany extended culture.",
       items: siblingsFor("mumbai", "Mumbai", "blastocyst-transfer"),
     },
@@ -284,9 +284,9 @@ export function blastoSurat(): CityTreatmentView {
 
     introHeading: "Blastocyst Transfer at Our Surat Centre",
     intro: [
-      "The question we are asked in Surat is rarely about the biology. It is about whether a day-5 transfer is something that has to be done in a bigger city. It does not: extended culture is a function of incubators, media and a stable laboratory environment, and Lal Darwaja runs the institute's own protocols for all three. The charge, ₹20,000 to ₹30,000 on top of the IVF cycle, is identical to Ahmedabad and Mumbai.",
-      "What a blastocyst gives you is information. By day 5 an embryo has either organised itself into an inner cell mass, a trophectoderm and a fluid cavity, or it has stopped. The ones that stop were not going to implant. So the choice between day 3 and day 5 is really a choice between transferring with less information and transferring with more - as long as you have enough embryos for the extra information to be worth having.",
-      "That caveat is the whole of it. With two or three embryos, extended culture risks leaving nothing to transfer, and a day-3 transfer would have given you a real chance. We make the decision on day 3, with your embryology report in front of us, and we will recommend the earlier transfer when that is the honest call.",
+      "The question we are asked in **Surat** is rarely about the biology. It is about whether a day-5 transfer is something that has to be done in a bigger city. It does not: extended culture is a function of incubators, media and a stable laboratory environment, and Lal Darwaja runs the institute's own protocols for all three. The charge, ₹20,000 to ₹30,000 on top of the IVF cycle, is identical to Ahmedabad and Mumbai.",
+      "What a [blastocyst](/treatments/blastocyst-transfer) gives you is information. By day 5 an embryo has either organised itself into an inner cell mass, a trophectoderm and a fluid cavity, or it has stopped. The ones that stop were not going to implant. So the choice between day 3 and day 5 is really a choice between transferring with less information and transferring with more - as long as you have enough embryos for the extra information to be worth having. We cover this in more depth here: [The journey to blastocyst stage and Implantation: Understanding your chances and How Bavishi Fertility Institutes can help?](/blogs/the-journey-to-blastocyst-stage-and-implantation-understanding-your-chances-and-how-bavishi-fertility-institutes-can-help).",
+      "That caveat is the whole of it. With two or three embryos, extended culture risks leaving nothing to transfer, and a day-3 transfer would have given you a real chance. We make the decision on day 3, with your embryology report in front of us, and we will recommend the earlier transfer when that is the honest call. Every Bavishi centre in the city is listed on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -306,8 +306,8 @@ export function blastoSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "Our IVF and Embryology Centre in Surat",
-    doctorsHeading: "IVF Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "IVF Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The Lal Darwaja consultants review the day-3 embryology with you before extended culture is continued or the transfer is brought forward.",
     doctors: doctorsFor("surat", "Surat", "Blastocyst Transfer"),
 
@@ -324,7 +324,7 @@ export function blastoSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "What Happens Between Collection and Transfer",
+      heading: "The Blastocyst Transfer Process at Bavishi Fertility Institute, Surat",
       blurb: "Five days in the laboratory, with you informed at each decision point.",
       steps: [
         { title: "Day 1 - fertilisation confirmed", body: "You are told how many eggs fertilised normally." },
@@ -344,7 +344,7 @@ export function blastoSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "The choices that go with a day-5 plan.",
       items: siblingsFor("surat", "Surat", "blastocyst-transfer"),
     },

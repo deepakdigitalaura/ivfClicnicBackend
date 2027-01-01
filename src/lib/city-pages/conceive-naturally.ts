@@ -67,8 +67,8 @@ export function naturalAhmedabad(): CityTreatmentView {
     introHeading: "How to Conceive Naturally - Timing and the Fertile Window",
     intro: [
       "The single most useful thing for a couple trying to conceive is understanding when conception is actually possible. An egg survives about twelve to twenty-four hours after ovulation. Sperm survive up to about five days in favourable cervical mucus. That gives a fertile window of roughly six days ending on the day of ovulation, and intercourse after ovulation has passed contributes nothing at all. A great many couples who believe they have a fertility problem are simply timing intercourse to the wrong week.",
-      "Within that window, the evidence is reassuringly undemanding. Intercourse every two to three days throughout the cycle achieves essentially the same result as careful ovulation tracking, without the stress or the kits - and stress is not a trivial consideration, because scheduled, pressured intercourse is one of the commonest unintended harms of trying too hard. Where cycles are irregular or the fertile window is genuinely difficult to identify, ovulation prediction kits or a few tracking scans help. For a woman with regular twenty-eight to thirty-day cycles, they usually add anxiety rather than information.",
-      "The second thing worth knowing is how long it normally takes. Roughly eight in ten couples conceive within a year of regular unprotected intercourse, and about half of the remainder conceive in the second year without any treatment at all. Three months of trying is not a fertility problem. Six months is not a fertility problem. That is why this page spends more time on when not to come and see us than on what we could sell you if you did.",
+      "Within that window, the evidence is reassuringly undemanding. Intercourse every two to three days throughout the cycle achieves essentially the same result as careful ovulation tracking, without the stress or the kits - and stress is not a trivial consideration, because scheduled, pressured intercourse is one of the commonest unintended harms of trying too hard. Where cycles are irregular or the fertile window is genuinely difficult to identify, ovulation prediction kits or a few tracking scans help. For a woman with regular twenty-eight to thirty-day cycles, they usually add anxiety rather than information. Related reading: [How to test for female infertility?](/blogs/how-to-test-for-female-infertility).",
+      "The second thing worth knowing is how long it normally takes. Roughly eight in ten couples conceive within a year of regular unprotected intercourse, and about half of the remainder conceive in the second year without any treatment at all. Three months of trying is not a fertility problem. Six months is not a fertility problem. That is why this page spends more time on when not to come and see us than on what we could sell you if you did. Full detail sits on our [natural conception](/treatments/conceive-naturally) page. Addresses and timings for all our centres are on the [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -98,8 +98,8 @@ export function naturalAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Fertility Assessment Centres in Ahmedabad",
-    doctorsHeading: "Natural Fertility and Conception Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Natural Fertility and Conception Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "If you come to us at six months with regular cycles and no risk factors, we will tell you to keep trying. That is a legitimate consultation outcome and it happens often.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Natural Conception Care"),
 
@@ -119,7 +119,7 @@ export function naturalAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "How to Time Intercourse Properly, Step by Step",
+      heading: "The Fertility Assessment Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Find the window, cover it without obsessing over it, and know when to stop waiting.",
       steps: [
         { title: "Work out your cycle length", body: "Count from the first day of one period to the first day of the next, over three cycles. Regular cycles between about 24 and 35 days usually indicate ovulation is happening." },
@@ -142,7 +142,7 @@ export function naturalAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "What comes next if natural conception has had a fair trial.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "conceive-naturally"),
     },
@@ -225,8 +225,8 @@ export function naturalMumbai(): CityTreatmentView {
     introHeading: "How to Conceive Naturally - and When a Year Is Too Long to Wait",
     intro: [
       "Advice to try for twelve months before seeking help is sound, and it is sound for a specific group: couples under thirty-five with regular cycles and nothing in the history to suggest a problem. For them, most conceptions happen within a year, and investigating earlier mostly produces anxiety and unnecessary tests. The difficulty is that the same advice is repeated to everyone, including people for whom twelve months is a significant proportion of the time they have left.",
-      "Female fertility declines gradually through the thirties and more steeply after about thirty-seven, driven by both the number and the chromosomal quality of the remaining eggs. A woman of thirty-eight who waits a full year before being assessed, then takes three months to complete investigations and another few months to begin treatment, is close to forty before anything happens. Nothing has been done wrong at any single step. The cumulative effect is still substantial, and it is the commonest avoidable loss in fertility care - not a wrong treatment, just a slow start.",
-      "So the useful adjustment is to scale the waiting period to age. Twelve months under thirty-five. Six months at thirty-five and over. Three to six months at thirty-eight and above. Immediately, at any age, if cycles are irregular, periods are severely painful, there have been two or more miscarriages, or there is a known male factor or a history of pelvic surgery or infection. None of that means starting treatment - a first assessment is a few tests and a conversation, and for many couples the result is reassurance and a recommendation to keep trying. The five Mumbai centres at Ghatkopar, Thane, Vile Parle, Borivali and Vashi make that first step easy to fit around work, which is usually what delays it.",
+      "Female fertility declines gradually through the thirties and more steeply after about thirty-seven, driven by both the number and the chromosomal quality of the remaining eggs. A woman of thirty-eight who waits a full year before being assessed, then takes three months to complete investigations and another few months to begin treatment, is close to forty before anything happens. Nothing has been done wrong at any single step. The cumulative effect is still substantial, and it is the commonest avoidable loss in fertility care - not a wrong treatment, just a slow start. We cover this in more depth here: [Blocked Fallopian Tubes: How They're Diagnosed and Treated](/blogs/blocked-fallopian-tubes-diagnosis-treatment).",
+      "So the useful adjustment is to scale the waiting period to age. Twelve months under thirty-five. Six months at thirty-five and over. Three to six months at thirty-eight and above. Immediately, at any age, if cycles are irregular, periods are severely painful, there have been two or more miscarriages, or there is a known male factor or a history of pelvic surgery or infection. None of that means starting treatment - a first assessment is a few tests and a conversation, and for many couples the result is reassurance and a recommendation to keep trying. The five **Mumbai** centres at Ghatkopar, Thane, Vile Parle, Borivali and Vashi make that first step easy to fit around work, which is usually what delays it. See our [natural conception](/treatments/conceive-naturally) page for the full picture. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -256,8 +256,8 @@ export function naturalMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Fertility Clinics Across Mumbai and Navi Mumbai",
-    doctorsHeading: "Natural Fertility and Conception Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Natural Fertility and Conception Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "A first assessment is a conversation and a few tests. Where everything is normal and you are young enough, the recommendation will be to keep trying - and that is a real outcome, not a soft sell.",
     doctors: doctorsFor("mumbai", "Mumbai", "Natural Conception Care"),
 
@@ -277,7 +277,7 @@ export function naturalMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "What a First Fertility Assessment Involves",
+      heading: "The Fertility Assessment Process at Bavishi Fertility Institute, Mumbai",
       blurb: "A conversation and a small number of tests - not the start of treatment.",
       steps: [
         { title: "History for both partners", body: "Cycle pattern, duration of trying, previous pregnancies, surgery, infections and medication. Much of what matters is established here rather than by testing." },
@@ -300,7 +300,7 @@ export function naturalMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "What follows if natural conception has had a fair trial.",
       items: siblingsFor("mumbai", "Mumbai", "conceive-naturally"),
     },
@@ -383,8 +383,8 @@ export function naturalSurat(): CityTreatmentView {
     introHeading: "How to Conceive Naturally - The Basic Tests Worth Doing First",
     intro: [
       "A great deal of advice about conceiving naturally assumes that both partners are fertile and the only variable is timing. For most couples that assumption is correct, and better timing is all that is needed. But it is an assumption, and when a year has passed without a pregnancy it is worth replacing with evidence - because the alternative is another year of optimised timing applied to a problem that timing cannot fix.",
-      "The basic assessment is smaller than most people expect. Is she ovulating, which cycle history and a single blood test usually answer. What is her ovarian reserve, from AMH and a follicle count on a scan. Is his semen analysis normal, which is quick, non-invasive and accounts for a third to a half of all cases. And are her tubes open, which is checked where the history suggests it may matter. Four questions. They can be answered in a couple of weeks and they divide couples into those who need nothing, those who need something simple, and the smaller number who need more.",
-      "The semen analysis is the one most often skipped, and in Surat as elsewhere it is usually the woman who is investigated first and most thoroughly. That pattern costs months. A sample takes one visit and no procedure, and if it is abnormal it changes the entire direction of the work-up. At the Lal Darwaja centre both partners are assessed together from the start, and where the results are normal and you are young enough, the recommendation will be to carry on trying with a date to review - which is a legitimate outcome, not a way of declining to help.",
+      "The basic assessment is smaller than most people expect. Is she ovulating, which cycle history and a single blood test usually answer. What is her ovarian reserve, from AMH and a follicle count on a scan. Is his semen analysis normal, which is quick, non-invasive and accounts for a third to a half of all cases. And are her tubes open, which is checked where the history suggests it may matter. Four questions. They can be answered in a couple of weeks and they divide couples into those who need nothing, those who need something simple, and the smaller number who need more. If you want to read further: [How Diabetes Affects Fertility — Not Just Pregnancy](/blogs/diabetes-and-fertility).",
+      "The semen analysis is the one most often skipped, and in **Surat** as elsewhere it is usually the woman who is investigated first and most thoroughly. That pattern costs months. A sample takes one visit and no procedure, and if it is abnormal it changes the entire direction of the work-up. At the Lal Darwaja centre both partners are assessed together from the start, and where the results are normal and you are young enough, the recommendation will be to carry on trying with a date to review - which is a legitimate outcome, not a way of declining to help. We explain it in full on our [natural conception](/treatments/conceive-naturally) page. You can see each centre, with maps, on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -414,8 +414,8 @@ export function naturalSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "The Bavishi Centre in Surat",
-    doctorsHeading: "Natural Fertility and Conception Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Natural Fertility and Conception Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "Both partners are assessed from the start. Investigating one thoroughly while the other remains untested is the commonest way months are lost in fertility care.",
     doctors: doctorsFor("surat", "Surat", "Natural Conception Care"),
 
@@ -435,7 +435,7 @@ export function naturalSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Basic Fertility Assessment, Step by Step",
+      heading: "The Fertility Assessment Process at Bavishi Fertility Institute, Surat",
       blurb: "Four questions, answered in about two weeks, for both partners together.",
       steps: [
         { title: "Joint consultation", body: "Both partners seen together. Cycle history, duration of trying, previous pregnancies, surgery, infections and medication for each." },
@@ -458,7 +458,7 @@ export function naturalSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "What follows if the basic tests show something, or if natural conception has had a fair trial.",
       items: siblingsFor("surat", "Surat", "conceive-naturally"),
     },

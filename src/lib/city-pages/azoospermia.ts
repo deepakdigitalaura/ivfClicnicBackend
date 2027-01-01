@@ -32,7 +32,7 @@ export function azooAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Azoospermia Treatment in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "Zero Sperm Count (Azoospermia) Treatment in",
       h1Em: "Ahmedabad",
       lead:
@@ -43,8 +43,8 @@ export function azooAhmedabad(): CityTreatmentView {
     introHeading: "Azoospermia Treatment in Ahmedabad - Confirm, Classify, Then Treat",
     intro: [
       "Azoospermia means no sperm is found in the ejaculate. It affects roughly one per cent of men and about one in ten men investigated for infertility. The first thing we do with such a report is not treat it - it is repeat it. A properly produced sample, correct abstinence, and a laboratory that centrifuges the specimen and examines the pellet carefully will occasionally find sperm where the first report found none.",
-      "Once confirmed, everything depends on which kind it is. Obstructive azoospermia means production is normal and the sperm cannot get out: a blockage, a previous vasectomy, scarring from infection, or congenitally absent vas deferens. Non-obstructive azoospermia means production itself is failing - a hormonal cause, a genetic cause, the consequence of chemotherapy, mumps orchitis, or a long-standing varicocele.",
-      "The distinction is made from examination, testicular volume, FSH and testosterone, scrotal ultrasound and, where production is in question, karyotype and Y-chromosome microdeletion testing. In obstruction the outlook is good and sperm can almost always be recovered. In non-obstruction it is harder, and we would rather give you an honest estimate before any procedure than a reassuring one afterwards.",
+      "Once confirmed, everything depends on which kind it is. Obstructive azoospermia means production is normal and the sperm cannot get out: a blockage, a previous vasectomy, scarring from infection, or congenitally absent vas deferens. Non-obstructive azoospermia means production itself is failing - a hormonal cause, a genetic cause, the consequence of chemotherapy, mumps orchitis, or a long-standing varicocele. If you want to read further: [Azoospermia: Can you have a baby with zero sperm count?](/blogs/azoospermia-can-you-have-a-baby-with-zero-sperm-count).",
+      "The distinction is made from examination, testicular volume, FSH and testosterone, scrotal ultrasound and, where production is in question, karyotype and Y-chromosome microdeletion testing. In obstruction the outlook is good and sperm can almost always be recovered. In non-obstruction it is harder, and we would rather give you an honest estimate before any procedure than a reassuring one afterwards. We explain it in full on our [Azoospermia Treatment](/treatments/azoospermia) page. You can see each centre, with maps, on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -64,8 +64,8 @@ export function azooAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Male Infertility Centres in Ahmedabad",
-    doctorsHeading: "Azoospermia and Male Infertility Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Azoospermia and Male Infertility Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "The male and female assessments are run together, because the treatment plan depends on both and the timing has to match.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Azoospermia Treatment"),
 
@@ -84,7 +84,7 @@ export function azooAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "How We Work Through Azoospermia",
+      heading: "The Azoospermia Treatment Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "The sequence matters: confirm it, explain it, then treat what is treatable.",
       steps: [
         { title: "Repeat and confirm", body: "A second semen analysis with proper abstinence, centrifugation and examination of the pellet." },
@@ -96,7 +96,7 @@ export function azooAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Where an azoospermia diagnosis usually leads, depending on the cause.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "azoospermia"),
     },
@@ -147,7 +147,7 @@ export function azooMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Azoospermia Treatment in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "Azoospermia and Zero Sperm Count Treatment in",
       h1Em: "Mumbai",
       lead:
@@ -158,8 +158,8 @@ export function azooMumbai(): CityTreatmentView {
     introHeading: "Azoospermia in Mumbai - Three Questions the Work-Up Must Answer",
     intro: [
       "The first question is whether the report is right. Azoospermia is diagnosed only after a second sample, produced with the correct abstinence period and examined properly - centrifuged, with the pellet inspected under high power. Samples are occasionally incomplete, or collected after too short or too long an interval, and both produce misleading results.",
-      "The second is why. Obstruction - previous vasectomy, infection scarring, hernia surgery, congenitally absent vas deferens - means sperm is being made and cannot get out. Impaired production means the testis itself is not making it, from a hormonal, genetic, post-chemotherapy, post-infective or varicocele-related cause. Testicular volume, FSH, testosterone, scrotal ultrasound and genetic testing distinguish the two.",
-      "The third is whether sperm can still be found, which follows from the second. In obstruction it almost always can. In impaired production the chance is lower and depends on the specific cause, and the honest figure differs considerably between men. Our Mumbai centres run the work-up at Ghatkopar, Thane, Vile Parle, Borivali and Vashi, with retrieval procedures and the ICSI that follows performed at Ghatkopar.",
+      "The second is why. Obstruction - previous vasectomy, infection scarring, hernia surgery, congenitally absent vas deferens - means sperm is being made and cannot get out. Impaired production means the testis itself is not making it, from a hormonal, genetic, post-chemotherapy, post-infective or varicocele-related cause. Testicular volume, FSH, testosterone, scrotal ultrasound and genetic testing distinguish the two. Related reading: [Understanding male fertility: Azoospermia vs Oligospermia](/blogs/understanding-male-fertility-azoospermia-vs-oligospermia).",
+      "The third is whether sperm can still be found, which follows from the second. In obstruction it almost always can. In impaired production the chance is lower and depends on the specific cause, and the honest figure differs considerably between men. Our **Mumbai** centres run the work-up at Ghatkopar, Thane, Vile Parle, Borivali and Vashi, with retrieval procedures and the ICSI that follows performed at Ghatkopar. Full detail sits on our [Azoospermia Treatment](/treatments/azoospermia) page. Addresses and timings for all our centres are on the [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -179,8 +179,8 @@ export function azooMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Our Male Infertility Centres Across Mumbai",
-    doctorsHeading: "Azoospermia Specialists and Andrologists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Azoospermia Specialists and Andrologists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "Male and female assessments run in parallel, so that if retrieval is the plan, the two cycles can be timed to each other.",
     doctors: doctorsFor("mumbai", "Mumbai", "Azoospermia Treatment"),
 
@@ -199,7 +199,7 @@ export function azooMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Work-Up, in Order",
+      heading: "The Azoospermia Treatment Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Each step narrows what the next one needs to be.",
       steps: [
         { title: "Confirm with a second sample", body: "Correct abstinence, complete collection, centrifugation and pellet examination." },
@@ -211,7 +211,7 @@ export function azooMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "The routes that follow from each kind of azoospermia.",
       items: siblingsFor("mumbai", "Mumbai", "azoospermia"),
     },
@@ -273,8 +273,8 @@ export function azooSurat(): CityTreatmentView {
     introHeading: "Azoospermia Treatment at Our Surat Centre",
     intro: [
       "Few reports land as hard as one saying no sperm were seen. The conversation that should follow is usually not had, and men leave with a diagnosis and no explanation. What we do first is repeat the test - a properly produced sample, correct abstinence, centrifuged with the pellet examined. Occasionally that alone changes the answer.",
-      "When azoospermia is confirmed, the question is which kind. Obstructive means the testis is producing sperm that cannot escape - a blockage, scarring from an old infection, a previous vasectomy, or vas deferens that never formed. Non-obstructive means production itself is impaired, whether from a hormonal cause, a genetic one, the after-effects of chemotherapy or mumps, or a long-standing varicocele.",
-      "That classification is made from examination, testicular volume, FSH and testosterone, scrotal ultrasound and, where production is in doubt, karyotype and Y-chromosome microdeletion testing. All of it runs at Lal Darwaja. In obstruction the outlook is genuinely good; in impaired production it is harder, and you will get a realistic estimate from us rather than an encouraging one.",
+      "When azoospermia is confirmed, the question is which kind. Obstructive means the testis is producing sperm that cannot escape - a blockage, scarring from an old infection, a previous vasectomy, or vas deferens that never formed. Non-obstructive means production itself is impaired, whether from a hormonal cause, a genetic one, the after-effects of chemotherapy or mumps, or a long-standing varicocele. We cover this in more depth here: [Azoospermia: Can you have a baby with zero sperm count?](/blogs/azoospermia-can-you-have-a-baby-with-zero-sperm-count).",
+      "That classification is made from examination, testicular volume, FSH and testosterone, scrotal ultrasound and, where production is in doubt, karyotype and Y-chromosome microdeletion testing. All of it runs at Lal Darwaja. In obstruction the outlook is genuinely good; in impaired production it is harder, and you will get a realistic estimate from us rather than an encouraging one. See our [Azoospermia Treatment](/treatments/azoospermia) page for the full picture. Every Bavishi centre in the city is listed on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -294,8 +294,8 @@ export function azooSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "Our Male Infertility Centre in Surat",
-    doctorsHeading: "Male Infertility Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Male Infertility Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The Lal Darwaja team handles the work-up and the counselling, with the institute's andrology seniors consulted on complex cases.",
     doctors: doctorsFor("surat", "Surat", "Azoospermia Treatment"),
 
@@ -314,7 +314,7 @@ export function azooSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "How the Assessment Runs at Lal Darwaja",
+      heading: "The Azoospermia Treatment Process at Bavishi Fertility Institute, Surat",
       blurb: "Two or three visits over a couple of weeks, in a deliberate order.",
       steps: [
         { title: "Repeat the semen analysis", body: "With correct abstinence, complete collection and proper laboratory processing." },
@@ -326,7 +326,7 @@ export function azooSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "Where the diagnosis leads, depending on what the work-up shows.",
       items: siblingsFor("surat", "Surat", "azoospermia"),
     },

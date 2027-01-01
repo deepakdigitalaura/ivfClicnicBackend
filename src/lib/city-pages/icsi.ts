@@ -47,8 +47,8 @@ export function icsiAhmedabad(): CityTreatmentView {
     introHeading: "ICSI Treatment in Ahmedabad - What It Is and What It Costs",
     intro: [
       "In conventional IVF the eggs and the prepared sperm are placed together in a dish and fertilisation is left to happen on its own. ICSI replaces that with a single deliberate act: one selected sperm is picked up in a glass needle finer than a hair and injected directly into the centre of one egg, under a microscope, by an embryologist. Everything else about the cycle - the stimulation, the egg collection, the transfer - stays the same.",
-      "The reason to do it is almost always the semen report. When the count is low, motility is poor, morphology is abnormal, or DNA fragmentation is high, leaving fertilisation to chance wastes the eggs that were collected. ICSI is also used where sperm has been retrieved surgically, where a previous IVF cycle fertilised poorly or not at all, and in cycles where the embryos will be biopsied for genetic testing.",
-      "On cost, the sheet is unambiguous and worth reading carefully: ICSI is listed at ₹30,000 and marked as included in the IVF charge at Paldi, Sindhu Bhavan Road and Nikol. So if your Ahmedabad cycle needs ICSI, the IVF figure you were quoted is the figure you pay. That is not universal - a low headline IVF price with ICSI billed separately is a common way for a quote to grow after you have committed.",
+      "The reason to do it is almost always the semen report. When the count is low, motility is poor, morphology is abnormal, or DNA fragmentation is high, leaving fertilisation to chance wastes the eggs that were collected. ICSI is also used where sperm has been retrieved surgically, where a previous IVF cycle fertilised poorly or not at all, and in cycles where the embryos will be biopsied for genetic testing. We cover this in more depth here: [PICSI, IMSI, MACS & Spindle View ICSI: Which Technique, and When](/blogs/picsi-imsi-macs-spindle-view-icsi-compared).",
+      "On cost, the sheet is unambiguous and worth reading carefully: ICSI is listed at ₹30,000 and marked as included in the IVF charge at Paldi, Sindhu Bhavan Road and Nikol. So if your **Ahmedabad** cycle needs ICSI, the IVF figure you were quoted is the figure you pay. That is not universal - a low headline IVF price with ICSI billed separately is a common way for a quote to grow after you have committed. If you are comparing the **best ICSI centre in Ahmedabad**, the fee structure and the laboratory behind it are the two things worth asking about. See our [ICSI](/treatments/icsi) page for the full picture. Every Bavishi centre in the city is listed on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -59,7 +59,7 @@ export function icsiAhmedabad(): CityTreatmentView {
     },
 
     why: {
-      heading: "Why Have ICSI Done Here",
+      heading: "Why Have ICSI Done at Bavishi Fertility Institute",
       cards: [
         {
           title: "ICSI is inside the IVF price",
@@ -81,8 +81,8 @@ export function icsiAhmedabad(): CityTreatmentView {
     },
 
     centres,
-    centresHeading: "ICSI Centres in Ahmedabad",
-    doctorsHeading: "ICSI and IVF Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "ICSI and IVF Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb:
       "Your clinician plans the cycle; the embryology team performs the injection. Both sit inside the same unit, which is why the two decisions stay joined up.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "ICSI"),
@@ -104,7 +104,7 @@ export function icsiAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "How ICSI Works Inside an IVF Cycle",
+      heading: "The ICSI Process at Bavishi Fertility Institute, Ahmedabad",
       blurb:
         "ICSI changes one step of the IVF month - the hours after egg collection. The rest of your cycle is unchanged.",
       steps: [
@@ -126,7 +126,7 @@ export function icsiAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "ICSI is one step inside an IVF cycle. These are the techniques and routes most often discussed alongside it.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "icsi"),
     },
@@ -219,8 +219,8 @@ export function icsiMumbai(): CityTreatmentView {
     introHeading: "ICSI in Mumbai - The Technique, the Laboratory and the Bill",
     intro: [
       "Most couples who end up at an ICSI page arrived through a semen report. The numbers on it - count, motility, morphology, sometimes DNA fragmentation - are what decide whether fertilisation can be left to happen in a dish or has to be performed deliberately, one egg and one sperm at a time, under a micromanipulator.",
-      "Two things about ICSI in Mumbai are worth being blunt about. The first is that it is not an upgrade: injecting sperm into eggs that would have fertilised anyway does not produce better embryos, so a clinic that applies ICSI to every cycle is not being more thorough. The second is the bill. On our cost sheet ICSI is ₹30,000 and marked as included in the IVF charge at all five Mumbai centres - so a cycle that turns out to need it costs what you were quoted.",
-      "Consultation, scans and monitoring run at Ghatkopar, Thane, Vile Parle, Borivali and Vashi. The embryology work - the injection itself, the fertilisation check and the culture - is centralised at the Ghatkopar laboratory, which is the right way round: you travel locally for the many short visits and the delicate work stays in one controlled unit.",
+      "Two things about ICSI in **Mumbai** are worth being blunt about. The first is that it is not an upgrade: injecting sperm into eggs that would have fertilised anyway does not produce better embryos, so a clinic that applies ICSI to every cycle is not being more thorough. The second is the bill. On our cost sheet ICSI is ₹30,000 and marked as included in the IVF charge at all five Mumbai centres - so a cycle that turns out to need it costs what you were quoted. If you want to read further: [IVF vs ICSI: Why We Use ICSI for All Patients — and the Male Partner's Role](/blogs/ivf-vs-icsi-why-we-use-icsi-and-the-male-partners-role).",
+      "Consultation, scans and monitoring run at Ghatkopar, Thane, Vile Parle, Borivali and Vashi. The embryology work - the injection itself, the fertilisation check and the culture - is centralised at the Ghatkopar laboratory, which is the right way round: you travel locally for the many short visits and the delicate work stays in one controlled unit. Couples comparing the **best ICSI centre in Mumbai** should ask where the embryology is actually done, because the address you visit and the laboratory that handles your eggs are not always the same place. We explain it in full on our [ICSI](/treatments/icsi) page. You can see each centre, with maps, on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -231,7 +231,7 @@ export function icsiMumbai(): CityTreatmentView {
     },
 
     why: {
-      heading: "Why Mumbai Couples Choose Us for ICSI",
+      heading: "Why Mumbai Couples Choose Bavishi Fertility Institute for ICSI",
       cards: [
         {
           title: "No surprise line on the bill",
@@ -253,8 +253,8 @@ export function icsiMumbai(): CityTreatmentView {
     },
 
     centres,
-    centresHeading: "ICSI Centres in Mumbai, Thane and Navi Mumbai",
-    doctorsHeading: "ICSI Doctors and Fertility Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "ICSI Doctors and Fertility Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb:
       "Clinicians across the five centres plan and monitor your cycle; the Ghatkopar embryology team performs the injection and reports fertilisation to them directly.",
     doctors: doctorsFor("mumbai", "Mumbai", "ICSI"),
@@ -276,7 +276,7 @@ export function icsiMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "What Happens on the Day",
+      heading: "The ICSI Process at Bavishi Fertility Institute, Mumbai",
       blurb:
         "Your stimulation is monitored at your local centre. Everything below happens at Ghatkopar on the day of egg collection and the days after.",
       steps: [
@@ -298,7 +298,7 @@ export function icsiMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "The techniques and investigations most often discussed in the same consultation as ICSI.",
       items: siblingsFor("mumbai", "Mumbai", "icsi"),
     },
@@ -379,7 +379,7 @@ export function icsiSurat(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "ICSI Centre in Surat",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Lal Darwaja, Surat",
       h1: "ICSI Treatment at Our",
       h1Em: "Surat Centre",
       lead:
@@ -390,8 +390,8 @@ export function icsiSurat(): CityTreatmentView {
     introHeading: "ICSI at Bavishi Fertility Institute, Surat",
     intro: [
       "ICSI exists for one reason: some sperm cannot fertilise an egg unaided, however many of them are placed beside it. Rather than hope, an embryologist selects a single sperm, draws it into a needle a fraction of the width of a human hair, and injects it into the egg's cytoplasm. One egg, one sperm, one deliberate act, repeated for every mature egg collected.",
-      "In Surat the question we are asked most is not what ICSI is but whether it is worth going to Ahmedabad for. For the ICSI decision itself, no. The indication comes from your semen analysis, and the price is identical: ₹30,000 on the cost sheet, included in the IVF charge at Lal Darwaja just as at Paldi. Three weeks of travel buys you nothing except fares and time away from work.",
-      "What we will tell you honestly is that ICSI belongs inside an IVF cycle, so the conversation is never only about the injection. It is about whether IVF is the right route at all, whether your sample needs a selection technique such as PICSI or IMSI on top, and whether anything about the male side should be investigated before a cycle is booked.",
+      "In **Surat** the question we are asked most is not what ICSI is but whether it is worth going to Ahmedabad for. For the ICSI decision itself, no. The indication comes from your semen analysis, and the price is identical: ₹30,000 on the cost sheet, included in the IVF charge at Lal Darwaja just as at Paldi. Three weeks of travel buys you nothing except fares and time away from work. Related reading: [ICSI vs IVF: Do you actually need ICSI or is it being upsold to you?](/blogs/icsi-vs-ivf-do-you-actually-need-icsi-or-is-it-being-upsold-to-you).",
+      "What we will tell you honestly is that ICSI belongs inside an IVF cycle, so the conversation is never only about the injection. It is about whether IVF is the right route at all, whether your sample needs a selection technique such as PICSI or IMSI on top, and whether anything about the male side should be investigated before a cycle is booked. If you are looking for the **best ICSI centre in Surat**, those are the questions to take into the first consultation. Full detail sits on our [ICSI](/treatments/icsi) page. Addresses and timings for all our centres are on the [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -424,8 +424,8 @@ export function icsiSurat(): CityTreatmentView {
     },
 
     centres,
-    centresHeading: "Our ICSI Centre in Surat",
-    doctorsHeading: "ICSI and Male Infertility Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "ICSI and Male Infertility Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb:
       "The Lal Darwaja consultants assess the male and female sides together, with the institute's senior embryology team available for review of difficult samples.",
     doctors: doctorsFor("surat", "Surat", "ICSI"),
@@ -446,7 +446,7 @@ export function icsiSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "The ICSI Step, Explained",
+      heading: "The ICSI Process at Bavishi Fertility Institute, Surat",
       blurb:
         "ICSI occupies a few hours of one day in a cycle that runs for about three weeks. Here is where it fits.",
       steps: [
@@ -468,7 +468,7 @@ export function icsiSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "What else comes up in the same conversation, depending on what the reports show.",
       items: siblingsFor("surat", "Surat", "icsi"),
     },

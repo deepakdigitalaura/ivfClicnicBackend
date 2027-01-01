@@ -30,7 +30,7 @@ export function oligoAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Low Sperm Count Treatment in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "Low Sperm Count (Oligospermia) Treatment in",
       h1Em: "Ahmedabad",
       lead:
@@ -41,8 +41,8 @@ export function oligoAhmedabad(): CityTreatmentView {
     introHeading: "Oligospermia Treatment in Ahmedabad - Finding the Cause First",
     intro: [
       "Oligospermia means fewer sperm in the ejaculate than the reference range allows. It is graded: mild, moderate and severe, with severe meaning very few sperm indeed. The grade matters because it changes what is realistic - a mildly low count with good motility may still achieve a natural pregnancy or respond to IUI, while a severe count usually points towards IVF with ICSI.",
-      "What should not happen is a count being treated as a verdict without anybody asking why it is low. A varicocele, an untreated genital infection, a hormonal problem, undescended testes in childhood, certain medications, anabolic steroid use, heat exposure at work, obesity, smoking or heavy alcohol all produce low counts, and several of them are correctable. In those men, treating the cause improves the sample - which improves every option afterwards.",
-      "At our Ahmedabad centres the work-up is a repeat semen analysis done properly, a clinical examination including testicular volume and a check for varicocele, hormone profile where indicated, and scrotal ultrasound. Only then do we discuss treatment - and the recommendation depends as much on your partner's age and ovarian reserve as on the count itself.",
+      "What should not happen is a count being treated as a verdict without anybody asking why it is low. A varicocele, an untreated genital infection, a hormonal problem, undescended testes in childhood, certain medications, anabolic steroid use, heat exposure at work, obesity, smoking or heavy alcohol all produce low counts, and several of them are correctable. In those men, treating the cause improves the sample - which improves every option afterwards. We cover this in more depth here: [When to consider sperm DNA fragmentation testing in low sperm count cases?](/blogs/when-to-consider-sperm-dna-fragmentation-testing-in-low-sperm-count-cases).",
+      "At our **Ahmedabad** centres the work-up is a repeat semen analysis done properly, a clinical examination including testicular volume and a check for varicocele, hormone profile where indicated, and scrotal ultrasound. Only then do we discuss treatment - and the recommendation depends as much on your partner's age and ovarian reserve as on the count itself. See our [Low Sperm Count Treatment](/treatments/oligospermia) page for the full picture. Every Bavishi centre in the city is listed on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -62,8 +62,8 @@ export function oligoAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Male Fertility Centres in Ahmedabad",
-    doctorsHeading: "Male Infertility and Andrology Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Male Infertility and Andrology Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "Both partners are assessed together, because the treatment decision depends on the whole couple rather than on one report.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Low Sperm Count Treatment"),
 
@@ -83,7 +83,7 @@ export function oligoAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "How the Assessment Runs",
+      heading: "The Low Sperm Count Treatment Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Confirm the finding, look for a cause, treat what is treatable, then choose the route.",
       steps: [
         { title: "Repeat the semen analysis", body: "With correct abstinence and complete collection, because counts fluctuate and one result is not enough." },
@@ -95,7 +95,7 @@ export function oligoAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Where a low count leads, depending on how low it is and what is behind it.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "oligospermia"),
     },
@@ -146,7 +146,7 @@ export function oligoMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Low Sperm Count Treatment in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "Oligospermia and Low Sperm Count Treatment in",
       h1Em: "Mumbai",
       lead:
@@ -157,8 +157,8 @@ export function oligoMumbai(): CityTreatmentView {
     introHeading: "Low Sperm Count in Mumbai - What the Report Does and Does Not Say",
     intro: [
       "Semen parameters fluctuate more than most men realise. Illness six weeks earlier, a fever, an unusual abstinence period, an incomplete collection or simply natural variation can all move a count substantially. That is why a single low result is a reason to repeat the test, not a reason to start treatment.",
-      "Where a genuinely low count is confirmed, the useful question is what is behind it. Varicocele is the commonest correctable cause. Hormonal deficiency, past or present genital infection, anabolic steroid use, several prescription medicines, obesity, smoking, heavy drinking and occupational heat exposure all contribute. In Mumbai we see the lifestyle contributors frequently, and they are among the few things a man can act on directly.",
-      "The assessment runs at any of our five centres - Ghatkopar, Thane, Vile Parle, Borivali and Vashi - and includes a properly repeated analysis, clinical examination with a check for varicocele, hormone profile where indicated and scrotal ultrasound. The route that follows depends on the count after treatment and, just as importantly, on your partner's age and ovarian reserve.",
+      "Where a genuinely low count is confirmed, the useful question is what is behind it. Varicocele is the commonest correctable cause. Hormonal deficiency, past or present genital infection, anabolic steroid use, several prescription medicines, obesity, smoking, heavy drinking and occupational heat exposure all contribute. In **Mumbai** we see the lifestyle contributors frequently, and they are among the few things a man can act on directly. If you want to read further: [Is ICSI better for men with low sperm count?](/blogs/is-icsi-better-for-men-with-low-sperm-count).",
+      "The assessment runs at any of our five centres - Ghatkopar, Thane, Vile Parle, Borivali and Vashi - and includes a properly repeated analysis, clinical examination with a check for varicocele, hormone profile where indicated and scrotal ultrasound. The route that follows depends on the count after treatment and, just as importantly, on your partner's age and ovarian reserve. We explain it in full on our [Low Sperm Count Treatment](/treatments/oligospermia) page. You can see each centre, with maps, on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -178,8 +178,8 @@ export function oligoMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Male Fertility Centres Across Mumbai",
-    doctorsHeading: "Oligospermia and Male Infertility Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Oligospermia and Male Infertility Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "Both partners are seen and the plan is made jointly, because the right route depends on the couple rather than on one number.",
     doctors: doctorsFor("mumbai", "Mumbai", "Low Sperm Count Treatment"),
 
@@ -199,7 +199,7 @@ export function oligoMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Assessment Pathway",
+      heading: "The Low Sperm Count Treatment Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Confirm, investigate, treat the cause, then decide the fertility route.",
       steps: [
         { title: "Repeat analysis", body: "Proper abstinence and complete collection, processed in our own andrology laboratory." },
@@ -211,7 +211,7 @@ export function oligoMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "The options a low count usually leads to, depending on its severity.",
       items: siblingsFor("mumbai", "Mumbai", "oligospermia"),
     },
@@ -273,8 +273,8 @@ export function oligoSurat(): CityTreatmentView {
     introHeading: "Oligospermia Treatment at Our Surat Centre",
     intro: [
       "Most men come to us with a single report and a number they have already looked up. The first thing worth knowing is that one sample tells you less than it appears to. Counts move with illness, fever, abstinence period and collection quality, and a repeat test under proper conditions is the minimum before anyone is treated.",
-      "If a low count is confirmed, the useful work is finding out why. Varicocele is the commonest correctable cause and is found by examination. Hormonal deficiency, past genital infection, anabolic steroid use, several prescription medicines, obesity, smoking and alcohol all contribute. So does sustained heat - and in Surat, where a large part of the workforce is in textiles, diamond processing and industrial settings with long shifts and high ambient temperatures, this comes up more than it does elsewhere.",
-      "The whole assessment runs at Lal Darwaja: a properly repeated analysis in our own andrology laboratory, clinical examination with a varicocele check, hormone profile where indicated and scrotal ultrasound. What follows depends on the reassessed sample and on your partner's age and ovarian reserve, which we assess at the same time rather than separately.",
+      "If a low count is confirmed, the useful work is finding out why. Varicocele is the commonest correctable cause and is found by examination. Hormonal deficiency, past genital infection, anabolic steroid use, several prescription medicines, obesity, smoking and alcohol all contribute. So does sustained heat - and in **Surat**, where a large part of the workforce is in textiles, diamond processing and industrial settings with long shifts and high ambient temperatures, this comes up more than it does elsewhere. Related reading: [Understanding male fertility: Azoospermia vs Oligospermia](/blogs/understanding-male-fertility-azoospermia-vs-oligospermia).",
+      "The whole assessment runs at Lal Darwaja: a properly repeated analysis in our own andrology laboratory, clinical examination with a varicocele check, hormone profile where indicated and scrotal ultrasound. What follows depends on the reassessed sample and on your partner's age and ovarian reserve, which we assess at the same time rather than separately. Full detail sits on our [Low Sperm Count Treatment](/treatments/oligospermia) page. Addresses and timings for all our centres are on the [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -294,8 +294,8 @@ export function oligoSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "Our Male Fertility Centre in Surat",
-    doctorsHeading: "Male Infertility Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Male Infertility Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The Lal Darwaja team runs the male and female assessments together, with institute andrology support for complex cases.",
     doctors: doctorsFor("surat", "Surat", "Low Sperm Count Treatment"),
 
@@ -314,7 +314,7 @@ export function oligoSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "How the Assessment Works",
+      heading: "The Low Sperm Count Treatment Process at Bavishi Fertility Institute, Surat",
       blurb: "Four to five months end to end if the cause is treated and the sample reassessed - which is why we do not wait to start.",
       steps: [
         { title: "Repeat the test", body: "Correct abstinence, complete collection, processed in our andrology laboratory at Lal Darwaja." },
@@ -326,7 +326,7 @@ export function oligoSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "The options that follow a confirmed low count.",
       items: siblingsFor("surat", "Surat", "oligospermia"),
     },

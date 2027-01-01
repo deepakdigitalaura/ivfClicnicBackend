@@ -50,7 +50,7 @@ export function fibroidAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Fibroid Treatment in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "Fibroid Treatment in",
       h1Em: "Ahmedabad",
       lead:
@@ -61,8 +61,8 @@ export function fibroidAhmedabad(): CityTreatmentView {
     introHeading: "Fibroid Treatment in Ahmedabad - Which Fibroids Affect Fertility",
     intro: [
       "Fibroids are benign muscular growths in the wall of the uterus, and they are extremely common - by the age of fifty, something like seven in ten women have had one. The great majority cause no symptoms at all and are discovered incidentally on a scan done for some other reason. Being told you have a fibroid is therefore not, by itself, a diagnosis of a problem, and it is certainly not an indication for surgery.",
-      "What determines whether a fibroid matters is its position. A submucosal fibroid, bulging into the cavity of the uterus, interferes with implantation and is clearly associated with reduced fertility and increased miscarriage. An intramural fibroid that distorts the cavity has a smaller but real effect. A subserosal fibroid on the outer surface - even a large one - has little or no established effect on conception. Size gets all the attention and position does almost all the work.",
-      "At the Ahmedabad centres the first step is therefore classification, not treatment. A transvaginal scan locates the fibroid and measures it; where the cavity is in question, a saline infusion sonography or hysteroscopy answers it definitively, because an ordinary scan cannot always tell a cavity-distorting fibroid from one that merely sits close. Only once we know the type does the question of removal arise - and for many women the answer is that the fibroid can be left exactly where it is while we look for the real reason conception is not happening.",
+      "What determines whether a fibroid matters is its position. A submucosal fibroid, bulging into the cavity of the uterus, interferes with implantation and is clearly associated with reduced fertility and increased miscarriage. An intramural fibroid that distorts the cavity has a smaller but real effect. A subserosal fibroid on the outer surface - even a large one - has little or no established effect on conception. Size gets all the attention and position does almost all the work. If you want to read further: [Fibroids and IVF: Should you remove them before treatment?](/blogs/fibroids-and-ivf-should-you-remove-them-before-treatment).",
+      "At the **Ahmedabad** centres the first step is therefore classification, not treatment. A transvaginal scan locates the fibroid and measures it; where the cavity is in question, a saline infusion sonography or hysteroscopy answers it definitively, because an ordinary scan cannot always tell a cavity-distorting fibroid from one that merely sits close. Only once we know the type does the question of removal arise - and for many women the answer is that the fibroid can be left exactly where it is while we look for the real reason conception is not happening. We explain it in full on our [Fibroid Treatment](/treatments/female-infertility) page. You can see each centre, with maps, on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -72,7 +72,7 @@ export function fibroidAhmedabad(): CityTreatmentView {
     },
 
     why: {
-      heading: "How Fibroids Are Assessed at Our Ahmedabad Centres",
+      heading: "How Fibroids Are Assessed at Bavishi Fertility Institute, Ahmedabad",
       cards: [
         { title: "Position decides, not size", body: "A 2 cm submucosal fibroid affects implantation more than an 8 cm subserosal one. The classification comes first and it changes the recommendation completely." },
         { title: "The cavity is checked properly", body: "Where it matters, saline infusion sonography or hysteroscopy is used rather than relying on a standard scan, which cannot always distinguish a fibroid indenting the cavity from one lying next to it." },
@@ -92,8 +92,8 @@ export function fibroidAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Fibroid and Fertility Centres in Ahmedabad",
-    doctorsHeading: "Uterine Fibroid Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Uterine Fibroid Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "The consultation covers the fibroid and the rest of the fertility picture together, because in a large proportion of cases the fibroid turns out not to be the reason for the difficulty.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Fibroid Treatment"),
 
@@ -113,7 +113,7 @@ export function fibroidAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Fibroid Assessment Process, Step by Step",
+      heading: "The Fibroid Treatment Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Locate it, classify it, check the cavity, and only then decide whether it needs to go.",
       steps: [
         { title: "History and examination", body: "Bleeding pattern, pressure symptoms, pain and duration. Heavy bleeding and fertility are separate questions with different thresholds for treatment." },
@@ -126,7 +126,7 @@ export function fibroidAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "What a fibroid assessment commonly leads to once the cavity is known to be clear.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "fibroids"),
     },
@@ -197,7 +197,7 @@ export function fibroidMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Fibroid Treatment in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "Fibroid Treatment and Myomectomy Advice in",
       h1Em: "Mumbai",
       lead:
@@ -207,9 +207,9 @@ export function fibroidMumbai(): CityTreatmentView {
 
     introHeading: "Fibroid Treatment in Mumbai - Myomectomy or Fertility Treatment First",
     intro: [
-      "Most women who come to our Mumbai centres about fibroids have already been offered surgery. That is not a criticism of the clinicians who offered it: a fibroid is visible, measurable and removable, and when a couple is not conceiving it is a satisfying thing to act on. But a fibroid being present is not evidence that it is the cause, and myomectomy is not a small undertaking - it means an operation, a scar in the uterine muscle, three to six months of waiting before trying again, and often a recommendation for caesarean delivery later.",
-      "The test that settles it is a cavity assessment. Saline infusion sonography or hysteroscopy shows definitively whether the fibroid is distorting the inside of the uterus, and that single finding separates the fibroids that genuinely reduce implantation from those sitting harmlessly in or on the uterine wall. It is a short outpatient procedure. It is also, in our experience, the step most often skipped before a myomectomy is recommended.",
-      "So the Mumbai consultation is deliberately a second look. What is the fibroid's position, has the cavity been imaged properly, and what else in the fertility picture has been examined? In a meaningful proportion of cases the cavity is clear, the real factor is elsewhere - tubal, ovulatory, male, or age-related - and the right move is fertility treatment with the fibroid left where it is. Where surgery is genuinely indicated, we say so and explain exactly what it buys. Consultations and scans run at Ghatkopar, Thane, Vile Parle, Borivali and Vashi, with laboratory and hysteroscopy work at Ghatkopar.",
+      "Most women who come to our **Mumbai** centres about fibroids have already been offered surgery. That is not a criticism of the clinicians who offered it: a [fibroid](/treatments/female-infertility) is visible, measurable and removable, and when a couple is not conceiving it is a satisfying thing to act on. But a fibroid being present is not evidence that it is the cause, and myomectomy is not a small undertaking - it means an operation, a scar in the uterine muscle, three to six months of waiting before trying again, and often a recommendation for caesarean delivery later.",
+      "The test that settles it is a cavity assessment. Saline infusion sonography or hysteroscopy shows definitively whether the fibroid is distorting the inside of the uterus, and that single finding separates the fibroids that genuinely reduce implantation from those sitting harmlessly in or on the uterine wall. It is a short outpatient procedure. It is also, in our experience, the step most often skipped before a myomectomy is recommended. Related reading: [Fibroids in young women and Teenagers: Early Symptoms and Myths](/blogs/fibroids-in-young-women-and-teenagers-early-symptoms-and-myths).",
+      "So the [Mumbai](/locations/mumbai) consultation is deliberately a second look. What is the fibroid's position, has the cavity been imaged properly, and what else in the fertility picture has been examined? In a meaningful proportion of cases the cavity is clear, the real factor is elsewhere - tubal, ovulatory, male, or age-related - and the right move is fertility treatment with the fibroid left where it is. Where surgery is genuinely indicated, we say so and explain exactly what it buys. Consultations and scans run at Ghatkopar, Thane, Vile Parle, Borivali and Vashi, with laboratory and hysteroscopy work at Ghatkopar.",
     ],
 
     areasServed: {
@@ -239,8 +239,8 @@ export function fibroidMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Fibroid Clinics Across Mumbai and Navi Mumbai",
-    doctorsHeading: "Fibroid and Myomectomy Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Fibroid and Myomectomy Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "Bring any scan reports and the opinion you have already been given. The review is of the whole picture, not just of the fibroid someone has already measured.",
     doctors: doctorsFor("mumbai", "Mumbai", "Fibroid Treatment"),
 
@@ -260,7 +260,7 @@ export function fibroidMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Fibroid Review Process in Mumbai, Step by Step",
+      heading: "The Fibroid Treatment Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Re-read the imaging, settle the cavity question, finish the work-up, then decide.",
       steps: [
         { title: "Reviewing what you have been told", body: "Previous scan reports and the operative plan already proposed. What position was documented, and was the cavity ever specifically assessed?" },
@@ -273,7 +273,7 @@ export function fibroidMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "What follows once the cavity question is settled.",
       items: siblingsFor("mumbai", "Mumbai", "fibroids"),
     },
@@ -344,7 +344,7 @@ export function fibroidSurat(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Fibroid Treatment in Surat",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Lal Darwaja, Surat",
       h1: "Fibroid Treatment in",
       h1Em: "Surat",
       lead:
@@ -354,9 +354,9 @@ export function fibroidSurat(): CityTreatmentView {
 
     introHeading: "Fibroid Treatment in Surat - Heavy Bleeding, Anaemia and Fertility",
     intro: [
-      "Most women who come to the Surat centre about fibroids come because of bleeding. Periods lasting eight or nine days, clots, flooding, and the tiredness and breathlessness that follow from months of iron loss. Many have a haemoglobin well below normal and have grown so used to it that they no longer describe themselves as unwell. In Gujarat this is often called a gaanth in the uterus, and the word covers everything from a tiny incidental finding to a fibroid large enough to be felt abdominally.",
-      "Two things need doing, and they are not the same thing. The anaemia and the bleeding need treating in their own right - that is a health problem regardless of whether children are planned, and it is frequently left untreated for years while the fertility question is debated. Separately, the fibroid needs classifying, because whether it affects conception depends on its position rather than its size. A fibroid can cause severe bleeding and have no effect on fertility; another can be silent and sit in the cavity where it prevents implantation.",
-      "At Lal Darwaja both are addressed at the same visit. Haemoglobin and iron studies, a transvaginal scan to locate and measure every fibroid, and - where the cavity is in doubt - a saline infusion scan or hysteroscopy to settle it. From there the bleeding is treated on its own merits, and the fertility recommendation is made on the position of the fibroid and on the rest of the work-up, not on the fact that something was found.",
+      "Most women who come to the **Surat** centre about fibroids come because of bleeding. Periods lasting eight or nine days, clots, flooding, and the tiredness and breathlessness that follow from months of iron loss. Many have a haemoglobin well below normal and have grown so used to it that they no longer describe themselves as unwell. In Gujarat this is often called a gaanth in the uterus, and the word covers everything from a tiny incidental finding to a [fibroid](/treatments/female-infertility) large enough to be felt abdominally.",
+      "Two things need doing, and they are not the same thing. The anaemia and the bleeding need treating in their own right - that is a health problem regardless of whether children are planned, and it is frequently left untreated for years while the fertility question is debated. Separately, the fibroid needs classifying, because whether it affects conception depends on its position rather than its size. A fibroid can cause severe bleeding and have no effect on fertility; another can be silent and sit in the cavity where it prevents implantation. We cover this in more depth here: [Fibroids and Diet: Foods that may help manage symptoms naturally](/blogs/fibroids-and-diet-foods-that-may-help-manage-symptoms-naturally).",
+      "At Lal Darwaja both are addressed at the same visit. Haemoglobin and iron studies, a transvaginal scan to locate and measure every fibroid, and - where the cavity is in doubt - a saline infusion scan or hysteroscopy to settle it. From there the bleeding is treated on its own merits, and the fertility recommendation is made on the position of the fibroid and on the rest of the work-up, not on the fact that something was found. Every Bavishi centre in the city is listed on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -386,8 +386,8 @@ export function fibroidSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "The Bavishi Centre in Surat",
-    doctorsHeading: "Fibroid Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Fibroid Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "Bleeding, anaemia and fertility are assessed together at one visit by the same team, rather than being split between separate referrals that each address one part.",
     doctors: doctorsFor("surat", "Surat", "Fibroid Treatment"),
 
@@ -407,7 +407,7 @@ export function fibroidSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Fibroid Treatment Process in Surat, Step by Step",
+      heading: "The Fibroid Treatment Process at Bavishi Fertility Institute, Surat",
       blurb: "Treat the anaemia, classify the fibroid, settle the cavity, then separate the bleeding plan from the fertility plan.",
       steps: [
         { title: "Bleeding history and blood tests", body: "Duration, flow, clots and the effect on daily life, with haemoglobin, ferritin and thyroid function. The anaemia is quantified at the first visit." },
@@ -420,7 +420,7 @@ export function fibroidSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "What follows once the fibroid has been classified and the cavity assessed.",
       items: siblingsFor("surat", "Surat", "fibroids"),
     },

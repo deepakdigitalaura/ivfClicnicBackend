@@ -31,7 +31,7 @@ export function asthenoAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Low Sperm Motility Treatment in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "Low Sperm Motility (Asthenospermia) Treatment in",
       h1Em: "Ahmedabad",
       lead:
@@ -42,8 +42,8 @@ export function asthenoAhmedabad(): CityTreatmentView {
     introHeading: "Asthenospermia Treatment in Ahmedabad - Movement, Not Numbers",
     intro: [
       "Asthenospermia means reduced sperm motility: the sperm are present but too few of them move well enough, or progressively enough, to reach and fertilise an egg. It frequently occurs alongside a low count, but it can exist on its own, and when it does the count on the report can look perfectly reassuring while the sample is in fact poorly functional.",
-      "How the sample was handled matters more here than for any other parameter. Motility falls with time, with cold, and with exposure to anything the sperm should not meet. A sample produced at home and carried across the city in winter will read worse than the same sample produced in the clinic's collection room, and men are routinely told their motility is poor on the strength of a badly handled specimen. We repeat the analysis with the sample produced on site.",
-      "If reduced motility is confirmed, the causes overlap with but are not identical to those of a low count: varicocele, genital infection and leucocytospermia, antisperm antibodies, prolonged abstinence, oxidative stress, smoking, heat exposure, and in a minority a structural defect of the sperm tail. The practical number for treatment planning is not the raw motility but the total motile count after washing - which is what IUI, and the decision between IUI and ICSI, actually depends on.",
+      "How the sample was handled matters more here than for any other parameter. Motility falls with time, with cold, and with exposure to anything the sperm should not meet. A sample produced at home and carried across the city in winter will read worse than the same sample produced in the clinic's collection room, and men are routinely told their motility is poor on the strength of a badly handled specimen. We repeat the analysis with the sample produced on site. We cover this in more depth here: [Asthenospermia: Understanding the condition and Exploring Assisted Reproductive Technologies (ART) options](/blogs/asthenospermia-understanding-the-condition-and-exploring-assisted-reproductive-technologies-art-options).",
+      "If reduced motility is confirmed, the causes overlap with but are not identical to those of a low count: varicocele, genital infection and leucocytospermia, antisperm antibodies, prolonged abstinence, oxidative stress, smoking, heat exposure, and in a minority a structural defect of the sperm tail. The practical number for treatment planning is not the raw motility but the total motile count after washing - which is what IUI, and the decision between IUI and ICSI, actually depends on. See our [Low Sperm Motility Treatment](/treatments/asthenospermia) page for the full picture. Every Bavishi centre in the city is listed on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -63,8 +63,8 @@ export function asthenoAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Andrology Centres in Ahmedabad",
-    doctorsHeading: "Male Infertility Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Male Infertility Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "The andrology laboratory and your consultant interpret the sample together, because what the preparation yields matters more than the headline figure.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Low Sperm Motility Treatment"),
 
@@ -84,7 +84,7 @@ export function asthenoAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "How We Assess and Treat It",
+      heading: "The Low Sperm Motility Treatment Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "The order is: confirm it properly, find the cause, then choose the route on the washed count.",
       steps: [
         { title: "Repeat on site", body: "A fresh sample produced at the centre, with a two to five day abstinence, assessed immediately." },
@@ -96,7 +96,7 @@ export function asthenoAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Where reduced motility leads, depending on what the prepared sample yields.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "asthenospermia"),
     },
@@ -147,7 +147,7 @@ export function asthenoMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Low Sperm Motility Treatment in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "Asthenospermia and Low Motility Treatment in",
       h1Em: "Mumbai",
       lead:
@@ -157,9 +157,9 @@ export function asthenoMumbai(): CityTreatmentView {
 
     introHeading: "Low Sperm Motility in Mumbai - Start by Checking the Sample",
     intro: [
-      "Motility is the most fragile thing a semen report measures. It falls with time, with temperature change, and with contact with anything the sperm should not meet. In Mumbai that matters practically: a sample produced at home in Borivali and brought to a laboratory an hour away will read worse than the same man's sample produced in a collection room on site. We see poor motility reports from exactly this cause regularly.",
-      "So the first step is a properly produced sample, at the centre, assessed immediately. If reduced motility is confirmed on that, the investigation looks for genital infection and leucocytospermia, varicocele, antisperm antibodies, very long abstinence, oxidative stress, heat exposure and smoking - and, rarely, a structural defect of the sperm tail that no treatment will change.",
-      "What decides treatment is not the percentage on the report but the total motile count after preparation. Washing concentrates the motile fraction and discards the rest; if what remains clears the laboratory threshold, IUI is worth attempting. If it does not, repeated IUI cycles are an expensive way to arrive at the same conclusion, and ICSI is the honest recommendation. All five centres run the assessment; the embryology work is at Ghatkopar.",
+      "Motility is the most fragile thing a semen report measures. It falls with time, with temperature change, and with contact with anything the sperm should not meet. In **Mumbai** that matters practically: a sample produced at home in Borivali and brought to a laboratory an hour away will read worse than the same man's sample produced in a collection room on site. We see poor motility reports from exactly this cause regularly.",
+      "So the first step is a properly produced sample, at the centre, assessed immediately. If reduced motility is confirmed on that, the investigation looks for genital infection and leucocytospermia, varicocele, antisperm antibodies, very long abstinence, oxidative stress, heat exposure and smoking - and, rarely, a structural defect of the sperm tail that no treatment will change. If you want to read further: [Asthenospermia: Understanding the condition and Exploring Assisted Reproductive Technologies (ART) options](/blogs/asthenospermia-understanding-the-condition-and-exploring-assisted-reproductive-technologies-art-options).",
+      "What decides treatment is not the percentage on the report but the total motile count after preparation. Washing concentrates the motile fraction and discards the rest; if what remains clears the laboratory threshold, IUI is worth attempting. If it does not, repeated IUI cycles are an expensive way to arrive at the same conclusion, and ICSI is the honest recommendation. All five centres run the assessment; the embryology work is at Ghatkopar. We explain it in full on our [Low Sperm Motility Treatment](/treatments/asthenospermia) page. You can see each centre, with maps, on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -179,8 +179,8 @@ export function asthenoMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Andrology Centres Across Mumbai",
-    doctorsHeading: "Male Infertility Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Male Infertility Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "Your consultant reads the prepared-sample result with the andrology team, because that is what determines whether IUI is realistic.",
     doctors: doctorsFor("mumbai", "Mumbai", "Low Sperm Motility Treatment"),
 
@@ -200,7 +200,7 @@ export function asthenoMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Assessment, in Practice",
+      heading: "The Low Sperm Motility Treatment Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Re-test properly, investigate, treat, then decide on the prepared sample.",
       steps: [
         { title: "Fresh sample at the centre", body: "Two to five days of abstinence, produced on site, assessed within minutes." },
@@ -212,7 +212,7 @@ export function asthenoMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "The routes available once the prepared sample has been measured.",
       items: siblingsFor("mumbai", "Mumbai", "asthenospermia"),
     },
@@ -274,8 +274,8 @@ export function asthenoSurat(): CityTreatmentView {
     introHeading: "Asthenospermia Treatment at Our Surat Centre",
     intro: [
       "Reduced motility means the sperm are there but not moving well enough to get where they need to go. It is the parameter most easily damaged by how a sample is collected and carried, which is why a report from a sample produced at home and brought in later should always be treated with caution - and why we repeat it with the sample produced at Lal Darwaja and examined within minutes.",
-      "Where poor motility is genuine, the causes are specific and several are treatable. Genital infection with white cells in the semen impairs movement and responds to treatment. A varicocele raises scrotal temperature and affects motility as much as count. Antisperm antibodies make sperm clump. A very long abstinence period increases the dead and immotile fraction, and shortening it alone can improve the report. Sustained occupational heat - common in Surat's industrial and textile workforce - contributes too.",
-      "The figure that actually governs treatment is the total motile count after washing. If the prepared sample clears the laboratory threshold, IUI is a reasonable first attempt. If it does not, repeated IUI is a slow and expensive way to reach the same conclusion, and IVF with ICSI is what we would recommend. Both routes run at Lal Darwaja.",
+      "Where poor motility is genuine, the causes are specific and several are treatable. Genital infection with white cells in the semen impairs movement and responds to treatment. A varicocele raises scrotal temperature and affects motility as much as count. Antisperm antibodies make sperm clump. A very long abstinence period increases the dead and immotile fraction, and shortening it alone can improve the report. Sustained occupational heat - common in **Surat**'s industrial and textile workforce - contributes too. Related reading: [Asthenospermia: Understanding the condition and Exploring Assisted Reproductive Technologies (ART) options](/blogs/asthenospermia-understanding-the-condition-and-exploring-assisted-reproductive-technologies-art-options).",
+      "The figure that actually governs treatment is the total motile count after washing. If the prepared sample clears the laboratory threshold, IUI is a reasonable first attempt. If it does not, repeated IUI is a slow and expensive way to reach the same conclusion, and IVF with ICSI is what we would recommend. Both routes run at Lal Darwaja. Full detail sits on our [Low Sperm Motility Treatment](/treatments/asthenospermia) page. Addresses and timings for all our centres are on the [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -295,8 +295,8 @@ export function asthenoSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "Our Andrology Centre in Surat",
-    doctorsHeading: "Male Infertility Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Male Infertility Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The Lal Darwaja consultants and andrology laboratory interpret the prepared sample together before recommending a route.",
     doctors: doctorsFor("surat", "Surat", "Low Sperm Motility Treatment"),
 
@@ -315,7 +315,7 @@ export function asthenoSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "How We Work Through It",
+      heading: "The Low Sperm Motility Treatment Process at Bavishi Fertility Institute, Surat",
       blurb: "Re-test on site, investigate, treat the cause, reassess at three to four months.",
       steps: [
         { title: "Fresh on-site analysis", body: "Two to five days of abstinence, produced at Lal Darwaja, examined immediately." },
@@ -327,7 +327,7 @@ export function asthenoSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "The routes that follow once the prepared sample is known.",
       items: siblingsFor("surat", "Surat", "asthenospermia"),
     },

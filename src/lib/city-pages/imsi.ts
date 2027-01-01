@@ -34,7 +34,7 @@ export function imsiAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "IMSI in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "IMSI - High-Magnification Sperm Selection in",
       h1Em: "Ahmedabad",
       lead:
@@ -45,8 +45,8 @@ export function imsiAhmedabad(): CityTreatmentView {
     introHeading: "IMSI Treatment in Ahmedabad - What the Higher Magnification Shows",
     intro: [
       "At the magnification used for routine ICSI, a sperm either looks normal or it does not. What that view cannot resolve are small vacuoles - fluid-filled gaps within the sperm head - which have been linked to poorer embryo development and higher miscarriage rates. A sperm carrying them can look entirely acceptable at 400x.",
-      "IMSI, intracytoplasmic morphologically selected sperm injection, examines the prepared sample at very high magnification using differential interference optics before anything is injected. The embryologist grades the heads in real time and chooses sperm without significant vacuolation. The injection that follows is ordinary ICSI; only the selection has changed.",
-      "It is slow, exacting work and it is not worth doing for everyone. We offer IMSI at our Ahmedabad centres where the morphology is severely abnormal on strict criteria, where previous cycles produced poor embryos despite adequate fertilisation, or alongside recurrent loss with no female explanation. The charge is ₹10,000 in addition to the IVF cycle, and the work is done in the Paldi embryology laboratory.",
+      "IMSI, intracytoplasmic morphologically selected sperm injection, examines the prepared sample at very high magnification using differential interference optics before anything is injected. The embryologist grades the heads in real time and chooses sperm without significant vacuolation. The injection that follows is ordinary ICSI; only the selection has changed. Related reading: [PICSI, IMSI, MACS & Spindle View ICSI: Which Technique, and When](/blogs/picsi-imsi-macs-spindle-view-icsi-compared).",
+      "It is slow, exacting work and it is not worth doing for everyone. We offer IMSI at our **Ahmedabad** centres where the morphology is severely abnormal on strict criteria, where previous cycles produced poor embryos despite adequate fertilisation, or alongside recurrent loss with no female explanation. The charge is ₹10,000 in addition to the IVF cycle, and the work is done in the Paldi embryology laboratory. Full detail sits on our [IMSI](/treatments/imsi) page. Addresses and timings for all our centres are on the [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -56,7 +56,7 @@ export function imsiAhmedabad(): CityTreatmentView {
     },
 
     why: {
-      heading: "Why Have IMSI Done With Us",
+      heading: "Why Have IMSI Done at Bavishi Fertility Institute",
       cards: [
         { title: "A real indication, or we say no", body: "IMSI adds laboratory time and cost. Where the morphology is normal and previous embryos were good, it is very unlikely to change your outcome, and we will tell you that rather than take the ₹10,000." },
         { title: "The optics are only half of it", body: "High-magnification selection depends on an embryologist who can grade heads quickly and consistently while the eggs wait. That is experience, not equipment, and ours sits in a unit running since 1998." },
@@ -66,8 +66,8 @@ export function imsiAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Where IMSI Is Performed in Ahmedabad",
-    doctorsHeading: "IMSI and Fertility Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "IMSI and Fertility Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "Your consultant decides whether high-magnification selection is justified by the semen morphology and by what previous cycles produced.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "IMSI"),
 
@@ -85,7 +85,7 @@ export function imsiAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "How IMSI Fits Into the Cycle",
+      heading: "The IMSI Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "IMSI lengthens the selection step on the day of egg collection. The rest of your cycle runs to the usual timetable.",
       steps: [
         { title: "Decision from the morphology report", body: "Strict-criteria morphology and previous cycle outcomes are reviewed, and IMSI is added to the plan in writing with its cost." },
@@ -105,7 +105,7 @@ export function imsiAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "The other selection techniques and the investigations that decide between them.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "imsi"),
     },
@@ -156,7 +156,7 @@ export function imsiMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "IMSI in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "IMSI, Explained Honestly, in",
       h1Em: "Mumbai",
       lead:
@@ -167,8 +167,8 @@ export function imsiMumbai(): CityTreatmentView {
     introHeading: "IMSI in Mumbai - Who It Helps and Who It Does Not",
     intro: [
       "IMSI is one of the techniques couples are most often offered without being told what it is for. The simple version: routine ICSI selection happens at a magnification where a sperm head is a smooth oval shape, and IMSI raises that magnification until the structure inside the head becomes visible, including vacuoles that have been associated with poorer embryo development.",
-      "That extra information is worth paying for when the morphology is severely abnormal, or when the last cycle fertilised normally and then produced disappointing embryos for no reason anyone could identify. It is worth considerably less when the strict-criteria report is adequate - in that case most of the sperm being examined would have passed anyway.",
-      "At our Mumbai centres IMSI is ₹10,000 on top of the IVF cycle, and like all our micromanipulation it is performed at the Ghatkopar embryology laboratory. Consultations and monitoring continue at whichever of Ghatkopar, Thane, Vile Parle, Borivali or Vashi suits you.",
+      "That extra information is worth paying for when the morphology is severely abnormal, or when the last cycle fertilised normally and then produced disappointing embryos for no reason anyone could identify. It is worth considerably less when the strict-criteria report is adequate - in that case most of the sperm being examined would have passed anyway. We cover this in more depth here: [IMSI technique for IVF: Advanced sperm selection for better success](/blogs/imsi-technique-for-ivf-advanced-sperm-selection-for-better-success).",
+      "At our **Mumbai** centres IMSI is ₹10,000 on top of the IVF cycle, and like all our micromanipulation it is performed at the Ghatkopar embryology laboratory. Consultations and monitoring continue at whichever of Ghatkopar, Thane, Vile Parle, Borivali or Vashi suits you. See our [IMSI](/treatments/imsi) page for the full picture. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -188,8 +188,8 @@ export function imsiMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "IMSI and IVF Centres Across Mumbai",
-    doctorsHeading: "IMSI Specialists and Fertility Doctors in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "IMSI Specialists and Fertility Doctors at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "Your consultant weighs the morphology report, the previous cycle and the laboratory's view of the sample before recommending high-magnification selection.",
     doctors: doctorsFor("mumbai", "Mumbai", "IMSI"),
 
@@ -207,7 +207,7 @@ export function imsiMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "What Happens on Egg Collection Day",
+      heading: "The IMSI Process at Bavishi Fertility Institute, Mumbai",
       blurb: "The difference IMSI makes is confined to the laboratory, in the hours between collection and injection.",
       steps: [
         { title: "Agreed before stimulation", body: "The plan, including whether IMSI is being used and what it costs, is settled before the cycle starts." },
@@ -227,7 +227,7 @@ export function imsiMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "The alternatives and companions to high-magnification selection.",
       items: siblingsFor("mumbai", "Mumbai", "imsi"),
     },
@@ -289,8 +289,8 @@ export function imsiSurat(): CityTreatmentView {
     introHeading: "IMSI at Our Surat Fertility Centre",
     intro: [
       "A semen report that reads 1 or 2 per cent normal forms on strict criteria unsettles most couples more than a low count does, and reasonably so. It means that almost every sperm in the sample has something structurally wrong with it, and that the embryologist choosing one for injection has very little to choose between.",
-      "IMSI exists for exactly that situation. The prepared sample is examined at a magnification high enough to show detail inside the sperm head - particularly vacuoles, which are associated with weaker embryo development - and the sperm with the cleanest structure are selected. The injection itself is unchanged; it is the quality of the choice that improves.",
-      "At Lal Darwaja the charge is ₹10,000 on top of the IVF cycle, identical to our Ahmedabad and Mumbai centres. We would rather order a proper strict-criteria morphology assessment first than add the technique speculatively, and if the report does not justify it, we will say so.",
+      "IMSI exists for exactly that situation. The prepared sample is examined at a magnification high enough to show detail inside the sperm head - particularly vacuoles, which are associated with weaker embryo development - and the sperm with the cleanest structure are selected. The injection itself is unchanged; it is the quality of the choice that improves. If you want to read further: [PICSI, IMSI, MACS & Spindle View ICSI: Which Technique, and When](/blogs/picsi-imsi-macs-spindle-view-icsi-compared).",
+      "At Lal Darwaja the charge is ₹10,000 on top of the IVF cycle, identical to our Ahmedabad and Mumbai centres. We would rather order a proper strict-criteria morphology assessment first than add the technique speculatively, and if the report does not justify it, we will say so. We explain it in full on our [IMSI](/treatments/imsi) page. You can see each centre, with maps, on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -310,8 +310,8 @@ export function imsiSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "Our IMSI and IVF Centre in Surat",
-    doctorsHeading: "Fertility and Andrology Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Fertility and Andrology Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The Lal Darwaja team assesses the male factor fully before recommending a selection technique, with institute embryology support on difficult samples.",
     doctors: doctorsFor("surat", "Surat", "IMSI"),
 
@@ -328,7 +328,7 @@ export function imsiSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "How the IMSI Step Runs",
+      heading: "The IMSI Process at Bavishi Fertility Institute, Surat",
       blurb: "One longer laboratory step on the day of egg collection; the rest of the cycle is unchanged.",
       steps: [
         { title: "Morphology assessed properly", body: "A strict-criteria report is obtained and reviewed with any previous cycle summaries before IMSI is agreed." },
@@ -348,7 +348,7 @@ export function imsiSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "The other techniques we would weigh against IMSI, depending on what the reports show.",
       items: siblingsFor("surat", "Surat", "imsi"),
     },

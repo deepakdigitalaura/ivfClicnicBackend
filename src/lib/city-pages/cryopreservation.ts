@@ -51,7 +51,7 @@ export function cryoAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Cryopreservation in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "Cryopreservation and Embryo Freezing in",
       h1Em: "Ahmedabad",
       lead:
@@ -62,8 +62,8 @@ export function cryoAhmedabad(): CityTreatmentView {
     introHeading: "Cryopreservation in Ahmedabad - How Embryo and Sperm Freezing Work",
     intro: [
       "Cryopreservation means cooling cells so far below freezing that all biological activity stops, then storing them until they are needed. In fertility treatment that covers embryos, sperm and eggs. The technique that made it reliable is vitrification - cooling so rapidly that water turns to glass rather than forming ice crystals, which are what damaged cells under the older slow-freeze methods. Survival rates after thawing are now high enough that a frozen embryo transfer is, for many couples, the main event rather than a backup.",
-      "Embryo freezing is the commonest form, and it happens in almost every IVF cycle that produces more than one good embryo. It is also increasingly the plan from the outset: a freeze-all cycle, where every embryo is frozen and transferred in a later, unstimulated cycle, avoids transferring into a uterus affected by high stimulation hormone levels and is standard where the ovarian response has been strong. Sperm freezing is simpler, done before cancer treatment, before vasectomy, where a man cannot reliably be present on the day of egg collection, or after surgical sperm retrieval.",
-      "What is less often discussed is the storage itself. Material is kept in liquid nitrogen under continuous monitoring, and it is kept on the basis of a consent document that specifies who it belongs to, how long it is stored for, what happens if that period passes, and what happens if circumstances change - separation, death, or storage fees going unpaid. Those are not comfortable questions, but they are far better settled at the start than argued about later, and at the Ahmedabad centres they are explained in full before anything is frozen.",
+      "Embryo freezing is the commonest form, and it happens in almost every IVF cycle that produces more than one good embryo. It is also increasingly the plan from the outset: a freeze-all cycle, where every embryo is frozen and transferred in a later, unstimulated cycle, avoids transferring into a uterus affected by high stimulation hormone levels and is standard where the ovarian response has been strong. Sperm freezing is simpler, done before cancer treatment, before vasectomy, where a man cannot reliably be present on the day of egg collection, or after surgical sperm retrieval. We cover this in more depth here: [The relationship between Egg freezing and Future IVF success rates](/blogs/the-relationship-between-egg-freezing-and-future-ivf-success-rates).",
+      "What is less often discussed is the storage itself. Material is kept in liquid nitrogen under continuous monitoring, and it is kept on the basis of a consent document that specifies who it belongs to, how long it is stored for, what happens if that period passes, and what happens if circumstances change - separation, death, or storage fees going unpaid. Those are not comfortable questions, but they are far better settled at the start than argued about later, and at the **Ahmedabad** centres they are explained in full before anything is frozen. See our [Cryopreservation](/treatments/cryopreservation) page for the full picture. Every Bavishi centre in the city is listed on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -93,8 +93,8 @@ export function cryoAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Cryopreservation and IVF Laboratories in Ahmedabad",
-    doctorsHeading: "Cryopreservation and IVF Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Cryopreservation and IVF Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "The consultation covers both the technical decision - what to freeze, and at what stage - and the consent, which is the part most couples have questions about afterwards rather than before.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Cryopreservation"),
 
@@ -114,7 +114,7 @@ export function cryoAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Cryopreservation Process, Step by Step",
+      heading: "The Cryopreservation Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Decide what to freeze, consent properly, vitrify, store under monitoring, thaw when needed.",
       steps: [
         { title: "Deciding what to freeze and at what stage", body: "Usually blastocysts at day five, which survive thawing best and allow better selection than earlier-stage embryos. The decision depends on how many are developing and how well." },
@@ -137,7 +137,7 @@ export function cryoAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "What cryopreservation sits alongside - including egg freezing, which has its own page.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "cryopreservation"),
     },
@@ -209,7 +209,7 @@ export function cryoMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Cryopreservation in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "Cryopreservation and Embryo Freezing in",
       h1Em: "Mumbai",
       lead:
@@ -219,9 +219,9 @@ export function cryoMumbai(): CityTreatmentView {
 
     introHeading: "Cryopreservation in Mumbai - Where Your Embryos Are Stored and Who Controls Them",
     intro: [
-      "Bavishi runs five centres across Mumbai, but there is one embryology laboratory, at Ghatkopar, and that is where every embryo and every frozen sample is stored. Consultations, scans and most monitoring happen wherever is nearest to you; freezing, storage and thawing happen in one place. That single-site arrangement is deliberate. Material that is split between locations, or moved for convenience, is material with more opportunities for error, and identification errors in an embryology laboratory are the one category of mistake that cannot be put right afterwards.",
-      "Within the laboratory, every step involving identifiable material is double-witnessed - two people confirming the labelling at each transfer between vessels. Storage is in liquid nitrogen under continuous monitoring, with alarms on tank levels. None of this is unusual for a competent unit, and all of it is worth asking any clinic about before you store anything there, because the standards are not uniform.",
-      "The second thing worth understanding is control. Stored embryos are created from both partners' gametes, and the consent document records who may authorise their use, transfer or disposal, what happens if the storage period ends, and what happens in the event of separation, death or unpaid storage fees. These are not questions most couples want to consider during a treatment cycle. They are considerably harder to answer years later, which is why they are covered before anything is frozen rather than afterwards.",
+      "Bavishi runs five centres across **Mumbai**, but there is one embryology laboratory, at Ghatkopar, and that is where every embryo and every frozen sample is stored. Consultations, scans and most monitoring happen wherever is nearest to you; freezing, storage and thawing happen in one place. That single-site arrangement is deliberate. Material that is split between locations, or moved for convenience, is material with more opportunities for error, and identification errors in an embryology laboratory are the one category of mistake that cannot be put right afterwards.",
+      "Within the laboratory, every step involving identifiable material is double-witnessed - two people confirming the labelling at each transfer between vessels. Storage is in liquid nitrogen under continuous monitoring, with alarms on tank levels. None of this is unusual for a competent unit, and all of it is worth asking any clinic about before you store anything there, because the standards are not uniform. If you want to read further: [Egg Freezing: Your fertility time capsule](/blogs/egg-freezing-your-fertility-time-capsule).",
+      "The second thing worth understanding is control. Stored embryos are created from both partners' gametes, and the consent document records who may authorise their use, transfer or disposal, what happens if the storage period ends, and what happens in the event of separation, death or unpaid storage fees. These are not questions most couples want to consider during a treatment cycle. They are considerably harder to answer years later, which is why they are covered before anything is frozen rather than afterwards. We explain it in full on our [Cryopreservation](/treatments/cryopreservation) page. You can see each centre, with maps, on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -251,8 +251,8 @@ export function cryoMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Cryopreservation and IVF Centres Across Mumbai",
-    doctorsHeading: "Cryopreservation and IVF Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Cryopreservation and IVF Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "The freezing decision - what to store, at which stage, and whether to freeze everything - is made with the embryologist's assessment of the cycle in front of you rather than as a routine.",
     doctors: doctorsFor("mumbai", "Mumbai", "Cryopreservation"),
 
@@ -272,7 +272,7 @@ export function cryoMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Cryopreservation Process in Mumbai, Step by Step",
+      heading: "The Cryopreservation Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Consult near home, freeze and store at Ghatkopar, with the consent settled before anything is preserved.",
       steps: [
         { title: "Consultation at your nearest centre", body: "Ghatkopar, Thane, Vile Parle, Borivali or Vashi. What will be frozen, at what stage, and why." },
@@ -295,7 +295,7 @@ export function cryoMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "What stored embryos are eventually used for, and the related preservation options.",
       items: siblingsFor("mumbai", "Mumbai", "cryopreservation"),
     },
@@ -377,9 +377,9 @@ export function cryoSurat(): CityTreatmentView {
 
     introHeading: "Cryopreservation in Surat - Sperm Freezing When Timing Cannot Be Guaranteed",
     intro: [
-      "A great many men in and around Surat work to schedules they do not control - postings in other cities, shifts in the diamond and textile units, travel that is fixed weeks ahead. Egg collection, by contrast, happens on a day determined by the woman's follicles, usually confirmed only forty-eight hours in advance. The two do not always coincide, and a cycle that reaches egg collection without a fresh sample is a cycle in difficulty.",
-      "Freezing a sample beforehand removes the problem completely. It takes a single visit to the Lal Darwaja centre, needs no procedure, and the stored sample is available whenever the cycle requires it. It is routinely arranged for men who travel, for men who find producing a sample to order on the day stressful - which is commoner than most people admit and affects sample quality - and for men whose counts fluctuate, where a good sample is worth securing when it appears.",
-      "The other use is urgent and more serious. Chemotherapy and radiotherapy frequently damage sperm production, sometimes permanently. Sperm freezing before treatment begins is quick, requires no intervention, and is the single most effective step a man can take to protect his fertility - yet it is regularly not mentioned until treatment has already started, by which point the opportunity has gone. If cancer treatment is scheduled, say so when you call and the storage will be arranged within days.",
+      "A great many men in and around **Surat** work to schedules they do not control - postings in other cities, shifts in the diamond and textile units, travel that is fixed weeks ahead. Egg collection, by contrast, happens on a day determined by the woman's follicles, usually confirmed only forty-eight hours in advance. The two do not always coincide, and a cycle that reaches egg collection without a fresh sample is a cycle in difficulty.",
+      "Freezing a sample beforehand removes the problem completely. It takes a single visit to the Lal Darwaja centre, needs no procedure, and the stored sample is available whenever the cycle requires it. It is routinely arranged for men who travel, for men who find producing a sample to order on the day stressful - which is commoner than most people admit and affects sample quality - and for men whose counts fluctuate, where a good sample is worth securing when it appears. Related reading: [Egg freezing: Preserving your fertility for the future](/blogs/egg-freezing-preserving-your-fertility-for-the-future).",
+      "The other use is urgent and more serious. Chemotherapy and radiotherapy frequently damage sperm production, sometimes permanently. Sperm freezing before treatment begins is quick, requires no intervention, and is the single most effective step a man can take to protect his fertility - yet it is regularly not mentioned until treatment has already started, by which point the opportunity has gone. If cancer treatment is scheduled, say so when you call and the storage will be arranged within days. Full detail sits on our [Cryopreservation](/treatments/cryopreservation) page. Addresses and timings for all our centres are on the [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -409,8 +409,8 @@ export function cryoSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "The Bavishi Centre in Surat",
-    doctorsHeading: "Cryopreservation and Male Fertility Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Cryopreservation and Male Fertility Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "Sperm storage is usually arranged alongside a semen analysis, so the sample is assessed as well as frozen and you know what has actually been banked.",
     doctors: doctorsFor("surat", "Surat", "Cryopreservation"),
 
@@ -430,7 +430,7 @@ export function cryoSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Cryopreservation Process in Surat, Step by Step",
+      heading: "The Cryopreservation Process at Bavishi Fertility Institute, Surat",
       blurb: "One visit, an assessment, freezing, and storage under monitoring until the cycle needs it.",
       steps: [
         { title: "Booking and basic screening", body: "A short appointment at Lal Darwaja, with the infection screening required before anything is stored. Urgent cases before cancer treatment are seen within days." },
@@ -453,7 +453,7 @@ export function cryoSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "What stored samples and embryos are used for, and the related preservation options.",
       items: siblingsFor("surat", "Surat", "cryopreservation"),
     },

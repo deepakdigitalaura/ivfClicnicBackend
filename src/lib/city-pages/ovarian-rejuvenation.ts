@@ -50,7 +50,7 @@ export function ovarianRejuvAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Ovarian Rejuvenation in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "Ovarian Rejuvenation Treatment in",
       h1Em: "Ahmedabad",
       lead:
@@ -60,9 +60,9 @@ export function ovarianRejuvAhmedabad(): CityTreatmentView {
 
     introHeading: "Ovarian Rejuvenation in Ahmedabad - What the Evidence Actually Shows",
     intro: [
-      "Ovarian rejuvenation usually means injecting platelet-rich plasma - a concentrate made from your own blood - into the ovary, in the hope of stimulating dormant follicles into activity. The underlying idea is not absurd: platelets release growth factors, and the ovary does contain small follicles that never mature. Whether those growth factors can meaningfully wake them is the question, and it is a question that has not yet been properly answered.",
-      "What exists is a set of small case series, mostly uncontrolled, reporting improvements in antral follicle count, occasional rises in AMH and a number of pregnancies in women with very poor reserve. What does not exist is an adequately powered randomised trial showing that the treatment does better than the natural month-to-month variation in these measures. That distinction matters enormously, because AMH and follicle counts fluctuate anyway, and in a group of women undergoing repeated IVF some will conceive regardless.",
-      "Our position in Ahmedabad is therefore specific. We will discuss ovarian rejuvenation with women who have genuinely poor reserve and who understand that it is experimental. We will not offer it as an alternative to getting on with IVF while eggs are still obtainable, and we will not let it become the reason a woman of thirty-nine spends another six months waiting. Where somebody has been told it will raise their AMH or restore their fertility, we will say plainly that the evidence does not support that claim.",
+      "**Ovarian rejuvenation** usually means injecting platelet-rich plasma - a concentrate made from your own blood - into the ovary, in the hope of stimulating dormant follicles into activity. The underlying idea is not absurd: platelets release growth factors, and the ovary does contain small follicles that never mature. Whether those growth factors can meaningfully wake them is the question, and it is a question that has not yet been properly answered.",
+      "What exists is a set of small case series, mostly uncontrolled, reporting improvements in antral follicle count, occasional rises in AMH and a number of pregnancies in women with very poor reserve. What does not exist is an adequately powered randomised trial showing that the treatment does better than the natural month-to-month variation in these measures. That distinction matters enormously, because AMH and follicle counts fluctuate anyway, and in a group of women undergoing repeated IVF some will conceive regardless. If you want to read further: [Is natural cycle IVF better for women with poor ovarian reserve?](/blogs/is-natural-cycle-ivf-better-for-women-with-poor-ovarian-reserve).",
+      "Our position in [Ahmedabad](/locations/ahmedabad) is therefore specific. We will discuss ovarian rejuvenation with women who have genuinely poor reserve and who understand that it is experimental. We will not offer it as an alternative to getting on with IVF while eggs are still obtainable, and we will not let it become the reason a woman of thirty-nine spends another six months waiting. Where somebody has been told it will raise their AMH or restore their fertility, we will say plainly that the evidence does not support that claim. We explain it in full on our [Ovarian Rejuvenation](/treatments/ovarian-reserve) page.",
     ],
 
     areasServed: {
@@ -92,8 +92,8 @@ export function ovarianRejuvAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Ovarian Rejuvenation Centres in Ahmedabad",
-    doctorsHeading: "Poor Ovarian Reserve Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Poor Ovarian Reserve Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "This consultation is mostly about what is and is not known. The specialists here will tell you where the evidence stops, and what the alternatives are if you decide against it.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Ovarian Rejuvenation"),
 
@@ -113,7 +113,7 @@ export function ovarianRejuvAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Ovarian Rejuvenation Process, Step by Step",
+      heading: "The Ovarian Rejuvenation Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Confirm the reserve, exhaust what is known to work, then decide on the experimental option with full information.",
       steps: [
         { title: "Confirming the reserve", body: "AMH with a day 2 to 5 antral follicle count. A single low value is never enough to base an experimental treatment on." },
@@ -136,7 +136,7 @@ export function ovarianRejuvAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "The conventional options that are considered first, and alongside.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "ovarian-rejuvenation"),
     },
@@ -208,7 +208,7 @@ export function ovarianRejuvMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Ovarian Rejuvenation in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "Ovarian Rejuvenation Treatment in",
       h1Em: "Mumbai",
       lead:
@@ -218,9 +218,9 @@ export function ovarianRejuvMumbai(): CityTreatmentView {
 
     introHeading: "Ovarian Rejuvenation in Mumbai - How to Judge What You Are Being Offered",
     intro: [
-      "Ovarian rejuvenation - platelet-rich plasma injected into the ovary to try to activate dormant follicles - is widely advertised in Mumbai, and the claims attached to it vary enormously. Some clinics describe it accurately as experimental. Others present it as a treatment for low AMH, or as a way to reverse early menopause, and a few extend to language about reversing ovarian ageing. The underlying procedure is broadly the same everywhere; what differs is how honestly it is described.",
-      "The published evidence is thin and uncontrolled. Small series report rises in antral follicle count and some pregnancies in women with very poor reserve, but without control groups these are extremely difficult to interpret - AMH and follicle counts vary month to month, and a proportion of women undergoing repeated IVF conceive regardless of what else is done. No adequately powered randomised trial exists. That is the current state of knowledge, and any clinic suggesting more certainty than that is overstating it.",
-      "So the useful thing we can offer in Mumbai is not a different procedure - it is a straight assessment of whether you are even a reasonable candidate, and what the alternatives are. In a meaningful number of women who come asking about rejuvenation, reviewing the previous stimulation chart shows that the protocol used was wrong for a poor responder. Correcting that is both cheaper and far better supported by evidence than any injection. Consultations and reserve testing run at Ghatkopar, Thane, Vile Parle, Borivali and Vashi, with any procedure at Ghatkopar.",
+      "**Ovarian rejuvenation** - platelet-rich plasma injected into the ovary to try to activate dormant follicles - is widely advertised in [Mumbai](/locations/mumbai), and the claims attached to it vary enormously. Some clinics describe it accurately as experimental. Others present it as a treatment for low AMH, or as a way to reverse early menopause, and a few extend to language about reversing ovarian ageing. The underlying procedure is broadly the same everywhere; what differs is how honestly it is described.",
+      "The published evidence is thin and uncontrolled. Small series report rises in antral follicle count and some pregnancies in women with very poor reserve, but without control groups these are extremely difficult to interpret - AMH and follicle counts vary month to month, and a proportion of women undergoing repeated IVF conceive regardless of what else is done. No adequately powered randomised trial exists. That is the current state of knowledge, and any clinic suggesting more certainty than that is overstating it. Related reading: [How can I increase my AMH levels?](/blogs/how-can-i-increase-my-amh-levels).",
+      "So the useful thing we can offer in Mumbai is not a different procedure - it is a straight assessment of whether you are even a reasonable candidate, and what the alternatives are. In a meaningful number of women who come asking about rejuvenation, reviewing the previous stimulation chart shows that the protocol used was wrong for a poor responder. Correcting that is both cheaper and far better supported by evidence than any injection. Consultations and reserve testing run at Ghatkopar, Thane, Vile Parle, Borivali and Vashi, with any procedure at Ghatkopar. Full detail sits on our [Ovarian Rejuvenation](/treatments/ovarian-reserve) page.",
     ],
 
     areasServed: {
@@ -250,8 +250,8 @@ export function ovarianRejuvMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Ovarian Rejuvenation Clinics Across Mumbai",
-    doctorsHeading: "Poor Responder Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Poor Responder Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "Bring the stimulation charts from any previous cycles. In a significant proportion of cases they show a protocol problem that can be corrected without any experimental treatment at all.",
     doctors: doctorsFor("mumbai", "Mumbai", "Ovarian Rejuvenation"),
 
@@ -271,7 +271,7 @@ export function ovarianRejuvMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Ovarian Rejuvenation Process in Mumbai, Step by Step",
+      heading: "The Ovarian Rejuvenation Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Rule out the fixable problems first, then decide on the experimental option with the evidence in front of you.",
       steps: [
         { title: "Reviewing the previous stimulation charts", body: "Starting dose, protocol type, follicle counts at each scan, eggs retrieved and maturity. This is the step that most often changes the recommendation, before any new treatment is discussed." },
@@ -294,7 +294,7 @@ export function ovarianRejuvMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "The established options that come first, and continue alongside.",
       items: siblingsFor("mumbai", "Mumbai", "ovarian-rejuvenation"),
     },
@@ -366,7 +366,7 @@ export function ovarianRejuvSurat(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Ovarian Rejuvenation in Surat",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Lal Darwaja, Surat",
       h1: "Ovarian Rejuvenation Treatment in",
       h1Em: "Surat",
       lead:
@@ -377,8 +377,8 @@ export function ovarianRejuvSurat(): CityTreatmentView {
     introHeading: "Ovarian Rejuvenation in Surat - The Medical Version and the Marketed One",
     intro: [
       "Two quite different things travel under this name. The medical version is a procedure: platelet-rich plasma prepared from your own blood and injected into the ovary, under sedation, in the hope of activating follicles that would otherwise never mature. It is experimental, supported only by small uncontrolled series, and it is offered here on exactly those terms. The marketed version is a collection of capsules, oils, diets and therapies sold on the promise of rejuvenating the ovary or raising AMH. That version does not work, and the evidence for it does not exist.",
-      "The distinction is worth labouring because the second version is far more widely sold, and it costs the one thing a woman with low reserve genuinely cannot spare. Ovarian reserve declines month by month whatever you take. A woman of thirty-seven who spends a year on a rejuvenation regimen has not held her position - she has lost a year of eggs and a year of egg quality. We see that pattern frequently at the Surat centre, and it is almost always the delay, rather than the product, that did the damage.",
-      "What we can offer at Lal Darwaja is an honest sorting of options. Confirm the reserve with AMH and an antral follicle count. Review any previous stimulation cycles, since a poor response on the wrong protocol is a fixable problem and the commonest one we find. Discuss ovarian PRP for the small group in whom it is reasonable, with its experimental status stated plainly. And give you a timeline, because with a falling reserve the decision that matters most is nearly always how soon, not which product.",
+      "The distinction is worth labouring because the second version is far more widely sold, and it costs the one thing a woman with low reserve genuinely cannot spare. Ovarian reserve declines month by month whatever you take. A woman of thirty-seven who spends a year on a rejuvenation regimen has not held her position - she has lost a year of eggs and a year of egg quality. We see that pattern frequently at the **Surat** centre, and it is almost always the delay, rather than the product, that did the damage. We cover this in more depth here: [How to improve your chances of conceiving naturally with low AMH levels?](/blogs/how-to-improve-your-chances-of-conceiving-naturally-with-low-amh-levels).",
+      "What we can offer at Lal Darwaja is an honest sorting of options. Confirm the reserve with AMH and an antral follicle count. Review any previous stimulation cycles, since a poor response on the wrong protocol is a fixable problem and the commonest one we find. Discuss ovarian PRP for the small group in whom it is reasonable, with its experimental status stated plainly. And give you a timeline, because with a falling reserve the decision that matters most is nearly always how soon, not which product. See our [Ovarian Rejuvenation](/treatments/ovarian-reserve) page for the full picture. Every Bavishi centre in the city is listed on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -408,8 +408,8 @@ export function ovarianRejuvSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "The Bavishi Centre in Surat",
-    doctorsHeading: "Low Ovarian Reserve Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Low Ovarian Reserve Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The consultation covers what is established, what is experimental and what is simply being sold - and then sets a timeline, because with a falling reserve the schedule matters more than the choice of product.",
     doctors: doctorsFor("surat", "Surat", "Ovarian Rejuvenation"),
 
@@ -429,7 +429,7 @@ export function ovarianRejuvSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Ovarian Reserve Assessment Process in Surat, Step by Step",
+      heading: "The Ovarian Rejuvenation Process at Bavishi Fertility Institute, Surat",
       blurb: "Confirm the numbers, correct what is correctable, then consider the experimental option with clear eyes.",
       steps: [
         { title: "Confirming the reserve", body: "AMH with a day 2 to 5 antral follicle count. A single reading from an unfamiliar laboratory is not a basis for any decision, let alone an experimental one." },
@@ -452,7 +452,7 @@ export function ovarianRejuvSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "The established routes that come first and continue alongside.",
       items: siblingsFor("surat", "Surat", "ovarian-rejuvenation"),
     },

@@ -28,7 +28,7 @@ export function varicoceleAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Varicocele Treatment in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "Varicocele Assessment and Treatment in",
       h1Em: "Ahmedabad",
       lead:
@@ -39,8 +39,8 @@ export function varicoceleAhmedabad(): CityTreatmentView {
     introHeading: "Varicocele Treatment in Ahmedabad - When It Is Worth Treating",
     intro: [
       "A varicocele is a collection of dilated veins in the scrotum, rather like varicose veins in the leg. Around fifteen per cent of all men have one and most of them father children without ever knowing it exists. Among men attending for infertility the proportion is considerably higher, which is what links the two - but having a varicocele does not by itself mean it is the reason you are not conceiving.",
-      "The mechanism is temperature. Pooled blood warms the testis slightly, and sperm production is sensitive to even small sustained rises. That shows up as reduced count, reduced motility and poorer morphology, and sometimes as raised DNA fragmentation. The effect is greater with larger, clinically palpable varicoceles - which is precisely why grade matters and why a small one found incidentally on an ultrasound is usually not the explanation.",
-      "We assess it by examination first, with the man standing, and confirm with scrotal ultrasound. Then we look at what it is doing to the semen parameters, and we factor in your partner's age and ovarian reserve. Treatment takes about three to six months to show its effect on the sample, and that delay is the honest centre of the decision: it is time well spent at 28 and frequently time you do not have at 39.",
+      "The mechanism is temperature. Pooled blood warms the testis slightly, and sperm production is sensitive to even small sustained rises. That shows up as reduced count, reduced motility and poorer morphology, and sometimes as raised DNA fragmentation. The effect is greater with larger, clinically palpable varicoceles - which is precisely why grade matters and why a small one found incidentally on an ultrasound is usually not the explanation. If you want to read further: [Breaking free from varicocele pain: 3 Innovative ways to find relief](/blogs/breaking-free-from-varicocele-pain-3-innovative-ways-to-find-relief).",
+      "We assess it by examination first, with the man standing, and confirm with scrotal ultrasound. Then we look at what it is doing to the semen parameters, and we factor in your partner's age and ovarian reserve. Treatment takes about three to six months to show its effect on the sample, and that delay is the honest centre of the decision: it is time well spent at 28 and frequently time you do not have at 39. We explain it in full on our [Varicocele Treatment](/treatments/varicocele) page. You can see each centre, with maps, on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -60,8 +60,8 @@ export function varicoceleAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Male Infertility Centres in Ahmedabad",
-    doctorsHeading: "Andrology and Male Infertility Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Andrology and Male Infertility Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "The varicocele is assessed alongside the whole fertility picture, because the decision to treat depends on both partners.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Varicocele Treatment"),
 
@@ -80,7 +80,7 @@ export function varicoceleAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "Assessment and What Follows",
+      heading: "The Varicocele Treatment Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Examine, confirm, correlate with the semen report, then decide with the clock in view.",
       steps: [
         { title: "Clinical examination", body: "Examined standing and with a Valsalva manoeuvre, which is how varicoceles are graded. Testicular volume is measured on both sides." },
@@ -92,7 +92,7 @@ export function varicoceleAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "What else is considered when a varicocele is found during a fertility work-up.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "varicocele"),
     },
@@ -154,8 +154,8 @@ export function varicoceleMumbai(): CityTreatmentView {
     introHeading: "Varicocele in Mumbai - Treat It, or Move Past It?",
     intro: [
       "Varicoceles are among the most over-treated findings in male infertility. They are common, easy to see on an ultrasound, and the operation is straightforward - which means a great many men have one treated without anybody establishing that it was the problem. That is why our assessment starts with the examination rather than the scan report.",
-      "What makes a varicocele clinically relevant is that it can be felt, and that the semen parameters are abnormal alongside it. The mechanism is temperature: pooled venous blood warms the testis, and sperm production is sensitive to small sustained rises in heat. That reduces count and motility, worsens morphology and can raise DNA fragmentation. A subclinical varicocele with a normal semen report is not doing any of that.",
-      "The second half of the decision is time. Treatment takes three to six months to show its effect, and then conception takes however long it takes. For a couple in their late twenties that is a reasonable investment and may avoid IVF entirely. For a woman approaching forty with declining reserve, it is usually the wrong trade, and going directly to IVF with ICSI - which works around the sperm problem rather than correcting it - is the better plan. We make that decision with both partners present.",
+      "What makes a varicocele clinically relevant is that it can be felt, and that the semen parameters are abnormal alongside it. The mechanism is temperature: pooled venous blood warms the testis, and sperm production is sensitive to small sustained rises in heat. That reduces count and motility, worsens morphology and can raise DNA fragmentation. A subclinical varicocele with a normal semen report is not doing any of that. Related reading: [Understanding varicocele: How serious is the diagnosis?](/blogs/understanding-varicocele-how-serious-is-the-diagnosis).",
+      "The second half of the decision is time. Treatment takes three to six months to show its effect, and then conception takes however long it takes. For a couple in their late twenties that is a reasonable investment and may avoid IVF entirely. For a woman approaching forty with declining reserve, it is usually the wrong trade, and going directly to IVF with ICSI - which works around the sperm problem rather than correcting it - is the better plan. We make that decision with both partners present. Full detail sits on our [Varicocele Treatment](/treatments/varicocele) page. Addresses and timings for all our centres are on the [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -175,8 +175,8 @@ export function varicoceleMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Male Fertility Centres Across Mumbai",
-    doctorsHeading: "Varicocele and Male Infertility Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Varicocele and Male Infertility Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "Both partners are assessed before a varicocele decision, because the right answer depends on her reserve as much as on his veins.",
     doctors: doctorsFor("mumbai", "Mumbai", "Varicocele Treatment"),
 
@@ -194,7 +194,7 @@ export function varicoceleMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "How the Assessment Runs",
+      heading: "The Varicocele Treatment Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Examination, imaging, semen correlation, then a decision taken with both partners.",
       steps: [
         { title: "Examination first", body: "Standing, with Valsalva, grading the varicocele and measuring testicular volume on both sides." },
@@ -206,7 +206,7 @@ export function varicoceleMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "The routes that follow, whichever way the varicocele decision goes.",
       items: siblingsFor("mumbai", "Mumbai", "varicocele"),
     },
@@ -268,8 +268,8 @@ export function varicoceleSurat(): CityTreatmentView {
     introHeading: "Varicocele Treatment at Our Surat Centre",
     intro: [
       "Men often arrive here having had a scrotal ultrasound somewhere and been told they have a varicocele and should have it operated on. Sometimes that is right. Often it is not, and the difference comes down to two things nobody checked: whether the varicocele can actually be felt, and whether the semen report is abnormal.",
-      "The reason a varicocele matters is heat. Blood pools in dilated scrotal veins, the testis runs slightly warmer than it should, and sperm production suffers - count, motility and morphology all fall, and DNA fragmentation can rise. That effect goes with size. A varicocele you can feel standing, especially on a Valsalva manoeuvre, is the one that does this. One visible only on a Doppler image usually is not.",
-      "The second half of the decision is how much time you have. Any improvement takes three to six months, because sperm take about seventy-four days to develop and the testis needs to recover. That can be a good investment for a younger couple and a poor one where the female partner's reserve is already falling. We assess both partners at Lal Darwaja before recommending either route.",
+      "The reason a varicocele matters is heat. Blood pools in dilated scrotal veins, the testis runs slightly warmer than it should, and sperm production suffers - count, motility and morphology all fall, and DNA fragmentation can rise. That effect goes with size. A varicocele you can feel standing, especially on a Valsalva manoeuvre, is the one that does this. One visible only on a Doppler image usually is not. We cover this in more depth here: [Can varicocele be treated without surgery? Exploring your options](/blogs/can-varicocele-be-treated-without-surgery-exploring-your-options).",
+      "The second half of the decision is how much time you have. Any improvement takes three to six months, because sperm take about seventy-four days to develop and the testis needs to recover. That can be a good investment for a younger couple and a poor one where the female partner's reserve is already falling. We assess both partners at Lal Darwaja before recommending either route. See our [Varicocele Treatment](/treatments/varicocele) page for the full picture. Every Bavishi centre in the city is listed on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -289,8 +289,8 @@ export function varicoceleSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "Our Male Infertility Centre in Surat",
-    doctorsHeading: "Male Infertility Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Male Infertility Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The Lal Darwaja team assesses the varicocele, the semen report and your partner's reserve together, with institute andrology support where needed.",
     doctors: doctorsFor("surat", "Surat", "Varicocele Treatment"),
 
@@ -308,7 +308,7 @@ export function varicoceleSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Assessment at Lal Darwaja",
+      heading: "The Varicocele Treatment Process at Bavishi Fertility Institute, Surat",
       blurb: "Clinical first, imaging second, semen third, and the decision taken with both of you.",
       steps: [
         { title: "Clinical grading", body: "Examined standing and with Valsalva, with testicular volume measured on both sides." },
@@ -320,7 +320,7 @@ export function varicoceleSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "The routes that follow from a varicocele assessment.",
       items: siblingsFor("surat", "Surat", "varicocele"),
     },

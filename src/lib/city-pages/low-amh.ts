@@ -55,7 +55,7 @@ export function lowAmhAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Low AMH Treatment in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "Low AMH and Poor Ovarian Reserve Treatment in",
       h1Em: "Ahmedabad",
       lead:
@@ -66,8 +66,8 @@ export function lowAmhAhmedabad(): CityTreatmentView {
     introHeading: "What Does a Low AMH Result Actually Mean?",
     intro: [
       "Anti-Mullerian hormone is produced by the small follicles sitting in the ovary waiting their turn. Measuring it estimates how many of those are left. A low result means the pool is smaller than expected for your age - and that is genuinely important information. What it is not is a measure of egg quality, a prediction of natural conception, or a reason to panic. Women with an AMH of 0.4 conceive naturally every month, and women with an AMH of 4.0 have failed IVF cycles.",
-      "The reason the distinction matters so much is that the internet treats AMH as a score to be improved. Search for low AMH and you will be offered ayurvedic preparations, DHEA, CoQ10, acupuncture and diet plans, all promising to raise the number. The number can indeed move between tests - assays vary, and the value fluctuates - but no treatment grows new eggs. A woman is born with her entire supply and it only ever falls. The months spent trying to raise AMH are months in which the reserve continues to decline, and that is the real harm.",
-      "What can be done is substantial, and none of it involves raising the number. Confirm the result properly with an antral follicle count. Establish your age-adjusted picture, because low AMH at 29 is a very different situation from the same value at 41. Decide whether to try naturally and for how long. Where IVF is indicated, plan a protocol designed for a poor responder rather than a standard one, and consider accumulating eggs or embryos over consecutive cycles rather than hoping for a single good one. Bavishi Fertility Institute has been doing this in Ahmedabad since 1998, and the first visit here is about getting the facts straight rather than starting a drug.",
+      "The reason the distinction matters so much is that the internet treats AMH as a score to be improved. Search for low AMH and you will be offered ayurvedic preparations, DHEA, CoQ10, acupuncture and diet plans, all promising to raise the number. The number can indeed move between tests - assays vary, and the value fluctuates - but no treatment grows new eggs. A woman is born with her entire supply and it only ever falls. The months spent trying to raise AMH are months in which the reserve continues to decline, and that is the real harm. If you want to read further: [How to Interpret AMH, AFC and Other ovarian reserve rests – What the numbers really mean?](/blogs/how-to-interpret-amh-afc-and-other-ovarian-reserve-rests-what-the-numbers-really-mean).",
+      "What can be done is substantial, and none of it involves raising the number. Confirm the result properly with an antral follicle count. Establish your age-adjusted picture, because low AMH at 29 is a very different situation from the same value at 41. Decide whether to try naturally and for how long. Where IVF is indicated, plan a protocol designed for a poor responder rather than a standard one, and consider accumulating eggs or embryos over consecutive cycles rather than hoping for a single good one. Bavishi Fertility Institute has been doing this in **Ahmedabad** since 1998, and the first visit here is about getting the facts straight rather than starting a drug. We explain it in full on our [Low AMH Treatment](/treatments/ovarian-reserve) page. You can see each centre, with maps, on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -97,8 +97,8 @@ export function lowAmhAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Ovarian Reserve Testing Centres in Ahmedabad",
-    doctorsHeading: "Low AMH and Poor Ovarian Reserve Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Low AMH and Poor Ovarian Reserve Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "A low reserve consultation is largely a conversation about time. The specialists here will give you a realistic picture of what the next two years look like rather than a prescription that defers the question.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Low AMH Treatment"),
 
@@ -118,7 +118,7 @@ export function lowAmhAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Low AMH Assessment Process, Step by Step",
+      heading: "The Low AMH Treatment Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Confirm the number, set it against your age, then decide the timeline rather than the prescription.",
       steps: [
         { title: "Confirming the result", body: "AMH repeated where the original was from an unfamiliar assay or is more than six months old, with a day 2 to 5 antral follicle count alongside. Two measures agreeing is worth far more than one alarming figure." },
@@ -131,7 +131,7 @@ export function lowAmhAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "What a low reserve result commonly leads to.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "ovarian-reserve"),
     },
@@ -202,7 +202,7 @@ export function lowAmhMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Low AMH Treatment in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "Low AMH and IVF Treatment in",
       h1Em: "Mumbai",
       lead:
@@ -212,9 +212,9 @@ export function lowAmhMumbai(): CityTreatmentView {
 
     introHeading: "Low AMH Treatment in Mumbai - Planning IVF Around a Small Reserve",
     intro: [
-      "Most women who come to our Mumbai centres about low AMH already know what the number is. Many have had a cycle elsewhere that produced two or three eggs and were told the dose would be increased next time. That is the most common mistake in this area, and it is worth being plain about: beyond a certain point, raising the dose does not raise the egg count. The follicles that respond are the ones that were already recruited that month. Pushing harder mostly adds cost and side effects.",
-      "What does change the outcome is strategy. If one cycle reliably yields two eggs, then three cycles yield six, and six eggs give a materially better chance of one healthy embryo than two do. Accumulating oocytes or embryos across consecutive retrievals - sometimes two retrievals within a single menstrual cycle - is how poor reserve is handled properly. It requires planning several months ahead rather than deciding after each disappointment, and it needs a frank conversation at the start about what each round is expected to produce.",
-      "The second thing that matters in Mumbai is the separation of age from reserve. A woman of 33 with an AMH of 0.5 and a woman of 43 with the same value are in completely different positions: the first has few eggs of decent quality, the second has few eggs of declining quality. Treatment intensity, how long to keep going, and when to discuss donor eggs all follow from that distinction. Consultations and monitoring run at Ghatkopar, Thane, Vile Parle, Borivali and Vashi, with egg collection and embryology at Ghatkopar - which matters when a plan involves several cycles back to back.",
+      "Most women who come to our **Mumbai** centres about low AMH already know what the number is. Many have had a cycle elsewhere that produced two or three eggs and were told the dose would be increased next time. That is the most common mistake in this area, and it is worth being plain about: beyond a certain point, raising the dose does not raise the egg count. The follicles that respond are the ones that were already recruited that month. Pushing harder mostly adds cost and side effects.",
+      "What does change the outcome is strategy. If one cycle reliably yields two eggs, then three cycles yield six, and six eggs give a materially better chance of one healthy embryo than two do. Accumulating oocytes or embryos across consecutive retrievals - sometimes two retrievals within a single menstrual cycle - is how poor reserve is handled properly. It requires planning several months ahead rather than deciding after each disappointment, and it needs a frank conversation at the start about what each round is expected to produce. Related reading: [Can IVF Work with Low AMH?](/blogs/can-ivf-work-with-low-amh).",
+      "The second thing that matters in [Mumbai](/locations/mumbai) is the separation of age from reserve. A woman of 33 with an AMH of 0.5 and a woman of 43 with the same value are in completely different positions: the first has few eggs of decent quality, the second has few eggs of declining quality. Treatment intensity, how long to keep going, and when to discuss donor eggs all follow from that distinction. Consultations and monitoring run at Ghatkopar, Thane, Vile Parle, Borivali and Vashi, with egg collection and embryology at Ghatkopar - which matters when a plan involves several cycles back to back. Full detail sits on our [Low AMH Treatment](/treatments/ovarian-reserve) page.",
     ],
 
     areasServed: {
@@ -244,8 +244,8 @@ export function lowAmhMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Low AMH and IVF Centres Across Mumbai",
-    doctorsHeading: "Poor Ovarian Reserve Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Poor Ovarian Reserve Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "Where cycles are being accumulated, continuity matters. The same clinician plans the sequence, so each retrieval is adjusted on what the last one actually produced.",
     doctors: doctorsFor("mumbai", "Mumbai", "Low AMH Treatment"),
 
@@ -265,7 +265,7 @@ export function lowAmhMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Low AMH IVF Process in Mumbai, Step by Step",
+      heading: "The Low AMH Treatment Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Establish the real baseline, plan the sequence of cycles, then adjust on what each one actually yields.",
       steps: [
         { title: "Reviewing the previous cycle properly", body: "The stimulation chart matters more than the summary letter: starting dose, days of stimulation, follicle counts at each scan, eggs collected and how many were mature. That record tells us whether the protocol was wrong or the reserve is simply small." },
@@ -278,7 +278,7 @@ export function lowAmhMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "What commonly runs alongside treatment for a low reserve.",
       items: siblingsFor("mumbai", "Mumbai", "ovarian-reserve"),
     },
@@ -349,7 +349,7 @@ export function lowAmhSurat(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Low AMH Treatment in Surat",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Lal Darwaja, Surat",
       h1: "Low AMH and Poor Ovarian Reserve Treatment in",
       h1Em: "Surat",
       lead:
@@ -360,8 +360,8 @@ export function lowAmhSurat(): CityTreatmentView {
     introHeading: "Can AMH Be Increased? The Honest Answer",
     intro: [
       "The honest answer is no. Anti-Mullerian hormone reflects the number of small follicles remaining in the ovary, and that pool is fixed at birth and falls from then on. No tablet, injection, herbal preparation or diet creates new eggs. A reading can rise slightly on a repeat test because laboratory assays differ and the value fluctuates, and that fluctuation is what most products claiming to raise AMH are actually selling. We are putting this first because it is the single most expensive misconception in fertility care, and the cost is not money - it is months.",
-      "That matters more in Surat than it might elsewhere. A woman handed a low AMH result here is very commonly advised to try an ayurvedic course for three months, then another, and arrives in a fertility clinic a year later with a lower reading and a year less time. Nobody involved intended harm. But ovarian reserve declines steadily whatever you take, and a year of decline at 36 costs considerably more than it does at 28.",
-      "So the work at Lal Darwaja starts with confirming the result rather than treating it. AMH repeated if the assay is unfamiliar, an antral follicle count on a day 2 to 5 scan, and the result interpreted against your age rather than against a generic reference range. From there the conversation is about timing: how long it is reasonable to try naturally, whether egg freezing makes sense if you are not ready to conceive, and what an IVF cycle can realistically produce with the follicle count you have. If you are taking a supplement, bring the box - we will tell you plainly whether it interacts with anything, and we will not pretend it is treatment.",
+      "That matters more in **Surat** than it might elsewhere. A woman handed a low AMH result here is very commonly advised to try an ayurvedic course for three months, then another, and arrives in a fertility clinic a year later with a lower reading and a year less time. Nobody involved intended harm. But [ovarian reserve](/treatments/ovarian-reserve) declines steadily whatever you take, and a year of decline at 36 costs considerably more than it does at 28. We cover this in more depth here: [Understanding ovarian reserve and Rejuvenation: A guide](/blogs/understanding-ovarian-reserve-and-rejuvenation-a-guide).",
+      "So the work at Lal Darwaja starts with confirming the result rather than treating it. AMH repeated if the assay is unfamiliar, an antral follicle count on a day 2 to 5 scan, and the result interpreted against your age rather than against a generic reference range. From there the conversation is about timing: how long it is reasonable to try naturally, whether egg freezing makes sense if you are not ready to conceive, and what an IVF cycle can realistically produce with the follicle count you have. If you are taking a supplement, bring the box - we will tell you plainly whether it interacts with anything, and we will not pretend it is treatment. Every Bavishi centre in the city is listed on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -391,8 +391,8 @@ export function lowAmhSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "The Bavishi Centre in Surat",
-    doctorsHeading: "Low AMH Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Low AMH Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The same team interprets the result, sets the timeline and runs any eventual cycle, so the reserve figures and the response pattern stay in one place rather than being re-established at each new referral.",
     doctors: doctorsFor("surat", "Surat", "Low AMH Treatment"),
 
@@ -412,7 +412,7 @@ export function lowAmhSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Low AMH Assessment Process in Surat, Step by Step",
+      heading: "The Low AMH Treatment Process at Bavishi Fertility Institute, Surat",
       blurb: "Confirm the figure, interpret it properly, and convert it into a timeline instead of a prescription.",
       steps: [
         { title: "Confirming the result", body: "AMH repeated where the original is old or from an unfamiliar assay, with an antral follicle count on a day 2 to 5 scan. Agreement between the two is what makes the result dependable." },
@@ -425,7 +425,7 @@ export function lowAmhSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "What follows a confirmed low ovarian reserve result.",
       items: siblingsFor("surat", "Surat", "ovarian-reserve"),
     },

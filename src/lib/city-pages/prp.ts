@@ -57,7 +57,7 @@ export function prpAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "PRP Treatment in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "PRP Treatment for Infertility in",
       h1Em: "Ahmedabad",
       lead:
@@ -68,8 +68,8 @@ export function prpAhmedabad(): CityTreatmentView {
     introHeading: "PRP Treatment for Infertility in Ahmedabad - What It Is For",
     intro: [
       "Platelet-rich plasma is a concentrate made from a sample of your own blood. Platelets carry growth factors involved in tissue repair, and the principle behind using it in fertility treatment is that instilling that concentrate into the uterine cavity may help an endometrium that has stopped responding to oestrogen to grow and become receptive again. It is the same raw material used in orthopaedics and dermatology, applied to a different problem.",
-      "The indication that has real evidence behind it is a thin endometrium that has failed conventional preparation. A lining that will not reach about seven millimetres despite adequate oestrogen support is associated with poor implantation, and several randomised trials have shown that intrauterine PRP improves thickness in that group, with some showing improved implantation and pregnancy rates. The trials are modest in size and vary in method, so the honest description is promising rather than settled - but it is a far stronger position than ovarian PRP occupies.",
-      "What PRP is not is a treatment for failed cycles in general. If your lining reaches a normal thickness and your transfers still do not implant, the problem is almost certainly elsewhere - embryo quality, a cavity abnormality, a hydrosalpinx, an immunological or thrombophilic factor, or simple chance - and instilling PRP will not address any of those. At the Ahmedabad centres we therefore establish why the cycle failed before offering it, and a substantial proportion of women who ask about PRP turn out to need something quite different.",
+      "The indication that has real evidence behind it is a thin endometrium that has failed conventional preparation. A lining that will not reach about seven millimetres despite adequate oestrogen support is associated with poor implantation, and several randomised trials have shown that intrauterine PRP improves thickness in that group, with some showing improved implantation and pregnancy rates. The trials are modest in size and vary in method, so the honest description is promising rather than settled - but it is a far stronger position than ovarian PRP occupies. Related reading: [PRP ovarian rejuvenation: Boosting egg quality and Fertility](/blogs/prp-ovarian-rejuvenation-boosting-egg-quality-and-fertility).",
+      "What PRP is not is a treatment for failed cycles in general. If your lining reaches a normal thickness and your transfers still do not implant, the problem is almost certainly elsewhere - embryo quality, a cavity abnormality, a hydrosalpinx, an immunological or thrombophilic factor, or simple chance - and instilling PRP will not address any of those. At the **Ahmedabad** centres we therefore establish why the cycle failed before offering it, and a substantial proportion of women who ask about PRP turn out to need something quite different. Full detail sits on our [PRP Treatment](/treatments/prp-infertility) page. Addresses and timings for all our centres are on the [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -99,8 +99,8 @@ export function prpAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "PRP and Implantation Centres in Ahmedabad",
-    doctorsHeading: "Thin Endometrium and Implantation Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Thin Endometrium and Implantation Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "The consultation establishes why the lining is thin or the transfer failed before any treatment is proposed, because those causes have quite different answers.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "PRP Treatment"),
 
@@ -120,7 +120,7 @@ export function prpAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "The PRP Treatment Process, Step by Step",
+      heading: "The PRP Treatment Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Find out why the lining is thin, correct what can be corrected, then use PRP where it genuinely applies.",
       steps: [
         { title: "Establishing the cause", body: "History of curettage, infection, tuberculosis or surgery, with a review of previous cycle records showing what thickness was achieved on what support." },
@@ -144,7 +144,7 @@ export function prpAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "What is assessed alongside, including the separate question of ovarian PRP.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "prp-infertility"),
     },
@@ -216,7 +216,7 @@ export function prpMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "PRP Treatment in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "PRP Treatment and Implantation Failure Care in",
       h1Em: "Mumbai",
       lead:
@@ -226,9 +226,9 @@ export function prpMumbai(): CityTreatmentView {
 
     introHeading: "PRP Treatment in Mumbai - Where It Fits in Implantation Failure",
     intro: [
-      "Recurrent implantation failure is the point at which fertility treatment attracts the longest list of add-ons. Intralipids, steroids, heparin, endometrial scratching, immune panels, PRP - most are offered somewhere in Mumbai, and most have little or no good evidence for the indications they are sold under. The difficulty for a couple after three failed transfers is that each one sounds plausible and the cost of trying them all is enormous.",
-      "PRP is in a better position than most, but only for one specific problem. Where the endometrium will not thicken adequately despite proper oestrogen support, randomised trials show that intrauterine PRP improves thickness, and several show better implantation. That is a real finding for a real subgroup. If your lining has consistently reached nine or ten millimetres and the transfers still failed, those trials do not apply to you, and PRP is being offered for a problem you do not have.",
-      "So the work here starts with a structured cause-finding exercise rather than a shopping list. Were the embryos tested or at least well graded? Is the cavity normal on hysteroscopy? Is there a hydrosalpinx draining into it? Was the lining actually thin, as documented in the cycle records, or is that an assumption? Is the transfer technique and timing right? Each of those has a specific answer and a specific remedy. PRP earns its place in the plan when thin lining turns out to be the documented factor, and not otherwise. Consultations and monitoring run at Ghatkopar, Thane, Vile Parle, Borivali and Vashi, with hysteroscopy and instillation at Ghatkopar.",
+      "Recurrent implantation failure is the point at which fertility treatment attracts the longest list of add-ons. Intralipids, steroids, heparin, endometrial scratching, immune panels, PRP - most are offered somewhere in **Mumbai**, and most have little or no good evidence for the indications they are sold under. The difficulty for a couple after three failed transfers is that each one sounds plausible and the cost of trying them all is enormous.",
+      "PRP is in a better position than most, but only for one specific problem. Where the endometrium will not thicken adequately despite proper oestrogen support, randomised trials show that intrauterine PRP improves thickness, and several show better implantation. That is a real finding for a real subgroup. If your lining has consistently reached nine or ten millimetres and the transfers still failed, those trials do not apply to you, and PRP is being offered for a problem you do not have. We cover this in more depth here: [PRP vs Traditional fertility treatments: What’s the difference?](/blogs/prp-vs-traditional-fertility-treatments-whats-the-difference).",
+      "So the work here starts with a structured cause-finding exercise rather than a shopping list. Were the embryos tested or at least well graded? Is the cavity normal on hysteroscopy? Is there a hydrosalpinx draining into it? Was the lining actually thin, as documented in the cycle records, or is that an assumption? Is the transfer technique and timing right? Each of those has a specific answer and a specific remedy. PRP earns its place in the plan when thin lining turns out to be the documented factor, and not otherwise. Consultations and monitoring run at Ghatkopar, Thane, Vile Parle, Borivali and Vashi, with hysteroscopy and instillation at Ghatkopar. See our [PRP Treatment](/treatments/prp-infertility) page for the full picture. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -258,8 +258,8 @@ export function prpMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "PRP and Implantation Failure Clinics Across Mumbai",
-    doctorsHeading: "Recurrent Implantation Failure Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Recurrent Implantation Failure Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "Bring every previous cycle record. Recorded endometrial thickness, embryo grades and transfer notes do more to direct the plan than any new test.",
     doctors: doctorsFor("mumbai", "Mumbai", "PRP Treatment"),
 
@@ -279,7 +279,7 @@ export function prpMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Implantation Failure Review Process in Mumbai, Step by Step",
+      heading: "The PRP Treatment Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Establish the cause from the records, correct the correctable, and use PRP only where the evidence actually applies.",
       steps: [
         { title: "Reading the previous cycle records", body: "Endometrial thickness at each transfer, the support used, embryo grades and the transfer notes. This is the single most informative step and it costs nothing." },
@@ -303,7 +303,7 @@ export function prpMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "What is assessed alongside implantation failure, including ovarian PRP, which is a separate question.",
       items: siblingsFor("mumbai", "Mumbai", "prp-infertility"),
     },
@@ -375,7 +375,7 @@ export function prpSurat(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "PRP Treatment in Surat",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Lal Darwaja, Surat",
       h1: "PRP Treatment for Thin Uterine Lining in",
       h1Em: "Surat",
       lead:
@@ -386,8 +386,8 @@ export function prpSurat(): CityTreatmentView {
     introHeading: "PRP for Thin Endometrium in Surat - After Curettage, Infection or Asherman's",
     intro: [
       "The commonest reason a uterine lining will not grow is that it has been damaged. Repeated dilatation and curettage, particularly after miscarriage or termination, removes basal endometrium that does not regenerate. Pelvic infection does the same, and genital tuberculosis - still seen often enough in this region to be worth testing for - can destroy the lining extensively. Where the damage has produced adhesions, the condition is called Asherman's syndrome, and the cavity may be partly or almost entirely obliterated.",
-      "This matters for how PRP is used, because a scarred cavity is a surgical problem first. Instilling growth factors over dense adhesions achieves nothing; the adhesions have to be divided hysteroscopically, and only then does the question of helping the remaining lining to grow become relevant. The sequence is not optional, and skipping it is the commonest reason PRP is reported as having failed.",
-      "At Lal Darwaja the assessment therefore begins with establishing what the cavity actually looks like and what damaged it. History of curettage, infection or tuberculosis; previous cycle records showing what thickness was achieved on what oestrogen support; and hysteroscopy where adhesions are plausible. Where the cavity is clear and the lining still will not exceed about seven millimetres despite proper preparation, intrauterine PRP is a reasonable option, supported by several randomised trials - described here as promising rather than guaranteed, which is what the evidence currently justifies.",
+      "This matters for how PRP is used, because a scarred cavity is a surgical problem first. Instilling growth factors over dense adhesions achieves nothing; the adhesions have to be divided hysteroscopically, and only then does the question of helping the remaining lining to grow become relevant. The sequence is not optional, and skipping it is the commonest reason PRP is reported as having failed. If you want to read further: [PRP ovarian rejuvenation: Boosting egg quality and Fertility](/blogs/prp-ovarian-rejuvenation-boosting-egg-quality-and-fertility).",
+      "At Lal Darwaja the assessment therefore begins with establishing what the cavity actually looks like and what damaged it. History of curettage, infection or tuberculosis; previous cycle records showing what thickness was achieved on what oestrogen support; and hysteroscopy where adhesions are plausible. Where the cavity is clear and the lining still will not exceed about seven millimetres despite proper preparation, intrauterine PRP is a reasonable option, supported by several randomised trials - described here as promising rather than guaranteed, which is what the evidence currently justifies. We explain it in full on our [PRP Treatment](/treatments/prp-infertility) page. You can see each centre, with maps, on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -417,8 +417,8 @@ export function prpSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "The Bavishi Centre in Surat",
-    doctorsHeading: "Thin Endometrium Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Thin Endometrium Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The same team performs the hysteroscopy, the instillation and the transfer cycle, so the state of the cavity is known first-hand rather than read from an outside report.",
     doctors: doctorsFor("surat", "Surat", "PRP Treatment"),
 
@@ -438,7 +438,7 @@ export function prpSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Thin Endometrium Treatment Process in Surat, Step by Step",
+      heading: "The PRP Treatment Process at Bavishi Fertility Institute, Surat",
       blurb: "Identify the damage, divide any adhesions, optimise the oestrogen, then consider PRP.",
       steps: [
         { title: "History and previous records", body: "Number and circumstances of any curettage, infection history, and the endometrial thickness recorded in previous cycles with the support used." },
@@ -462,7 +462,7 @@ export function prpSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "What is assessed alongside, including ovarian PRP, which is an entirely separate indication.",
       items: siblingsFor("surat", "Surat", "prp-infertility"),
     },

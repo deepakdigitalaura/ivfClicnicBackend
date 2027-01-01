@@ -53,8 +53,8 @@ export function failureAhmedabad(): CityTreatmentView {
     introHeading: "Failed IVF Treatment in Ahmedabad - Finding Out What Went Wrong",
     intro: [
       "A failed cycle is not one event. It is a chain - stimulation, egg yield, fertilisation, embryo development, endometrium, transfer - and the cycle that failed left a record at each link. The purpose of a review is to read that record properly, because a cycle repeated without reading it tends to fail the same way.",
-      "We ask for everything from the previous attempt: the stimulation protocol and doses, the scan record, how many eggs were collected and how many were mature, the fertilisation rate, the day-by-day embryology, the grade of what was transferred, the endometrial thickness on the day, and the transfer note itself. Where a cycle was done elsewhere, we ask for the embryology report rather than a summary letter - the detail is where the answers are.",
-      "Then we investigate what the record points to. The female work-up is ₹15,000 to ₹18,000, the male work-up ₹5,000 to ₹12,000, and a hysteroscopy, where the uterine cavity needs direct inspection, is ₹32,000 to ₹42,000. Endometrial infection screening by DICE and GeneXpert is included in the work-up where indicated - chronic endometritis is a genuinely common and treatable cause of repeated implantation failure that routine scans do not show.",
+      "We ask for everything from the previous attempt: the stimulation protocol and doses, the scan record, how many eggs were collected and how many were mature, the fertilisation rate, the day-by-day embryology, the grade of what was transferred, the endometrial thickness on the day, and the transfer note itself. Where a cycle was done elsewhere, we ask for the embryology report rather than a summary letter - the detail is where the answers are. We cover this in more depth here: [Recurrent Implantation Failure: What It Means and What to Do Next](/blogs/recurrent-implantation-failure-what-to-do-next).",
+      "Then we investigate what the record points to. The female work-up is ₹15,000 to ₹18,000, the male work-up ₹5,000 to ₹12,000, and a hysteroscopy, where the uterine cavity needs direct inspection, is ₹32,000 to ₹42,000. Endometrial infection screening by DICE and GeneXpert is included in the work-up where indicated - chronic endometritis is a genuinely common and treatable cause of repeated implantation failure that routine scans do not show. See our [failed IVF review](/treatments/ivf-failure) page for the full picture. Every Bavishi centre in the city is listed on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -64,7 +64,7 @@ export function failureAhmedabad(): CityTreatmentView {
     },
 
     why: {
-      heading: "Why Have the Review Done Here",
+      heading: "Why Have the Review Done at Bavishi Fertility Institute",
       cards: [
         { title: "We read the embryology, not the summary", body: "The fertilisation rate, the day-3 cell numbers and the blastocyst conversion tell you where the cycle broke. A discharge letter rarely does." },
         { title: "The uterus gets looked at properly", body: "A normal scan does not exclude a polyp, adhesions, a septum or chronic endometritis. Where the history points there, hysteroscopy is the test that settles it." },
@@ -74,8 +74,8 @@ export function failureAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Where to Bring Your Records in Ahmedabad",
-    doctorsHeading: "Fertility Specialists for Failed IVF in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Fertility Specialists for Failed IVF at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "A senior consultant reviews the previous cycle with the embryology team, so the clinical and laboratory sides are read together.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Failed IVF Review"),
 
@@ -94,7 +94,7 @@ export function failureAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "How the Review Works",
+      heading: "The Failed IVF Review Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Records first, tests second, plan third - in that order, and usually across two or three visits.",
       steps: [
         { title: "Collect everything", body: "Previous stimulation charts, scan records, embryology reports, transfer notes and all prior test results. Originals or clear copies, not summaries." },
@@ -114,7 +114,7 @@ export function failureAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "What a review often leads to, depending on what it finds.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "ivf-failure"),
     },
@@ -175,9 +175,9 @@ export function failureMumbai(): CityTreatmentView {
 
     introHeading: "Failed IVF in Mumbai - Reading the Cycle Before Repeating It",
     intro: [
-      "Mumbai has no shortage of IVF clinics, and one consequence is that couples arrive here having had two or three cycles at two or three different places, with a folder nobody has ever read end to end. That folder is usually the most valuable thing in the room, because the answer to why the cycles failed is generally in it.",
-      "What we look for is where in the chain the cycle broke. A poor egg yield points at the stimulation protocol or at ovarian reserve. Good eggs with poor fertilisation points at the sperm or at the injection. Good fertilisation with arrested embryos points at egg or sperm quality rather than at the uterus. Good blastocysts that do not implant points at the endometrium - and at chronic endometritis, polyps or adhesions that a routine scan does not show.",
-      "The investigation that follows is targeted at what the record suggests. The female work-up is ₹15,000 to ₹18,000, the male work-up ₹5,000 to ₹12,000, and hysteroscopy, where the cavity needs direct inspection, ₹32,000 to ₹42,000. Endometrial infection screening by DICE and GeneXpert is part of the work-up where the history points that way. All five Mumbai centres run the consultation; procedures are done at Ghatkopar.",
+      "**Mumbai** has no shortage of IVF clinics, and one consequence is that couples arrive here having had two or three cycles at two or three different places, with a folder nobody has ever read end to end. That folder is usually the most valuable thing in the room, because the answer to why the cycles failed is generally in it.",
+      "What we look for is where in the chain the cycle broke. A poor egg yield points at the stimulation protocol or at ovarian reserve. Good eggs with poor fertilisation points at the sperm or at the injection. Good fertilisation with arrested embryos points at egg or sperm quality rather than at the uterus. Good blastocysts that do not implant points at the endometrium - and at chronic endometritis, polyps or adhesions that a routine scan does not show. If you want to read further: [Understanding the reasons for IVF failure](/blogs/understanding-the-reasons-for-ivf-failure).",
+      "The investigation that follows is targeted at what the record suggests. The female work-up is ₹15,000 to ₹18,000, the male work-up ₹5,000 to ₹12,000, and hysteroscopy, where the cavity needs direct inspection, ₹32,000 to ₹42,000. Endometrial infection screening by DICE and GeneXpert is part of the work-up where the history points that way. All five [Mumbai](/locations/mumbai) centres run the consultation; procedures are done at Ghatkopar. We explain it in full on our [failed IVF review](/treatments/ivf-failure) page.",
     ],
 
     areasServed: {
@@ -197,8 +197,8 @@ export function failureMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Where to Bring Your Records in Mumbai",
-    doctorsHeading: "Fertility Specialists for Failed IVF in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Fertility Specialists for Failed IVF at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "A senior consultant reads the previous cycle alongside our embryology team, so the clinical and laboratory sides are interpreted together.",
     doctors: doctorsFor("mumbai", "Mumbai", "Failed IVF Review"),
 
@@ -217,7 +217,7 @@ export function failureMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Review, Step by Step",
+      heading: "The Failed IVF Review Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Two or three visits, in a deliberate order - records, then tests, then a plan.",
       steps: [
         { title: "Assemble the file", body: "Stimulation charts, scan records, embryology reports, transfer notes and all investigations, from every clinic involved." },
@@ -237,7 +237,7 @@ export function failureMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "Where a review most often leads.",
       items: siblingsFor("mumbai", "Mumbai", "ivf-failure"),
     },
@@ -298,9 +298,9 @@ export function failureSurat(): CityTreatmentView {
 
     introHeading: "Failed IVF Review at Our Surat Centre",
     intro: [
-      "A great many Surat couples have had their IVF cycle somewhere else - Ahmedabad, Mumbai, or a clinic that visits for a few days a month - and come home afterwards with a folder and no explanation. When the cycle fails, the clinic that ran it is three hours away and the conversation never properly happens.",
-      "That conversation is what this is. We ask for the whole record: the stimulation protocol and doses, the scan chart, how many eggs were collected and how many were mature, the fertilisation rate, the day-by-day embryology, the grade of what was transferred, the endometrial thickness and the transfer note. From that it is usually possible to say where the chain broke, and what remains genuinely unknown.",
-      "The investigation that follows is targeted. The female work-up is ₹15,000 to ₹18,000, the male work-up ₹5,000 to ₹12,000, and hysteroscopy - where the uterine cavity needs direct inspection - ₹32,000 to ₹42,000. Endometrial infection screening by DICE and GeneXpert is part of the work-up where the history points there. All of it runs at Lal Darwaja, at the same prices as our Ahmedabad and Mumbai centres.",
+      "A great many **Surat** couples have had their IVF cycle somewhere else - Ahmedabad, Mumbai, or a clinic that visits for a few days a month - and come home afterwards with a folder and no explanation. When the cycle fails, the clinic that ran it is three hours away and the conversation never properly happens.",
+      "That conversation is what this is. We ask for the whole record: the stimulation protocol and doses, the scan chart, how many eggs were collected and how many were mature, the fertilisation rate, the day-by-day embryology, the grade of what was transferred, the endometrial thickness and the transfer note. From that it is usually possible to say where the chain broke, and what remains genuinely unknown. Related reading: [IVF failure doesn’t mean the end: What can you do next?](/blogs/ivf-failure-doesnt-mean-the-end-what-can-you-do-next).",
+      "The investigation that follows is targeted. The female work-up is ₹15,000 to ₹18,000, the male work-up ₹5,000 to ₹12,000, and hysteroscopy - where the uterine cavity needs direct inspection - ₹32,000 to ₹42,000. Endometrial infection screening by DICE and GeneXpert is part of the work-up where the history points there. All of it runs at Lal Darwaja, at the same prices as our Ahmedabad and Mumbai centres. Couples looking for the **best infertility doctor in Surat** after a failed cycle usually want the old records read properly first, before anything new is recommended. Full detail sits on our [failed IVF review](/treatments/ivf-failure) page. Addresses and timings for all our centres are on the [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -320,8 +320,8 @@ export function failureSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "Our Review and IVF Centre in Surat",
-    doctorsHeading: "Fertility Specialists for Failed IVF in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Fertility Specialists for Failed IVF at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The Lal Darwaja consultants read the previous cycle in detail, with the institute's senior team available for difficult cases.",
     doctors: doctorsFor("surat", "Surat", "Failed IVF Review"),
 
@@ -340,7 +340,7 @@ export function failureSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "How We Work Through It",
+      heading: "The Failed IVF Review Process at Bavishi Fertility Institute, Surat",
       blurb: "Records, then targeted tests, then a plan - usually across two or three visits to Lal Darwaja.",
       steps: [
         { title: "Bring everything", body: "Stimulation chart, scan record, embryology report, transfer note and all previous investigations, from whichever clinic ran the cycle." },
@@ -360,7 +360,7 @@ export function failureSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "The routes a review most often opens up.",
       items: siblingsFor("surat", "Surat", "ivf-failure"),
     },
