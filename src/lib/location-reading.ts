@@ -28,12 +28,24 @@ export type ReadingItem = {
   title: string;
   blurb: string;
   tag: string;
-  scope: "ahmedabad" | "surat" | "gujarat";
+  scope: "ahmedabad" | "surat" | "mumbai" | "gujarat";
 };
 
 export const LOCATION_READING: ReadingItem[] = [
   { slug: "best-ivf-hospitals-in-ahmedabad", title: "7 Best IVF Hospitals in Ahmedabad (2026 Guide)", blurb: "Choosing the right IVF hospital is a crucial step in the journey to parenthood.", tag: "Ahmedabad", scope: "ahmedabad" },
   { slug: "empowering-women-in-medicine-knowledge-sharing-program-on-advanced-fertility-and-ivf-techniques-at-nikol", title: "Advanced Fertility Techniques Program at Nikol", blurb: "In a remarkable event celebrating women in medicine, over 80 lady doctors gathered at a knowledge-sharing program organized by the Women Doctors…", tag: "Ahmedabad", scope: "ahmedabad" },
+  /* Mumbai — every published post tagged to the city in the CMS, plus the
+   * Mumbai-titled IUI guide. The city's own posts lead; the shared Gujarat
+   * CME and award write-ups follow via mumbaiReading(). */
+  { slug: "13-best-ivf-clinics-in-mumbai", title: "13 Best IVF Clinics in Mumbai", blurb: "Choosing the right IVF hospital is a crucial step in the journey to parenthood. In Mumbai, several hospitals offer advanced fertility treatments with…", tag: "Mumbai", scope: "mumbai" },
+  { slug: "iui-cycle-day-by-day-in-mumbai-scan-schedule-number-of-visits-and-how-to-plan-around-work-and-commute", title: "IUI Cycle Day by Day in Mumbai: Scans, Visits and Planning Around Work", blurb: "IUI looks quick on the day, but monitoring scans, trigger timing and sperm preparation shape the schedule, so ask your clinic for a provisional visit plan before the cycle begins.", tag: "Mumbai", scope: "mumbai" },
+  { slug: "dr-nilesh-jains-expert-guidance-on-fertility-treatments-in-mumbai", title: "Dr. Nilesh Jain’s Expert Guidance on Fertility Treatments in Mumbai", blurb: "A significant round table meeting took place in Chembur, Mumbai, where specialist gynecologists gathered to discuss advancements in fertility care.", tag: "Mumbai", scope: "mumbai" },
+  { slug: "can-ivf-work-with-low-amh", title: "Can IVF Work with Low AMH?", blurb: "Anti-Mullerian Hormone (AMH) plays a crucial role in assessing a woman's ovarian reserve and fertility. Low AMH levels can be a concern for women trying to…", tag: "IVF", scope: "mumbai" },
+  { slug: "impact-of-age-repeated-ivf-cycles-on-pregnancy", title: "Impact of Age & Repeated IVF Cycles on Pregnancy", blurb: "Trying to start a family and facing challenges? In vitro fertilization (IVF) has helped many couples overcome infertility. But with all the information out…", tag: "IVF", scope: "mumbai" },
+  { slug: "does-stress-affect-ivf-success", title: "Does Stress Affect IVF Success?", blurb: "With the increasing popularity of in vitro fertilization (IVF) treatments, couples around the world are exploring new avenues to overcome infertility…", tag: "IVF", scope: "mumbai" },
+  { slug: "bed-rest-myth-during-ivf", title: "Debunking the Bed Rest Myth in IVF", blurb: "Embarking on the journey of in vitro fertilisation (IVF) can be an emotional rollercoaster, filled with hope, anticipation, and perhaps a hint of anxiety.", tag: "IVF", scope: "mumbai" },
+  { slug: "complications-of-delaying-your-ivf-journey", title: "Complications of Delaying Your IVF Journey", blurb: "Embarking on the journey of In Vitro Fertilization (IVF) can be a life-changing decision for couples struggling with infertility. However, many individuals…", tag: "IVF", scope: "mumbai" },
+  { slug: "celebrated-republic-day-with-hope-and-happiness-at-bavishi-fertility-institute", title: "Celebrated Republic Day with Hope and Happiness at Bavishi Fertility Institute", blurb: "Republic Day is a time to reflect on the values of unity, hope, and progress that define our nation. At Bavishi Fertility Institute, we embraced this spirit…", tag: "Mumbai", scope: "mumbai" },
   { slug: "advancing-ovarian-science-a-full-day-scientific-program-in-surat", title: "Advancing Ovarian Science: A Program in Surat", blurb: "A full-day scientific program focusing on the ovary and its crucial role in fertility was successfully organized by Bavishi Fertility Institute in.", tag: "Surat", scope: "surat" },
   { slug: "bavishi-fertility-institute-nikol-ahmedabad-celebrates-its-first-anniversary", title: "Bavishi Fertility Nikol Celebrates First Anniversary", blurb: "Bavishi Fertility Institute, Nikol proudly celebrated its first anniversary on 29th January 2026, marking a significant milestone in its journey of…", tag: "Ahmedabad", scope: "ahmedabad" },
   { slug: "bavishi-fertility-institute-hosts-fogsi-recognized-training-program-in-ahmedabad", title: "Bavishi Hosts FOGSI-Recognized Training Program", blurb: "At Bavishi Fertility Institute, we are committed to advancing fertility care by nurturing knowledge, skill, and clinical excellence. In line with this.", tag: "Ahmedabad", scope: "ahmedabad" },
@@ -75,7 +87,12 @@ export const LOCATION_READING: ReadingItem[] = [
 ];
 
 const pick = (order: ReadingItem["scope"][], max: number) => {
-  const rows = order.flatMap((sc) => LOCATION_READING.filter((p) => p.scope === sc));
+  /* A post can legitimately sit in two lists (a Mumbai award write-up is
+   * also network CME), so drop repeats by slug and keep the first. */
+  const seen = new Set<string>();
+  const rows = order
+    .flatMap((sc) => LOCATION_READING.filter((p) => p.scope === sc))
+    .filter((p) => !seen.has(p.slug) && seen.add(p.slug));
   /* Award announcements are proof rather than reading, and the page already
    * has an awards carousel of its own, so they trail the articles instead of
    * sitting between them. */
@@ -108,21 +125,32 @@ export const suratReading = (max = 60): ReadingItem[] =>
  * award reports the institute's doctors run. These are network-wide rather
  * than city-specific, so any city page can carry them honestly - the card
  * keeps its own tag, so a reader always sees where a programme was held. */
+/* Mumbai has ten posts of its own in the CMS - four written about the city
+ * and six general IVF guides tagged to it. That is plenty for a carousel, so
+ * Mumbai leads with its own and the shared network CME and award write-ups
+ * follow. The same list serves the five Mumbai centre pages. */
+export const mumbaiReading = (max = 60): ReadingItem[] =>
+  pick(["mumbai", "gujarat"], max);
+
 export const gujaratReading = (max = 60): ReadingItem[] => pick(["gujarat"], max);
 
 /** The list for a city TREATMENT page. Unlike readingForCity, this never
- *  returns an empty list: a city with no posts of its own (Mumbai and the
- *  rest) still shows the Gujarat CME and conference material, which is what
- *  the client asked for on 18 Dec 2026. The location pages keep the older
+ *  returns an empty list: a city with no posts of its own still shows the
+ *  Gujarat CME and conference material, which is what the client asked for
+ *  on 18 Dec 2026. The location pages keep the older
  *  hide-when-empty behaviour, which is why this is a separate function. */
 export const readingForTreatmentCity = (citySlug: string, max = 60): ReadingItem[] => {
   const own = readingForCity(citySlug, max);
   return own.length > 0 ? own : gujaratReading(max);
 };
 
+/* The Mumbai city hub and its five centres all read from the Mumbai list. */
+const MUMBAI_SLUGS = new Set(["mumbai", "ghatkopar", "thane", "vile-parle", "borivali", "vashi"]);
+
 /** The list for a location page, or [] for a city with nothing scoped to it
  *  (which hides the carousel rather than showing another city's articles). */
 export const readingForCity = (citySlug: string, max = 60): ReadingItem[] =>
   citySlug === "ahmedabad" ? ahmedabadReading(max)
   : citySlug === "surat" ? suratReading(max)
+  : MUMBAI_SLUGS.has(citySlug) ? mumbaiReading(max)
   : [];

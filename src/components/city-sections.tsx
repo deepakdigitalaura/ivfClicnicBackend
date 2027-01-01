@@ -498,7 +498,7 @@ export function CentresFeature({ v }: { v: V }) {
 export function DoctorsGrid({ v }: { v: V }) {
   return (
     <Shell tone="white">
-      <SectionHead eyebrow="Your team" title={v.doctorsHeading} subtitle={v.doctorsBlurb} />
+      <SectionHead eyebrow="Our team" title={v.doctorsHeading} subtitle={v.doctorsBlurb} />
       <Stagger className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {v.doctors.map((d) => (
           <StaggerItem key={d.slug}>
@@ -540,7 +540,7 @@ export function DoctorsGrid({ v }: { v: V }) {
 export function DoctorsRows({ v }: { v: V }) {
   return (
     <Shell tone="ivory">
-      <SectionHead eyebrow="Your team" title={v.doctorsHeading} subtitle={v.doctorsBlurb} />
+      <SectionHead eyebrow="Our team" title={v.doctorsHeading} subtitle={v.doctorsBlurb} />
       <div className="mx-auto mt-10 max-w-4xl divide-y divide-border rounded-[var(--ct-r3,1.5rem)] border border-border bg-white shadow-soft">
         {v.doctors.map((d) => (
           <Reveal key={d.slug}>
@@ -573,7 +573,7 @@ export function DoctorsRows({ v }: { v: V }) {
 export function DoctorsTiles({ v }: { v: V }) {
   return (
     <Shell tone="plain">
-      <SectionHead center eyebrow="Your team" title={v.doctorsHeading} subtitle={v.doctorsBlurb} />
+      <SectionHead center eyebrow="Our team" title={v.doctorsHeading} subtitle={v.doctorsBlurb} />
       <Stagger className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {v.doctors.map((d) => (
           <StaggerItem key={d.slug}>

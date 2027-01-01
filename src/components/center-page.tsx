@@ -309,7 +309,7 @@ export function CenterPage({ centre, cmsBlogs, stats }: { centre: Centre | Resol
           tone="white"
           eyebrow="Reading"
           title={<>More on fertility treatment in <em className="font-display italic text-[color:var(--rose)]">{cityName}</em></>}
-          subtitle={`Fertility guidance for patients in ${cityName}, plus the CME programmes and recognitions our doctors earn across Gujarat.`}
+          subtitle={`Fertility guidance for patients in ${cityName}, plus the CME programmes and recognitions our doctors earn ${city?.region === "Gujarat" ? "across Gujarat" : "across the country"}.`}
         />
       )}
 
