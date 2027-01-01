@@ -10,7 +10,7 @@ import { FloatingCTA, MobileBottomBar, ScrollToTop } from "@/components/conversi
 import {
   GoogleReviews, CentreGallery, ContactInfo, CentreMap,
   LocalHighlights, HowToReach, Facilities, TreatmentsOffered, AvailableServicesSection,
-  AccreditationStrip,
+  AccreditationStrip, CityTreatmentPages,
 } from "@/components/location-sections";
 import { ReadingCarousel } from "@/components/reading-carousel";
 import { LocalAwards, LocalPress } from "@/components/location-credibility";
@@ -261,6 +261,12 @@ export function CenterPage({ centre, cmsBlogs, stats }: { centre: Centre | Resol
           subtitle={ed("sectionLabels.doctorsSubtitle", sl.doctorsSubtitle || `Our fertility specialists who consult at the ${headingArea} centre.`)}
         />
       )}
+
+      {/* The city's own treatment pages - every "<treatment> in <city>" page this
+          centre's city has. Sits after the doctors, same position as on the city
+          hub, so the link grid does not interrupt Treatments -> Services ->
+          Doctors. Renders nothing for a city with no such pages. */}
+      <CityTreatmentPages citySlug={centre.citySlug} tone="white" />
 
       {centreStories.length > 0 && (
         <SuccessStories
