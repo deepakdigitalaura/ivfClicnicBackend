@@ -51,8 +51,8 @@ export function ivfAhmedabad(): CityTreatmentView {
     introHeading: "IVF Centre in Ahmedabad \u2014 Paldi, Sindhu Bhavan Road and Nikol",
     intro: [
       "Bavishi Fertility Institute has run an **IVF centre in Ahmedabad** since 1998, longer than any other private fertility practice in the city. The head office at Paldi Cross Roads is still where the laboratory sits, and it is still where most of the city's complex cases are handled.",
-      "There are three Bavishi centres in [Ahmedabad](/locations/ahmedabad) — Paldi, Sindhu Bhavan Road in Bodakdev, and Nikol on the east side. All three are registered under the National ART Registry, and all three are staffed by the same clinical team, so where you consult is a question of which side of the city you live on rather than which doctors you get. We cover this in more depth here: [Best IVF Centres in Gujarat: What to Compare in 2026](/blogs/best-ivf-centres-in-gujarat-how-to-compare).",
-      "If you are comparing the **best IVF centres in Ahmedabad**, the two questions worth asking any clinic are who runs the embryology laboratory and how long they have been doing it. Couples looking for the **best IVF doctor in Ahmedabad** usually find their answer in those two replies. Our laboratory at Paldi is a Class 1000 clean-room facility, and the embryology team reports to Dr Himanshu Bavishi, who performed Gujarat's early [IVF](/treatments/ivf) work and still reviews cycles here.",
+      "There are three Bavishi centres in [Ahmedabad](/locations/ahmedabad) — [Paldi](/locations/ahmedabad/paldi), [Sindhu Bhavan Road](/locations/ahmedabad/sindhu-bhavan-road) in Bodakdev, and [Nikol](/locations/ahmedabad/nikol) on the east side. All three are registered under the National ART Registry, and all three are staffed by the same clinical team, so where you consult is a question of which side of the city you live on rather than which doctors you get. We cover this in more depth here: [Best IVF Centres in Gujarat: What to Compare in 2026](/blogs/best-ivf-centres-in-gujarat-how-to-compare).",
+      "If you are comparing the **best IVF centres in Ahmedabad**, the two questions worth asking any clinic are who runs the embryology laboratory and how long they have been doing it. Couples looking for the **best IVF doctor in Ahmedabad** usually find their answer in those two replies. Our laboratory at Paldi is a Class 1000 clean-room facility, and the embryology team reports to [Dr Himanshu Bavishi](/doctors/himanshu-bavishi), who performed Gujarat's early [IVF](/treatments/ivf) work and still reviews cycles here.",
     ],
 
     areasServed: {
@@ -99,7 +99,7 @@ export function ivfAhmedabad(): CityTreatmentView {
         "Blocked or damaged fallopian tubes, where sperm and egg cannot meet naturally.",
         "Severe male-factor infertility — very low count, poor motility, or high DNA fragmentation.",
         "Three or more failed IUI cycles, particularly if the female partner is over 35.",
-        "Advanced maternal age or low ovarian reserve, where time rather than diagnosis is the constraint.",
+        "Advanced maternal age or low [ovarian reserve](/treatments/ovarian-reserve), where time rather than diagnosis is the constraint.",
         "Endometriosis that has not responded to surgery or medication.",
         "Unexplained infertility of two years or more, after a full work-up for both partners.",
         "A genetic condition in the family, where embryos should be tested before transfer.",
@@ -115,7 +115,7 @@ export function ivfAhmedabad(): CityTreatmentView {
         { title: "Stimulation and monitoring", body: "Nine to twelve days of injections, with three or four scans to watch follicle growth. These can be done at Paldi, Sindhu Bhavan Road or Nikol, whichever suits you." },
         { title: "Egg retrieval", body: "A twenty-minute procedure under short anaesthesia at Paldi. You go home the same day." },
         { title: "Fertilisation in the laboratory", body: "Eggs and sperm are brought together, by IVF or by ICSI if the semen parameters require it. You are told the fertilisation count the next morning." },
-        { title: "Embryo culture", body: "Embryos are grown for three to five days in the Class 1000 laboratory. Growing to blastocyst, where numbers allow, lets us choose the strongest." },
+        { title: "Embryo culture", body: "Embryos are grown for three to five days in the Class 1000 laboratory. Growing to [blastocyst](/treatments/blastocyst-transfer), where numbers allow, lets us choose the strongest." },
         { title: "Transfer and the wait", body: "Transfer is a short outpatient procedure with no anaesthesia. The pregnancy test is about fourteen days later. Surplus embryos are vitrified for a later attempt." },
       ],
     },
@@ -154,7 +154,7 @@ export function ivfAhmedabad(): CityTreatmentView {
       },
       {
         q: "What does IVF cost in Ahmedabad?",
-        a: "One IVF cycle including medicines is \u20B91,93,000 if you are under 35, \u20B92,17,000 between 35 and 40, and \u20B92,41,000 over 40. The figures are the same at Paldi, Sindhu Bhavan Road and Nikol. ICSI is already included in that figure. You get a written itemised estimate after the work-up, so you know the full number before the cycle begins. When comparing a lower quote elsewhere, check first whether medicines are included in it.",
+        a: "One IVF cycle including medicines is \u20B91,93,000 if you are under 35, \u20B92,17,000 between 35 and 40, and \u20B92,41,000 over 40. The figures are the same at Paldi, Sindhu Bhavan Road and Nikol. [ICSI](/treatments/icsi) is already included in that figure. You get a written itemised estimate after the work-up, so you know the full number before the cycle begins. When comparing a lower quote elsewhere, check first whether medicines are included in it.",
       },
       {
         q: "Do I have to travel to Paldi for the whole cycle?",
@@ -252,7 +252,7 @@ export function ivfMumbai(): CityTreatmentView {
       cards: [
         {
           title: "Five centres, one laboratory",
-          body: "Ghatkopar, Vile Parle, Borivali, Thane and Vashi all feed into the same embryology laboratory at Ghatkopar East. You get a centre near home and a single laboratory standard — not five separate labs of varying quality.",
+          body: "Ghatkopar, [Vile Parle](/locations/mumbai/vile-parle), [Borivali](/locations/mumbai/borivali), [Thane](/locations/mumbai/thane) and [Vashi](/locations/mumbai/vashi) all feed into the same embryology laboratory at Ghatkopar East. You get a centre near home and a single laboratory standard — not five separate labs of varying quality.",
         },
         {
           title: "Built around the commute",
@@ -260,7 +260,7 @@ export function ivfMumbai(): CityTreatmentView {
         },
         {
           title: "An ART-registered laboratory",
-          body: "The Ghatkopar unit is registered under the ART (Regulation) Act 2021 with the Maharashtra authority. The registration number is printed on the centre page — ask to see one wherever you go.",
+          body: "The [Ghatkopar](/locations/mumbai/ghatkopar) unit is registered under the ART (Regulation) Act 2021 with the Maharashtra authority. The registration number is printed on the centre page — ask to see one wherever you go.",
         },
         {
           title: "Nearly three decades of institute practice",
@@ -284,7 +284,7 @@ export function ivfMumbai(): CityTreatmentView {
         "Blocked or damaged fallopian tubes.",
         "Severe male-factor infertility — very low count, poor motility, or high DNA fragmentation.",
         "Three or more failed IUI cycles, especially over the age of 35.",
-        "Low ovarian reserve or advanced maternal age, where waiting costs more than it gains.",
+        "Low [ovarian reserve](/treatments/ovarian-reserve) or advanced maternal age, where waiting costs more than it gains.",
         "Endometriosis that has not responded to surgery or medication.",
         "Unexplained infertility of two years or more, after both partners have been fully tested.",
         "A known genetic condition, where embryos should be tested before transfer.",
@@ -300,7 +300,7 @@ export function ivfMumbai(): CityTreatmentView {
         { title: "Stimulation and monitoring", body: "Nine to twelve days of injections with three or four scans. Do these at Borivali, Vile Parle, Thane or Vashi if that is closer than Ghatkopar." },
         { title: "Egg retrieval", body: "About twenty minutes under short anaesthesia at Ghatkopar, next to the laboratory. Home the same day." },
         { title: "Fertilisation", body: "Conventional IVF, or ICSI where the semen parameters call for it. Fertilisation numbers are confirmed the following morning." },
-        { title: "Embryo culture", body: "Three to five days in the laboratory. Where there are enough embryos, growing to blastocyst lets the strongest be chosen." },
+        { title: "Embryo culture", body: "Three to five days in the laboratory. Where there are enough embryos, growing to [blastocyst](/treatments/blastocyst-transfer) lets the strongest be chosen." },
         { title: "Transfer and the wait", body: "A short outpatient procedure, no anaesthesia. Pregnancy test about fourteen days later. Remaining embryos are frozen." },
       ],
     },
@@ -470,7 +470,7 @@ export function ivfSurat(): CityTreatmentView {
         "Blocked or damaged fallopian tubes.",
         "Severe male-factor infertility — very low count, poor motility, or high DNA fragmentation.",
         "Three or more failed IUI cycles.",
-        "Low ovarian reserve, or age making further delay costly.",
+        "Low [ovarian reserve](/treatments/ovarian-reserve), or age making further delay costly.",
         "Endometriosis that has not responded to surgery or medication.",
         "Unexplained infertility of two years or more, after a full work-up for both partners.",
         "A genetic condition in the family, where embryos should be tested before transfer.",
@@ -486,7 +486,7 @@ export function ivfSurat(): CityTreatmentView {
         { title: "Stimulation and monitoring", body: "Nine to twelve days of injections with three or four scans, all at Lal Darwaja." },
         { title: "Egg retrieval", body: "A twenty-minute procedure under short anaesthesia. You go home the same day." },
         { title: "Fertilisation", body: "Conventional IVF, or ICSI if the semen parameters require direct injection. You are told the fertilisation count the next morning." },
-        { title: "Embryo culture", body: "Three to five days of culture. Where the numbers allow, embryos are grown to blastocyst so the strongest can be chosen." },
+        { title: "Embryo culture", body: "Three to five days of culture. Where the numbers allow, embryos are grown to [blastocyst](/treatments/blastocyst-transfer) so the strongest can be chosen." },
         { title: "Transfer and the wait", body: "A short outpatient procedure without anaesthesia, then a pregnancy test about fourteen days later. Surplus embryos are frozen for a later attempt." },
       ],
     },
@@ -529,7 +529,7 @@ export function ivfSurat(): CityTreatmentView {
       },
       {
         q: "Who will I see at the Surat centre?",
-        a: "Dr Deep Gajiwala leads the centre. Complex cases are reviewed with Dr Himanshu Bavishi, who founded the institute in 1998. You will be told at your first visit who is responsible for your cycle.",
+        a: "Dr Deep Gajiwala leads the centre. Complex cases are reviewed with [Dr Himanshu Bavishi](/doctors/himanshu-bavishi), who founded the institute in 1998. You will be told at your first visit who is responsible for your cycle.",
       },
       {
         q: "I had a failed IVF cycle elsewhere. Can you review it?",

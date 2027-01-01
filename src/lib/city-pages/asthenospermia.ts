@@ -43,7 +43,7 @@ export function asthenoAhmedabad(): CityTreatmentView {
     intro: [
       "Asthenospermia means reduced sperm motility: the sperm are present but too few of them move well enough, or progressively enough, to reach and fertilise an egg. It frequently occurs alongside a low count, but it can exist on its own, and when it does the count on the report can look perfectly reassuring while the sample is in fact poorly functional.",
       "How the sample was handled matters more here than for any other parameter. Motility falls with time, with cold, and with exposure to anything the sperm should not meet. A sample produced at home and carried across the city in winter will read worse than the same sample produced in the clinic's collection room, and men are routinely told their motility is poor on the strength of a badly handled specimen. We repeat the analysis with the sample produced on site. We cover this in more depth here: [Asthenospermia: Understanding the condition and Exploring Assisted Reproductive Technologies (ART) options](/blogs/asthenospermia-understanding-the-condition-and-exploring-assisted-reproductive-technologies-art-options).",
-      "If reduced motility is confirmed, the causes overlap with but are not identical to those of a low count: varicocele, genital infection and leucocytospermia, antisperm antibodies, prolonged abstinence, oxidative stress, smoking, heat exposure, and in a minority a structural defect of the sperm tail. The practical number for treatment planning is not the raw motility but the total motile count after washing - which is what IUI, and the decision between IUI and ICSI, actually depends on. See our [Low Sperm Motility Treatment](/treatments/asthenospermia) page for the full picture. Every Bavishi centre in the city is listed on our [Ahmedabad page](/locations/ahmedabad).",
+      "If reduced motility is confirmed, the causes overlap with but are not identical to those of a low count: [varicocele](/treatments/varicocele), genital infection and leucocytospermia, antisperm antibodies, prolonged abstinence, oxidative stress, smoking, heat exposure, and in a minority a structural defect of the sperm tail. The practical number for treatment planning is not the raw motility but the total motile count after washing - which is what [IUI](/treatments/iui), and the decision between IUI and [ICSI](/treatments/icsi), actually depends on. See our [Low Sperm Motility Treatment](/treatments/asthenospermia) page for the full picture. Every Bavishi centre in the city is listed on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -91,7 +91,7 @@ export function asthenoAhmedabad(): CityTreatmentView {
         { title: "Look for infection and antibodies", body: "White cell count, semen culture where indicated, and antisperm antibody testing where the history or clumping suggests it." },
         { title: "Examine for varicocele", body: "Clinical examination with scrotal ultrasound where a varicocele is suspected." },
         { title: "Treat the cause", body: "Antibiotics for proven infection, varicocele treatment where indicated, antioxidants where oxidative stress is likely, plus heat and lifestyle changes." },
-        { title: "Choose on the washed count", body: "If the prepared sample clears the threshold, IUI is reasonable. If it does not, IVF with ICSI is the honest recommendation." },
+        { title: "Choose on the washed count", body: "If the prepared sample clears the threshold, IUI is reasonable. If it does not, [IVF](/treatments/ivf) with ICSI is the honest recommendation." },
       ],
     },
 
@@ -159,7 +159,7 @@ export function asthenoMumbai(): CityTreatmentView {
     intro: [
       "Motility is the most fragile thing a semen report measures. It falls with time, with temperature change, and with contact with anything the sperm should not meet. In **Mumbai** that matters practically: a sample produced at home in Borivali and brought to a laboratory an hour away will read worse than the same man's sample produced in a collection room on site. We see poor motility reports from exactly this cause regularly.",
       "So the first step is a properly produced sample, at the centre, assessed immediately. If reduced motility is confirmed on that, the investigation looks for genital infection and leucocytospermia, varicocele, antisperm antibodies, very long abstinence, oxidative stress, heat exposure and smoking - and, rarely, a structural defect of the sperm tail that no treatment will change. If you want to read further: [Asthenospermia: Understanding the condition and Exploring Assisted Reproductive Technologies (ART) options](/blogs/asthenospermia-understanding-the-condition-and-exploring-assisted-reproductive-technologies-art-options).",
-      "What decides treatment is not the percentage on the report but the total motile count after preparation. Washing concentrates the motile fraction and discards the rest; if what remains clears the laboratory threshold, IUI is worth attempting. If it does not, repeated IUI cycles are an expensive way to arrive at the same conclusion, and ICSI is the honest recommendation. All five centres run the assessment; the embryology work is at Ghatkopar. We explain it in full on our [Low Sperm Motility Treatment](/treatments/asthenospermia) page. You can see each centre, with maps, on our [Mumbai page](/locations/mumbai).",
+      "What decides treatment is not the percentage on the report but the total motile count after preparation. Washing concentrates the motile fraction and discards the rest; if what remains clears the laboratory threshold, [IUI](/treatments/iui) is worth attempting. If it does not, repeated IUI cycles are an expensive way to arrive at the same conclusion, and [ICSI](/treatments/icsi) is the honest recommendation. All five centres run the assessment; the embryology work is at [Ghatkopar](/locations/mumbai/ghatkopar). We explain it in full on our [Low Sperm Motility Treatment](/treatments/asthenospermia) page. You can see each centre, with maps, on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -205,9 +205,9 @@ export function asthenoMumbai(): CityTreatmentView {
       steps: [
         { title: "Fresh sample at the centre", body: "Two to five days of abstinence, produced on site, assessed within minutes." },
         { title: "Screen for infection and antibodies", body: "White cell count, culture where indicated, and antisperm antibody testing where the picture suggests it." },
-        { title: "Examine and image", body: "Clinical examination for varicocele, with scrotal ultrasound to confirm." },
+        { title: "Examine and image", body: "Clinical examination for [varicocele](/treatments/varicocele), with scrotal ultrasound to confirm." },
         { title: "Treat what is treatable", body: "Antibiotics, varicocele treatment, antioxidants, abstinence adjustment and heat reduction - then retest at three to four months." },
-        { title: "Decide on the washed count", body: "IUI if the prepared sample clears the threshold; IVF with ICSI if it does not." },
+        { title: "Decide on the washed count", body: "IUI if the prepared sample clears the threshold; [IVF](/treatments/ivf) with ICSI if it does not." },
       ],
     },
 
@@ -275,7 +275,7 @@ export function asthenoSurat(): CityTreatmentView {
     intro: [
       "Reduced motility means the sperm are there but not moving well enough to get where they need to go. It is the parameter most easily damaged by how a sample is collected and carried, which is why a report from a sample produced at home and brought in later should always be treated with caution - and why we repeat it with the sample produced at Lal Darwaja and examined within minutes.",
       "Where poor motility is genuine, the causes are specific and several are treatable. Genital infection with white cells in the semen impairs movement and responds to treatment. A varicocele raises scrotal temperature and affects motility as much as count. Antisperm antibodies make sperm clump. A very long abstinence period increases the dead and immotile fraction, and shortening it alone can improve the report. Sustained occupational heat - common in **Surat**'s industrial and textile workforce - contributes too. Related reading: [Asthenospermia: Understanding the condition and Exploring Assisted Reproductive Technologies (ART) options](/blogs/asthenospermia-understanding-the-condition-and-exploring-assisted-reproductive-technologies-art-options).",
-      "The figure that actually governs treatment is the total motile count after washing. If the prepared sample clears the laboratory threshold, IUI is a reasonable first attempt. If it does not, repeated IUI is a slow and expensive way to reach the same conclusion, and IVF with ICSI is what we would recommend. Both routes run at Lal Darwaja. Full detail sits on our [Low Sperm Motility Treatment](/treatments/asthenospermia) page. Addresses and timings for all our centres are on the [Surat page](/locations/surat).",
+      "The figure that actually governs treatment is the total motile count after washing. If the prepared sample clears the laboratory threshold, [IUI](/treatments/iui) is a reasonable first attempt. If it does not, repeated IUI is a slow and expensive way to reach the same conclusion, and [IVF](/treatments/ivf) with [ICSI](/treatments/icsi) is what we would recommend. Both routes run at Lal Darwaja. Full detail sits on our [Low Sperm Motility Treatment](/treatments/asthenospermia) page. Addresses and timings for all our centres are on the [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -321,7 +321,7 @@ export function asthenoSurat(): CityTreatmentView {
         { title: "Fresh on-site analysis", body: "Two to five days of abstinence, produced at Lal Darwaja, examined immediately." },
         { title: "Screen for infection", body: "White cell count and culture where indicated, with antisperm antibody testing where clumping or history suggests it." },
         { title: "Examine for varicocele", body: "Clinical examination with scrotal ultrasound confirmation." },
-        { title: "Treat and adjust", body: "Antibiotics, varicocele treatment, antioxidants, shorter abstinence and reduced heat exposure." },
+        { title: "Treat and adjust", body: "Antibiotics, [varicocele](/treatments/varicocele) treatment, antioxidants, shorter abstinence and reduced heat exposure." },
         { title: "Reassess and choose", body: "Retest at three to four months; IUI if the washed count clears the threshold, otherwise IVF with ICSI." },
       ],
     },

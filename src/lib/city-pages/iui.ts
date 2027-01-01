@@ -57,7 +57,7 @@ export function iuiAhmedabad(): CityTreatmentView {
     intro: [
       "IUI, or intrauterine insemination, places washed and concentrated sperm directly into the uterus around the time the egg is released. It removes the journey through the cervix, which is where a large share of sperm are lost, and it shortens the distance the rest have to travel. It does not do what IVF does - fertilisation still has to happen inside the body, on its own.",
       "That single difference decides who IUI is for. If both fallopian tubes are open, the woman ovulates or can be made to ovulate, and the washed sperm count clears the laboratory threshold, IUI is a reasonable and far cheaper first attempt. If the tubes are blocked, the count is severely low, or the woman is in her late thirties with a falling reserve, IUI spends months without improving the odds - and months matter. If you want to read further: [IUI Treatment in Ahmedabad: When It Is the Right First Step](/blogs/iui-treatment-in-ahmedabad).",
-      "Our three **Ahmedabad** centres at Paldi, Sindhu Bhavan Road and Nikol all run IUI, with andrology and sonography in the same building, so the follicular scan, the semen wash and the insemination happen in one visit rather than three. Paldi also holds the IVF laboratory, which matters if the IUI cycles do not work and the plan has to move on. Couples looking for the **best IUI centre in Ahmedabad** usually want that honesty about the next step, rather than an open-ended run of cycles. We explain it in full on our [IUI](/treatments/iui) page. You can see each centre, with maps, on our [Ahmedabad page](/locations/ahmedabad).",
+      "Our three **Ahmedabad** centres at [Paldi](/locations/ahmedabad/paldi), [Sindhu Bhavan Road](/locations/ahmedabad/sindhu-bhavan-road) and [Nikol](/locations/ahmedabad/nikol) all run IUI, with andrology and sonography in the same building, so the follicular scan, the semen wash and the insemination happen in one visit rather than three. Paldi also holds the [IVF](/treatments/ivf) laboratory, which matters if the IUI cycles do not work and the plan has to move on. Couples looking for the **best IUI centre in Ahmedabad** usually want that honesty about the next step, rather than an open-ended run of cycles. We explain it in full on our [IUI](/treatments/iui) page. You can see each centre, with maps, on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -105,7 +105,7 @@ export function iuiAhmedabad(): CityTreatmentView {
         "Mild male factor - a washed count that still clears the laboratory threshold",
         "Ovulation problems, including PCOS, once ovulation can be induced reliably",
         "Cervical factor, where the mucus or the cervix itself is the obstacle",
-        "Mild endometriosis, after the diagnosis has been confirmed",
+        "Mild [endometriosis](/treatments/endometriosis), after the diagnosis has been confirmed",
         "Couples using donor sperm, where the female side is normal",
         "Difficulty with intercourse or timing, including when one partner travels",
       ],
@@ -228,7 +228,7 @@ export function iuiMumbai(): CityTreatmentView {
     intro: [
       "An IUI cycle is three or four short appointments spread across one week, each timed to a scan rather than to your calendar. In most cities that is a minor inconvenience. In **Mumbai** it is the single thing that decides whether a couple completes the cycle properly or misses the trigger window - which is why we run five centres rather than one flagship.",
       "The treatment itself is the same everywhere: the semen sample is washed and concentrated in the laboratory, the poor-quality and non-motile fraction is removed, and what is left is placed directly into the uterus at the hour ovulation is expected. Fertilisation still happens inside the body. That is the whole difference between IUI and IVF, and it is why IUI costs a fraction of an IVF cycle and also why it will not rescue a blocked tube or a severely low count. Related reading: [IUI for Unexplained Infertility: How It Works and Why It's the Right First Step](/blogs/iui-for-unexplained-infertility).",
-      "Ghatkopar, Thane, Vile Parle, Borivali and Vashi each run IUI with andrology on site. Ghatkopar holds the IVF laboratory for the city, so if three IUI cycles do not work, the move to IVF does not mean starting again somewhere new with a fresh set of reports. If you are searching for the **best IUI doctor in Mumbai**, a useful question is how many cycles they would advise before moving on, and why. Full detail sits on our [IUI](/treatments/iui) page. Addresses and timings for all our centres are on the [Mumbai page](/locations/mumbai).",
+      "[Ghatkopar](/locations/mumbai/ghatkopar), [Thane](/locations/mumbai/thane), [Vile Parle](/locations/mumbai/vile-parle), [Borivali](/locations/mumbai/borivali) and [Vashi](/locations/mumbai/vashi) each run IUI with andrology on site. Ghatkopar holds the [IVF](/treatments/ivf) laboratory for the city, so if three IUI cycles do not work, the move to IVF does not mean starting again somewhere new with a fresh set of reports. If you are searching for the **best IUI doctor in Mumbai**, a useful question is how many cycles they would advise before moving on, and why. Full detail sits on our [IUI](/treatments/iui) page. Addresses and timings for all our centres are on the [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -287,7 +287,7 @@ export function iuiMumbai(): CityTreatmentView {
       blurb:
         "About three weeks from the first scan to the pregnancy test, of which four short visits fall inside one week.",
       steps: [
-        { title: "Consultation and reports", body: "Tubal patency, semen analysis and an assessment of ovarian reserve. If any of the three rules IUI out, we say so before a cycle is booked." },
+        { title: "Consultation and reports", body: "Tubal patency, semen analysis and an assessment of [ovarian reserve](/treatments/ovarian-reserve). If any of the three rules IUI out, we say so before a cycle is booked." },
         { title: "Baseline scan on day 2 or 3", body: "Confirms the ovaries are quiet and settles whether the cycle is natural, tablet-stimulated or injection-stimulated." },
         { title: "Follicle tracking from day 8", body: "Two or three short scans. The timing is fixed by the follicle, not by convenience - this is where a nearby centre earns its keep." },
         { title: "Trigger and insemination", body: "A trigger injection sets ovulation to a known hour. The sample is washed on site and placed in the uterus about 36 hours later, in a few painless minutes." },
@@ -398,7 +398,7 @@ export function iuiSurat(): CityTreatmentView {
     intro: [
       "Couples in **Surat** are often told that the serious fertility work happens in Ahmedabad and that the local option is a compromise. For [IUI](/treatments/iui) that is simply untrue. An IUI cycle is a laboratory sperm wash, a few follicle scans and a timed insemination - all of which run at Lal Darwaja to the institute's own protocol, at the institute's own price.",
       "What IUI does is narrow and worth stating plainly. The washed sample is concentrated, the non-motile fraction removed, and the result placed past the cervix at the hour ovulation is expected. Fertilisation then has to happen by itself, inside the body. So IUI helps where the obstacle is the journey - it does nothing for a blocked tube, and little for a count that collapses after washing. We cover this in more depth here: [IUI side effects on the body and emotions: A complete guide](/blogs/iui-side-effects-on-the-body-and-emotions-a-complete-guide).",
-      "Because the cycle is timed to your follicles rather than to a convenient date, three trips to Ahmedabad in one week is not a theoretical cost. Fares, a hotel, and days away from work routinely exceed the price of the procedure itself. Doing the same cycle at Lal Darwaja removes that line from your budget entirely. Couples looking for the **best IUI center in Surat** should still ask how ovulation is tracked and at what point the clinic would stop and recommend IVF. Every Bavishi centre in the city is listed on our [Surat page](/locations/surat).",
+      "Because the cycle is timed to your follicles rather than to a convenient date, three trips to Ahmedabad in one week is not a theoretical cost. Fares, a hotel, and days away from work routinely exceed the price of the procedure itself. Doing the same cycle at Lal Darwaja removes that line from your budget entirely. Couples looking for the **best IUI center in Surat** should still ask how ovulation is tracked and at what point the clinic would stop and recommend [IVF](/treatments/ivf). Every Bavishi centre in the city is listed on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -457,7 +457,7 @@ export function iuiSurat(): CityTreatmentView {
       blurb:
         "Three weeks start to finish, with the three or four visits that matter falling inside one week - all of them in Surat.",
       steps: [
-        { title: "Reports reviewed first", body: "Tubal patency, semen analysis and ovarian reserve. The decision on whether to do IUI at all is made here, before you have spent anything on a cycle." },
+        { title: "Reports reviewed first", body: "Tubal patency, semen analysis and [ovarian reserve](/treatments/ovarian-reserve). The decision on whether to do IUI at all is made here, before you have spent anything on a cycle." },
         { title: "Baseline scan, day 2 or 3", body: "Confirms the ovaries are quiet and fixes the stimulation plan for the month - natural, tablets or injections." },
         { title: "Follicle scans from day 8", body: "Two or three short visits. Each takes minutes, and you leave straight after." },
         { title: "Trigger, then insemination", body: "The trigger injection sets ovulation to a known hour. The sample is washed in our andrology laboratory and placed in the uterus about 36 hours later." },
@@ -504,7 +504,7 @@ export function iuiSurat(): CityTreatmentView {
       },
       {
         q: "What happens if IUI does not work?",
-        a: "We reassess rather than repeat. That usually means reviewing the tubal and semen findings again, and discussing IVF with ICSI where the male factor is the limiting one. Lal Darwaja handles the consultation and work-up for that too; only the most complex laboratory work would involve the Ahmedabad unit.",
+        a: "We reassess rather than repeat. That usually means reviewing the tubal and semen findings again, and discussing IVF with [ICSI](/treatments/icsi) where the male factor is the limiting one. Lal Darwaja handles the consultation and work-up for that too; only the most complex laboratory work would involve the Ahmedabad unit.",
       },
     ],
 

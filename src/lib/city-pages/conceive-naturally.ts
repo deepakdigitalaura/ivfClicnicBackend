@@ -111,7 +111,7 @@ export function naturalAhmedabad(): CityTreatmentView {
         "Six months of trying at 35 or above",
         "Three to six months of trying at 38 or above",
         "Irregular cycles, or fewer than eight periods a year, at any stage",
-        "Severe period pain or a known diagnosis of endometriosis",
+        "Severe period pain or a known diagnosis of [endometriosis](/treatments/endometriosis)",
         "Two or more miscarriages",
         "A known male factor, previous testicular surgery or undescended testis",
         "Previous pelvic infection, pelvic surgery or appendicitis with peritonitis",
@@ -156,7 +156,7 @@ export function naturalAhmedabad(): CityTreatmentView {
       { q: "Which supplements should I take?", a: "Folic acid before conception and in early pregnancy, which is well established - though its purpose is preventing neural tube defects rather than improving conception. Beyond that, and correcting any identified deficiency such as vitamin D or iron, the evidence for fertility supplements is weak. We will not sell you a stack." },
       { q: "Can stress stop me conceiving?", a: "Severe stress can disturb ovulation, and the pressure of scheduled intercourse genuinely affects some couples' ability to have it at all. But ordinary life stress is not why most people do not conceive, and being told to relax - by a relative in Ahmedabad or by a doctor - is unhelpful as well as inaccurate." },
       { q: "How can I conceive naturally with PCOS?", a: "The obstacle in PCOS is usually that ovulation is not happening regularly, so timing advice alone will not solve it. Where BMI is raised, a five to ten per cent weight reduction restores ovulation in a meaningful proportion of women. Where it does not, ovulation induction with letrozole is simple, well evidenced and not the same thing as IVF." },
-      { q: "Should we come in even if it has only been a few months?", a: "If you are under 35 with regular cycles and none of the risk factors, probably not - we would tell you to keep trying, and that is a fair answer. Come sooner if cycles are irregular, if you are 35 or above, if periods are very painful, or if there has been previous pelvic surgery or infection. For reference, a consultation including personalised medicines is ₹6,500, and it can be booked at Paldi, Sindhu Bhavan Road or Nikol - so being told to carry on trying is not an expensive answer to get." },
+      { q: "Should we come in even if it has only been a few months?", a: "If you are under 35 with regular cycles and none of the risk factors, probably not - we would tell you to keep trying, and that is a fair answer. Come sooner if cycles are irregular, if you are 35 or above, if periods are very painful, or if there has been previous pelvic surgery or infection. For reference, a consultation including personalised medicines is ₹6,500, and it can be booked at Paldi, [Sindhu Bhavan Road](/locations/ahmedabad/sindhu-bhavan-road) or [Nikol](/locations/ahmedabad/nikol) - so being told to carry on trying is not an expensive answer to get." },
     ],
 
     cta: {
@@ -226,7 +226,7 @@ export function naturalMumbai(): CityTreatmentView {
     intro: [
       "Advice to try for twelve months before seeking help is sound, and it is sound for a specific group: couples under thirty-five with regular cycles and nothing in the history to suggest a problem. For them, most conceptions happen within a year, and investigating earlier mostly produces anxiety and unnecessary tests. The difficulty is that the same advice is repeated to everyone, including people for whom twelve months is a significant proportion of the time they have left.",
       "Female fertility declines gradually through the thirties and more steeply after about thirty-seven, driven by both the number and the chromosomal quality of the remaining eggs. A woman of thirty-eight who waits a full year before being assessed, then takes three months to complete investigations and another few months to begin treatment, is close to forty before anything happens. Nothing has been done wrong at any single step. The cumulative effect is still substantial, and it is the commonest avoidable loss in fertility care - not a wrong treatment, just a slow start. We cover this in more depth here: [Blocked Fallopian Tubes: How They're Diagnosed and Treated](/blogs/blocked-fallopian-tubes-diagnosis-treatment).",
-      "So the useful adjustment is to scale the waiting period to age. Twelve months under thirty-five. Six months at thirty-five and over. Three to six months at thirty-eight and above. Immediately, at any age, if cycles are irregular, periods are severely painful, there have been two or more miscarriages, or there is a known male factor or a history of pelvic surgery or infection. None of that means starting treatment - a first assessment is a few tests and a conversation, and for many couples the result is reassurance and a recommendation to keep trying. The five **Mumbai** centres at Ghatkopar, Thane, Vile Parle, Borivali and Vashi make that first step easy to fit around work, which is usually what delays it. See our [natural conception](/treatments/conceive-naturally) page for the full picture. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
+      "So the useful adjustment is to scale the waiting period to age. Twelve months under thirty-five. Six months at thirty-five and over. Three to six months at thirty-eight and above. Immediately, at any age, if cycles are irregular, periods are severely painful, there have been two or more miscarriages, or there is a known male factor or a history of pelvic surgery or infection. None of that means starting treatment - a first assessment is a few tests and a conversation, and for many couples the result is reassurance and a recommendation to keep trying. The five **Mumbai** centres at [Ghatkopar](/locations/mumbai/ghatkopar), [Thane](/locations/mumbai/thane), [Vile Parle](/locations/mumbai/vile-parle), [Borivali](/locations/mumbai/borivali) and [Vashi](/locations/mumbai/vashi) make that first step easy to fit around work, which is usually what delays it. See our [natural conception](/treatments/conceive-naturally) page for the full picture. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -268,7 +268,7 @@ export function naturalMumbai(): CityTreatmentView {
         "Six months of trying at 35 or above",
         "Three to six months of trying at 38 or above",
         "Irregular cycles or fewer than eight periods a year, at any age",
-        "Severe period pain, or diagnosed endometriosis",
+        "Severe period pain, or diagnosed [endometriosis](/treatments/endometriosis)",
         "Two or more miscarriages",
         "A previous abnormal semen analysis",
         "Previous pelvic surgery, pelvic infection or ruptured appendix",
@@ -285,7 +285,7 @@ export function naturalMumbai(): CityTreatmentView {
         { title: "Ovarian reserve", body: "AMH and an antral follicle count. Not a measure of whether you will conceive naturally, but important for knowing how much time there is." },
         { title: "Semen analysis", body: "Quick, non-invasive, and responsible for a substantial share of all infertility. It should be among the first tests done, not the last." },
         { title: "Tubal assessment where indicated", body: "Usually after the simpler tests, and particularly where there is a history of pelvic infection or surgery." },
-        { title: "The honest recommendation", body: "Which may well be to keep trying for a defined further period. Where treatment is advised, the simplest effective option comes first - not IVF by default." },
+        { title: "The honest recommendation", body: "Which may well be to keep trying for a defined further period. Where treatment is advised, the simplest effective option comes first - not [IVF](/treatments/ivf) by default." },
       ],
     },
     cost: {
@@ -426,7 +426,7 @@ export function naturalSurat(): CityTreatmentView {
         "Twelve months of trying under the age of 35",
         "Six months of trying at 35 or above",
         "Irregular cycles or fewer than eight periods a year",
-        "Severe period pain or a diagnosis of endometriosis",
+        "Severe period pain or a diagnosis of [endometriosis](/treatments/endometriosis)",
         "Two or more miscarriages",
         "Previous pelvic infection, pelvic surgery or a ruptured appendix",
         "A husband with previous testicular surgery, injury or undescended testis",
@@ -465,7 +465,7 @@ export function naturalSurat(): CityTreatmentView {
 
     faqHeading: "Conceiving Naturally in Surat - Frequently Asked Questions",
     faqs: [
-      { q: "Which tests should we have first in Surat?", a: "Four, and they can be completed at Lal Darwaja in about two weeks: confirmation that she is ovulating, her ovarian reserve on AMH with a follicle count, his semen analysis, and tubal patency where the history suggests it. That short list separates the couples who need nothing at all from those who need something simple, and it is the reason we do not start with an opinion." },
+      { q: "Which tests should we have first in Surat?", a: "Four, and they can be completed at Lal Darwaja in about two weeks: confirmation that she is ovulating, her [ovarian reserve](/treatments/ovarian-reserve) on AMH with a follicle count, his semen analysis, and tubal patency where the history suggests it. That short list separates the couples who need nothing at all from those who need something simple, and it is the reason we do not start with an opinion." },
       { q: "Does my husband need to be tested if he is healthy?", a: "Yes. Male factor contributes to a third to a half of all cases, and there are usually no symptoms at all - a man with a very low count feels entirely well. The test is one visit, requires no procedure, and skipping it is the commonest reason couples spend months investigating only one partner." },
       { q: "We conceived before without difficulty. Why is it not happening now?", a: "Secondary infertility is as common as primary and is taken less seriously - by families, and sometimes by clinics. The usual explanations are simply that time has passed, since both ovarian reserve and sperm parameters move with it, or that something has changed since: a caesarean or other pelvic surgery, an infection, a miscarriage with curettage, weight gain, or a new medical problem. A previous pregnancy is reassuring about your anatomy at that time. It is not evidence about now, and the same four tests apply." },
       { q: "Can I conceive naturally with endometriosis?", a: "Many women do. It depends on the stage and on whether the tubes and ovaries are affected. Both the staging scan and the AMH can be done at Lal Darwaja, and the decision about how long to keep trying should be made with those two things known rather than by waiting indefinitely and hoping." },

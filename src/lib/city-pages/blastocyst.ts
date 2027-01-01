@@ -42,7 +42,7 @@ export function blastoAhmedabad(): CityTreatmentView {
     intro: [
       "A day-3 embryo has around eight cells and, honestly, looks much like its neighbours. A blastocyst - day 5 or 6 - has differentiated into an inner cell mass that becomes the baby and a trophectoderm that becomes the placenta, with a fluid cavity between them. Two more days of culture is two more days of information, and the embryos that stall in between were never going to implant.",
       "That self-selection is the real argument for blastocyst transfer. It allows a single embryo to be transferred with confidence, which is how a twin pregnancy - the commonest serious complication of IVF - is avoided. It also matches the natural timing: an embryo conceived in the body reaches the uterus at about day 5, not day 3. If you want to read further: [Who should consider a blastocyst transfer in IVF?](/blogs/who-should-consider-a-blastocyst-transfer-in-ivf).",
-      "The argument against is equally plain and we make it where it applies. If you have three embryos, culturing them to day 5 may leave you with one, or none, and transferring on day 3 would have given you a chance. At our **Ahmedabad** centres blastocyst culture and transfer is ₹20,000 to ₹30,000 on top of the IVF cycle, and the decision is made on day 3 with your actual embryo numbers in front of us. We explain it in full on our [Blastocyst Transfer](/treatments/blastocyst-transfer) page. You can see each centre, with maps, on our [Ahmedabad page](/locations/ahmedabad).",
+      "The argument against is equally plain and we make it where it applies. If you have three embryos, culturing them to day 5 may leave you with one, or none, and transferring on day 3 would have given you a chance. At our **Ahmedabad** centres blastocyst culture and transfer is ₹20,000 to ₹30,000 on top of the [IVF cycle](/treatments/ivf), and the decision is made on day 3 with your actual embryo numbers in front of us. We explain it in full on our [Blastocyst Transfer](/treatments/blastocyst-transfer) page. You can see each centre, with maps, on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -74,7 +74,7 @@ export function blastoAhmedabad(): CityTreatmentView {
         "A good number of fertilised eggs developing well on day 3",
         "Previous failed transfers of day-3 embryos",
         "A wish to transfer a single embryo and avoid twins",
-        "Cycles where embryos will be biopsied for PGT, which requires blastocyst stage",
+        "Cycles where embryos will be biopsied for [PGT](/treatments/pgt), which requires blastocyst stage",
         "Planned freeze-all cycles, where vitrification at blastocyst works well",
         "Younger patients with good embryo cohorts",
       ],
@@ -108,7 +108,7 @@ export function blastoAhmedabad(): CityTreatmentView {
 
     faqHeading: "Blastocyst Transfer in Ahmedabad - Common Questions",
     faqs: [
-      { q: "How much does blastocyst transfer cost in Ahmedabad?", a: "₹20,000 to ₹30,000 on top of the IVF cycle at Paldi, Sindhu Bhavan Road and Nikol. The IVF charge is ₹1,93,000 under 35, ₹2,17,000 from 35 to 40 and ₹2,41,000 over 40 with medicines and ICSI included. Freezing any surplus blastocysts is ₹17,000 per device for six months." },
+      { q: "How much does blastocyst transfer cost in Ahmedabad?", a: "₹20,000 to ₹30,000 on top of the IVF cycle at Paldi, [Sindhu Bhavan Road](/locations/ahmedabad/sindhu-bhavan-road) and [Nikol](/locations/ahmedabad/nikol). The IVF charge is ₹1,93,000 under 35, ₹2,17,000 from 35 to 40 and ₹2,41,000 over 40 with medicines and [ICSI](/treatments/icsi) included. Freezing any surplus blastocysts is ₹17,000 per device for six months." },
       { q: "Is day 5 always better than day 3?", a: "No. It is better when you have enough embryos for selection to mean something. With two or three embryos, extended culture can leave you with nothing to transfer, and a day-3 transfer would have given you a chance. We decide on day 3 with your real numbers rather than promising day 5 in advance." },
       { q: "What proportion of embryos reach blastocyst?", a: "Typically a minority - it varies with egg quality and age, and we will give you a realistic expectation for your situation rather than an average. Embryos that stop between day 3 and day 5 would almost certainly not have implanted, so this is selection rather than loss, but it is still upsetting to watch and we prepare couples for it." },
       { q: "Does blastocyst transfer improve success rates?", a: "Per transfer, yes, because a better-selected embryo is being transferred. Per cycle started the advantage is smaller, since some cycles end with no blastocyst to transfer. That distinction is often blurred in advertising and we would rather state it." },
@@ -164,7 +164,7 @@ export function blastoMumbai(): CityTreatmentView {
     intro: [
       "For years the way to improve IVF odds was to transfer more embryos. It worked, and it produced a generation of twin pregnancies with all that they carry - prematurity, low birth weight, neonatal intensive care, higher maternal risk. Blastocyst culture is the main reason that trade-off is no longer necessary.",
       "By day 5 an embryo has either formed a blastocyst - a fluid cavity, an inner cell mass, an outer trophectoderm - or it has stopped. The ones that stop between day 3 and day 5 would not have implanted. So what looks like losing embryos is largely the laboratory revealing information you would otherwise have learnt two weeks later, through a negative test. Related reading: [The journey to blastocyst stage and Implantation: Understanding your chances and How Bavishi Fertility Institutes can help?](/blogs/the-journey-to-blastocyst-stage-and-implantation-understanding-your-chances-and-how-bavishi-fertility-institutes-can-help).",
-      "In **Mumbai** all embryo culture happens at our Ghatkopar laboratory, with monitoring at whichever of the five centres you use. Blastocyst culture and transfer is ₹20,000 to ₹30,000 on top of the IVF cycle. The decision is taken on day 3, when we know how many embryos you actually have - we will not promise day 5 before that. Full detail sits on our [Blastocyst Transfer](/treatments/blastocyst-transfer) page. Addresses and timings for all our centres are on the [Mumbai page](/locations/mumbai).",
+      "In **Mumbai** all embryo culture happens at our [Ghatkopar](/locations/mumbai/ghatkopar) laboratory, with monitoring at whichever of the five centres you use. Blastocyst culture and transfer is ₹20,000 to ₹30,000 on top of the [IVF cycle](/treatments/ivf). The decision is taken on day 3, when we know how many embryos you actually have - we will not promise day 5 before that. Full detail sits on our [Blastocyst Transfer](/treatments/blastocyst-transfer) page. Addresses and timings for all our centres are on the [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -196,7 +196,7 @@ export function blastoMumbai(): CityTreatmentView {
         "Several good-quality embryos still developing on day 3",
         "A previous unsuccessful day-3 transfer",
         "A clear wish to avoid a twin pregnancy",
-        "Any cycle involving PGT, where blastocyst biopsy is required",
+        "Any cycle involving [PGT](/treatments/pgt), where blastocyst biopsy is required",
         "Freeze-all plans, including where OHSS risk means no fresh transfer",
         "Younger patients whose embryos typically tolerate extended culture",
       ],
@@ -234,7 +234,7 @@ export function blastoMumbai(): CityTreatmentView {
       { q: "We lost embryos between day 3 and day 5. Would they have worked?", a: "Almost certainly not. An embryo that cannot reach blastocyst in good culture conditions does not have the developmental capacity to implant and continue. It is genuinely distressing to watch, and we try to prepare couples for the attrition - but the information arrived two weeks earlier than a negative test would have given it." },
       { q: "Why do you only transfer one blastocyst?", a: "Because the selection has already been done. Transferring two roughly doubles the twin risk without doubling the chance of a baby, and a twin pregnancy carries materially higher risks of prematurity and complications for mother and babies. Where we have a good blastocyst, one is the right number." },
       { q: "Is a fresh day-5 transfer better than a frozen one?", a: "Not necessarily. In many cycles, particularly where the stimulation has made the uterine lining less receptive or there is OHSS risk, vitrifying all blastocysts and transferring in a later natural or prepared cycle gives a better result. We decide that on your response, not on a fixed policy." },
-      { q: "Where are the embryos cultured?", a: "At the Ghatkopar embryology laboratory, where all our Mumbai embryology is centralised. Your scans and consultations can be at Thane, Vile Parle, Borivali or Vashi; the embryos stay in one controlled unit throughout." },
+      { q: "Where are the embryos cultured?", a: "At the Ghatkopar embryology laboratory, where all our Mumbai embryology is centralised. Your scans and consultations can be at Thane, [Vile Parle](/locations/mumbai/vile-parle), [Borivali](/locations/mumbai/borivali) or [Vashi](/locations/mumbai/vashi); the embryos stay in one controlled unit throughout." },
       { q: "Can we decide day 5 in advance?", a: "We plan for it, but we do not commit before day 3. Committing in advance would mean continuing extended culture in a cycle where it is clearly the wrong choice, and that is how couples end up with nothing to transfer." },
     ],
 
@@ -298,7 +298,7 @@ export function blastoSurat(): CityTreatmentView {
     why: {
       heading: "Day 5 in Surat, Without Travelling",
       cards: [
-        { title: "Identical price, identical protocol", body: "₹20,000 to ₹30,000 above IVF at Lal Darwaja, exactly as at Paldi and Ghatkopar - with the institute's own culture media and conditions." },
+        { title: "Identical price, identical protocol", body: "₹20,000 to ₹30,000 above [IVF](/treatments/ivf) at Lal Darwaja, exactly as at Paldi and Ghatkopar - with the institute's own culture media and conditions." },
         { title: "Embryos should not travel", body: "Extended culture needs uninterrupted, stable conditions. Running the whole cycle in one unit is better for the embryos than splitting it across cities." },
         { title: "The day-3 call is made honestly", body: "If your cohort is small, we will recommend transferring on day 3 rather than risk reaching day 5 with nothing - even though the earlier transfer costs us the extra charge." },
         { title: "One embryo, deliberately", body: "Where a good blastocyst is available we transfer one. Twins are not a bonus outcome; they are the main serious complication of IVF." },
@@ -318,7 +318,7 @@ export function blastoSurat(): CityTreatmentView {
         "Several embryos developing well at the day-3 assessment",
         "A previous day-3 transfer that did not succeed",
         "A plan to transfer a single embryo",
-        "Any cycle that includes PGT, where blastocyst biopsy is required",
+        "Any cycle that includes [PGT](/treatments/pgt), where blastocyst biopsy is required",
         "Freeze-all cycles, including where OHSS risk rules out a fresh transfer",
       ],
     },
@@ -351,7 +351,7 @@ export function blastoSurat(): CityTreatmentView {
 
     faqHeading: "Blastocyst Transfer in Surat - Common Questions",
     faqs: [
-      { q: "What does blastocyst transfer cost in Surat?", a: "₹20,000 to ₹30,000 on top of the IVF cycle at Lal Darwaja - the same as our Ahmedabad and Mumbai centres. The IVF charge is ₹1,93,000 under 35, ₹2,17,000 from 35 to 40 and ₹2,41,000 over 40 with medicines and ICSI included." },
+      { q: "What does blastocyst transfer cost in Surat?", a: "₹20,000 to ₹30,000 on top of the IVF cycle at Lal Darwaja - the same as our Ahmedabad and Mumbai centres. The IVF charge is ₹1,93,000 under 35, ₹2,17,000 from 35 to 40 and ₹2,41,000 over 40 with medicines and [ICSI](/treatments/icsi) included." },
       { q: "Can day 5 transfer be done in Surat, or do we go to Ahmedabad?", a: "It is done here. Extended culture depends on incubators, media and a stable laboratory environment, all of which run to the institute's protocol at Lal Darwaja. Moving a cycle between cities is worse for embryos, not better, and the price is identical." },
       { q: "We only have three embryos. Should we wait for day 5?", a: "Probably not, and we would say so plainly. With a small cohort, extended culture carries a real chance of reaching day 5 with nothing to transfer. A day-3 transfer gives you a chance now. We make that call on day 3 with the actual report, not on a general policy." },
       { q: "Why did our embryos stop before day 5?", a: "Because they lacked the developmental capacity to continue - most often a chromosomal problem in the embryo itself, which becomes limiting at exactly this stage. It is not a sign that the culture failed. It is painful, and we would rather explain it properly than leave you to guess." },

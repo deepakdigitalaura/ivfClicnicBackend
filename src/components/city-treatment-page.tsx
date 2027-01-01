@@ -752,7 +752,7 @@ export function CityTreatmentPage({ view }: { view: CityTreatmentView }) {
         <SectionHead center eyebrow="Questions" title={v.faqHeading} />
         <div className="mx-auto mt-10 grid max-w-3xl gap-3">
           {v.faqs.map((f) => (
-            <Faq key={f.q} q={f.q} a={f.a} />
+            <Faq key={f.q} q={f.q} a={<Rich text={f.a} />} />
           ))}
         </div>
       </div>

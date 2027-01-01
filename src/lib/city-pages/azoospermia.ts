@@ -59,7 +59,7 @@ export function azooAhmedabad(): CityTreatmentView {
         { title: "A second sample before any plan", body: "One report is not a diagnosis. We repeat it with correct abstinence and full pellet examination before telling anyone they have no sperm." },
         { title: "Some causes are reversible", body: "Hypogonadotropic hypogonadism responds to hormone treatment. Certain obstructions can be corrected surgically. Treating the cause beats working around it." },
         { title: "Genetics matters here", body: "Karyotype and Y-microdeletion testing explain some cases, predict whether retrieval will succeed, and reveal findings a couple should know about before conceiving a son." },
-        { title: "Retrieval with ICSI when it is the answer", body: "Where sperm cannot reach the ejaculate, recovering it surgically and injecting it directly is well-established work - and it is done in the same unit as the IVF cycle." },
+        { title: "Retrieval with ICSI when it is the answer", body: "Where sperm cannot reach the ejaculate, recovering it surgically and injecting it directly is well-established work - and it is done in the same unit as the [IVF cycle](/treatments/ivf)." },
       ],
     },
 
@@ -79,7 +79,7 @@ export function azooAhmedabad(): CityTreatmentView {
         "Absent vas deferens on examination, which warrants cystic fibrosis gene testing",
         "A low testosterone with low gonadotropins - a treatable hormonal cause",
         "Chemotherapy, radiotherapy, mumps orchitis or undescended testes in the history",
-        "A varicocele on examination or ultrasound",
+        "A [varicocele](/treatments/varicocele) on examination or ultrasound",
       ],
     },
 
@@ -103,7 +103,7 @@ export function azooAhmedabad(): CityTreatmentView {
 
     faqHeading: "Azoospermia in Ahmedabad - Common Questions",
     faqs: [
-      { q: "Does zero sperm count mean we cannot have children?", a: "No, and this is the most important thing to say first. In obstructive azoospermia sperm is being produced normally and can almost always be recovered surgically for ICSI. Even in non-obstructive azoospermia, sperm is found in a meaningful proportion of men with micro-TESE. There are also cases with a hormonal cause that respond to medical treatment alone." },
+      { q: "Does zero sperm count mean we cannot have children?", a: "No, and this is the most important thing to say first. In obstructive azoospermia sperm is being produced normally and can almost always be recovered surgically for [ICSI](/treatments/icsi). Even in non-obstructive azoospermia, sperm is found in a meaningful proportion of men with micro-TESE. There are also cases with a hormonal cause that respond to medical treatment alone." },
       { q: "Can azoospermia be cured with medicine?", a: "Sometimes. Hypogonadotropic hypogonadism - where the pituitary is not signalling the testes - responds well to hormone treatment and sperm can return to the ejaculate. Most other causes do not respond to medication, and we would rather be straight about that than prescribe supplements indefinitely while your partner gets older." },
       { q: "Is it obstructive or non-obstructive in my case?", a: "That is what the work-up answers. Normal testicular volume with a normal FSH usually means obstruction; small testes with a high FSH usually means impaired production. Examination, ultrasound, hormone levels and sometimes genetic testing settle it, and the answer changes both the treatment and the odds." },
       { q: "Will my son inherit this?", a: "It depends on the cause, which is one reason genetic testing matters. Y-chromosome microdeletions are passed to sons conceived by ICSI, who will likely have the same problem. Congenital absence of the vas deferens is associated with cystic fibrosis gene mutations, so your partner should be tested too. We go through this properly before treatment rather than afterwards." },
@@ -159,7 +159,7 @@ export function azooMumbai(): CityTreatmentView {
     intro: [
       "The first question is whether the report is right. Azoospermia is diagnosed only after a second sample, produced with the correct abstinence period and examined properly - centrifuged, with the pellet inspected under high power. Samples are occasionally incomplete, or collected after too short or too long an interval, and both produce misleading results.",
       "The second is why. Obstruction - previous vasectomy, infection scarring, hernia surgery, congenitally absent vas deferens - means sperm is being made and cannot get out. Impaired production means the testis itself is not making it, from a hormonal, genetic, post-chemotherapy, post-infective or varicocele-related cause. Testicular volume, FSH, testosterone, scrotal ultrasound and genetic testing distinguish the two. Related reading: [Understanding male fertility: Azoospermia vs Oligospermia](/blogs/understanding-male-fertility-azoospermia-vs-oligospermia).",
-      "The third is whether sperm can still be found, which follows from the second. In obstruction it almost always can. In impaired production the chance is lower and depends on the specific cause, and the honest figure differs considerably between men. Our **Mumbai** centres run the work-up at Ghatkopar, Thane, Vile Parle, Borivali and Vashi, with retrieval procedures and the ICSI that follows performed at Ghatkopar. Full detail sits on our [Azoospermia Treatment](/treatments/azoospermia) page. Addresses and timings for all our centres are on the [Mumbai page](/locations/mumbai).",
+      "The third is whether sperm can still be found, which follows from the second. In obstruction it almost always can. In impaired production the chance is lower and depends on the specific cause, and the honest figure differs considerably between men. Our **Mumbai** centres run the work-up at [Ghatkopar](/locations/mumbai/ghatkopar), [Thane](/locations/mumbai/thane), [Vile Parle](/locations/mumbai/vile-parle), [Borivali](/locations/mumbai/borivali) and [Vashi](/locations/mumbai/vashi), with retrieval procedures and the [ICSI](/treatments/icsi) that follows performed at Ghatkopar. Full detail sits on our [Azoospermia Treatment](/treatments/azoospermia) page. Addresses and timings for all our centres are on the [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -203,7 +203,7 @@ export function azooMumbai(): CityTreatmentView {
       blurb: "Each step narrows what the next one needs to be.",
       steps: [
         { title: "Confirm with a second sample", body: "Correct abstinence, complete collection, centrifugation and pellet examination." },
-        { title: "Clinical examination", body: "Testicular volume, the vas deferens and epididymis, and any varicocele - much is settled here." },
+        { title: "Clinical examination", body: "Testicular volume, the vas deferens and epididymis, and any [varicocele](/treatments/varicocele) - much is settled here." },
         { title: "Hormones", body: "FSH, LH, testosterone and prolactin, which separate testicular failure from a pituitary cause." },
         { title: "Imaging and genetics", body: "Scrotal and, where indicated, transrectal ultrasound; karyotype and Y-microdeletion testing where production is in question." },
         { title: "The plan", body: "Medical treatment where the cause allows it, or surgical retrieval with ICSI timed to your partner's cycle." },
@@ -288,7 +288,7 @@ export function azooSurat(): CityTreatmentView {
       cards: [
         { title: "The assessment is the valuable part", body: "Confirming and classifying azoospermia needs a careful laboratory, an examination and the right blood tests - all available here, and all of it decides what follows." },
         { title: "We do not diagnose on one report", body: "A second properly processed sample comes before any conclusion. Nobody should be told they have no sperm on a single incomplete test." },
-        { title: "Treatable causes are looked for", body: "A pituitary cause responds to hormone treatment. A varicocele may be worth treating. These are found by examination and blood tests, not by assuming the worst." },
+        { title: "Treatable causes are looked for", body: "A pituitary cause responds to hormone treatment. A [varicocele](/treatments/varicocele) may be worth treating. These are found by examination and blood tests, not by assuming the worst." },
         { title: "Straight answers about the odds", body: "Where retrieval is unlikely to succeed, we will tell you so before you have paid for it, and discuss the alternatives properly." },
       ],
     },
@@ -321,7 +321,7 @@ export function azooSurat(): CityTreatmentView {
         { title: "Examination", body: "Testicular volume, vas deferens, epididymis and any varicocele - much of the answer is clinical." },
         { title: "Blood tests", body: "FSH, LH, testosterone and prolactin, distinguishing testicular failure from a pituitary cause." },
         { title: "Imaging and genetics where needed", body: "Scrotal ultrasound; karyotype and Y-microdeletion testing when production is in question." },
-        { title: "Decide the route", body: "Medical treatment where the cause permits, or surgical retrieval with ICSI planned around your partner's cycle." },
+        { title: "Decide the route", body: "Medical treatment where the cause permits, or surgical retrieval with [ICSI](/treatments/icsi) planned around your partner's cycle." },
       ],
     },
 

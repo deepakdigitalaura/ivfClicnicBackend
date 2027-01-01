@@ -17,6 +17,7 @@
  * ===================================================================== */
 
 import Image from "next/image";
+import { Rich } from "@/components/rich-copy";
 import {
   MapPin, Phone, Clock, ShieldCheck, FlaskConical, CheckCircle2,
   ArrowRight, Stethoscope, ChevronRight, ExternalLink, Navigation, Quote,
@@ -615,7 +616,7 @@ export function WhyCards({ v }: { v: V }) {
           <StaggerItem key={c.title}>
             <div className="h-full rounded-[var(--ct-r2,1rem)] border border-border bg-[color:var(--color-card)] p-6 shadow-soft">
               <h3 className="text-base font-semibold text-[color:var(--plum)]">{c.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{c.body}</p>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground"><Rich text={c.body} /></p>
             </div>
           </StaggerItem>
         ))}
@@ -649,7 +650,7 @@ export function WhySplitList({ v }: { v: V }) {
               </span>
               <div>
                 <h3 className="text-base font-semibold text-[color:var(--plum)]">{c.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{c.body}</p>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground"><Rich text={c.body} /></p>
               </div>
             </div>
           </StaggerItem>
@@ -676,7 +677,7 @@ export function WhyBand({ v }: { v: V }) {
           <StaggerItem key={c.title}>
             <div className="h-full bg-[color:var(--plum)] p-6">
               <h3 className="text-base font-semibold text-white">{c.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-white/70">{c.body}</p>
+              <p className="mt-3 text-sm leading-relaxed text-white/70"><Rich text={c.body} /></p>
             </div>
           </StaggerItem>
         ))}
@@ -690,7 +691,7 @@ export function WhyBand({ v }: { v: V }) {
 export function ProcessCards({ v }: { v: V }) {
   return (
     <Shell tone="rose">
-      <SectionHead eyebrow="Step by step" title={v.process.heading} subtitle={v.process.blurb} />
+      <SectionHead eyebrow="Step by step" title={v.process.heading} subtitle={<Rich text={v.process.blurb} />} />
       <Stagger className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
         {v.process.steps.map((s, i) => (
           <StaggerItem key={s.title}>
@@ -699,7 +700,7 @@ export function ProcessCards({ v }: { v: V }) {
                 {i + 1}
               </span>
               <h3 className="mt-4 text-base font-semibold text-[color:var(--plum)]">{s.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.body}</p>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground"><Rich text={s.body} /></p>
             </div>
           </StaggerItem>
         ))}
@@ -712,7 +713,7 @@ export function ProcessCards({ v }: { v: V }) {
 export function ProcessTimeline({ v }: { v: V }) {
   return (
     <Shell tone="white">
-      <SectionHead center eyebrow="Step by step" title={v.process.heading} subtitle={v.process.blurb} />
+      <SectionHead center eyebrow="Step by step" title={v.process.heading} subtitle={<Rich text={v.process.blurb} />} />
       <div className="relative mx-auto mt-12 max-w-3xl pl-10">
         <span className="absolute left-[15px] top-2 bottom-2 w-px bg-border" aria-hidden />
         <div className="space-y-8">
@@ -723,7 +724,7 @@ export function ProcessTimeline({ v }: { v: V }) {
                   {i + 1}
                 </span>
                 <h3 className="text-base font-semibold text-[color:var(--plum)]">{s.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.body}</p>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground"><Rich text={s.body} /></p>
               </div>
             </Reveal>
           ))}
@@ -737,7 +738,7 @@ export function ProcessTimeline({ v }: { v: V }) {
 export function ProcessStepper({ v }: { v: V }) {
   return (
     <Shell tone="ivory">
-      <SectionHead eyebrow="Step by step" title={v.process.heading} subtitle={v.process.blurb} />
+      <SectionHead eyebrow="Step by step" title={v.process.heading} subtitle={<Rich text={v.process.blurb} />} />
       <Stagger className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
         {v.process.steps.map((s, i) => (
           <StaggerItem key={s.title}>
@@ -746,7 +747,7 @@ export function ProcessStepper({ v }: { v: V }) {
                 {String(i + 1).padStart(2, "0")}
               </span>
               <h3 className="mt-3 text-sm font-semibold text-[color:var(--plum)]">{s.title}</h3>
-              <p className="mt-2 text-[13px] leading-relaxed text-muted-foreground">{s.body}</p>
+              <p className="mt-2 text-[13px] leading-relaxed text-muted-foreground"><Rich text={s.body} /></p>
             </div>
           </StaggerItem>
         ))}
@@ -775,7 +776,7 @@ export function CostTable({ v }: { v: V }) {
   if (!v.cost) return null;
   return (
     <Shell id="cost" tone="white">
-      <SectionHead eyebrow="Cost" title={v.cost.heading} subtitle={v.cost.blurb} />
+      <SectionHead eyebrow="Cost" title={v.cost.heading} subtitle={<Rich text={v.cost.blurb} />} />
       <Reveal delay={0.1}>
         <div className="mx-auto mt-10 max-w-3xl overflow-hidden rounded-[var(--ct-r2,1rem)] border border-border bg-[color:var(--color-card)] shadow-soft">
           <table className="w-full text-left">
@@ -813,7 +814,7 @@ export function CostCards({ v }: { v: V }) {
   if (!v.cost) return null;
   return (
     <Shell id="cost" tone="rose">
-      <SectionHead center eyebrow="Cost" title={v.cost.heading} subtitle={v.cost.blurb} />
+      <SectionHead center eyebrow="Cost" title={v.cost.heading} subtitle={<Rich text={v.cost.blurb} />} />
       <Stagger className={`mt-10 grid gap-5 ${bandCols(v.cost.bands.length)}`}>
         {v.cost.bands.map((b) => (
           <StaggerItem key={b.label}>
@@ -845,7 +846,7 @@ export function CostPanel({ v }: { v: V }) {
         <h2 className="mt-3 max-w-3xl font-display text-3xl leading-tight text-[color:var(--plum)] md:text-4xl">
           {v.cost.heading}
         </h2>
-        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">{v.cost.blurb}</p>
+        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground"><Rich text={v.cost.blurb} /></p>
       </Reveal>
 
       <Reveal delay={0.1}>
@@ -884,7 +885,7 @@ export function CostPanel({ v }: { v: V }) {
 export function AreasChips({ v }: { v: V }) {
   return (
     <Shell tone="plain">
-      <SectionHead eyebrow="Local" title={v.areasServed.heading} subtitle={v.areasServed.blurb} />
+      <SectionHead eyebrow="Local" title={v.areasServed.heading} subtitle={<Rich text={v.areasServed.blurb} />} />
       <Reveal delay={0.1}>
         <div className="mt-8 rounded-[var(--ct-r3,1.5rem)] border border-border bg-white p-6 shadow-soft md:p-8">
           <h3 className="flex items-center gap-2 text-sm font-semibold text-[color:var(--plum)]">
@@ -916,7 +917,7 @@ export function AreasChips({ v }: { v: V }) {
 export function AreasGrouped({ v }: { v: V }) {
   return (
     <Shell tone="ivory">
-      <SectionHead eyebrow="Local" title={v.areasServed.heading} subtitle={v.areasServed.blurb} />
+      <SectionHead eyebrow="Local" title={v.areasServed.heading} subtitle={<Rich text={v.areasServed.blurb} />} />
       <Stagger className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
         {v.centres.map((c) => (
           <StaggerItem key={c.href}>
@@ -948,7 +949,7 @@ export function AreasBand({ v }: { v: V }) {
           <h2 className="max-w-3xl font-display text-2xl leading-snug text-[color:var(--plum)] md:text-3xl">
             {v.areasServed.heading}
           </h2>
-          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">{v.areasServed.blurb}</p>
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground"><Rich text={v.areasServed.blurb} /></p>
         </Reveal>
         <Reveal delay={0.08}>
           <p className="mt-7 text-[15px] leading-loose text-[color:var(--plum)]">
@@ -969,13 +970,13 @@ export function EligibilityChecklist({ v }: { v: V }) {
   return (
     <Shell tone="ivory">
       <div className="mx-auto max-w-3xl">
-        <SectionHead center eyebrow="Is it for you?" title={v.eligibility.heading} subtitle={v.eligibility.intro} />
+        <SectionHead center eyebrow="Is it for you?" title={v.eligibility.heading} subtitle={<Rich text={v.eligibility.intro} />} />
         <Stagger className="mt-9 space-y-3">
           {v.eligibility.items.map((i) => (
             <StaggerItem key={i}>
               <div className="flex gap-3 rounded-[var(--ct-r2,1rem)] border border-border bg-white px-5 py-4 shadow-soft">
                 <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[color:var(--rose)]" />
-                <p className="text-sm leading-relaxed text-muted-foreground">{i}</p>
+                <p className="text-sm leading-relaxed text-muted-foreground"><Rich text={i} /></p>
               </div>
             </StaggerItem>
           ))}
@@ -996,14 +997,14 @@ export function EligibilitySplit({ v }: { v: V }) {
         <h2 className="mt-4 max-w-3xl font-display text-3xl leading-tight text-[color:var(--plum)] md:text-4xl">
           {v.eligibility.heading}
         </h2>
-        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">{v.eligibility.intro}</p>
+        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground"><Rich text={v.eligibility.intro} /></p>
       </Reveal>
       <Stagger className="mt-8 grid gap-3 md:grid-cols-2">
         {v.eligibility.items.map((i) => (
           <StaggerItem key={i}>
             <div className="flex h-full gap-3 rounded-[var(--ct-r2,1rem)] border border-border bg-[color:var(--color-card)] px-5 py-4 shadow-soft">
               <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[color:var(--rose)]" />
-              <p className="text-sm leading-relaxed text-muted-foreground">{i}</p>
+              <p className="text-sm leading-relaxed text-muted-foreground"><Rich text={i} /></p>
             </div>
           </StaggerItem>
         ))}
@@ -1028,7 +1029,7 @@ export function EligibilityRail({ v }: { v: V }) {
             <h2 className="mt-4 font-display text-3xl leading-tight text-[color:var(--plum)] md:text-4xl">
               {v.eligibility.heading}
             </h2>
-            <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{v.eligibility.intro}</p>
+            <p className="mt-4 text-sm leading-relaxed text-muted-foreground"><Rich text={v.eligibility.intro} /></p>
           </div>
         </Reveal>
         <Stagger className="divide-y divide-border border-y border-border">
@@ -1038,7 +1039,7 @@ export function EligibilityRail({ v }: { v: V }) {
                 <span className="font-display text-sm text-[color:var(--rose)]">
                   {String(n + 1).padStart(2, "0")}
                 </span>
-                <p className="text-[15px] leading-relaxed text-[color:var(--plum)]">{i}</p>
+                <p className="text-[15px] leading-relaxed text-[color:var(--plum)]"><Rich text={i} /></p>
               </div>
             </StaggerItem>
           ))}

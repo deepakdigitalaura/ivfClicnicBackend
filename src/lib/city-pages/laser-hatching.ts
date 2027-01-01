@@ -78,8 +78,8 @@ export function laserAhmedabad(): CityTreatmentView {
         "A visibly thick zona pellucida on the embryo being transferred",
         "Maternal age over 37, where zona hardening is more common",
         "Previous failed transfers of good-quality embryos",
-        "A raised basal FSH or other marker of reduced ovarian reserve",
-        "Embryos that have been biopsied for PGT, where the zona is already breached",
+        "A raised basal FSH or other marker of reduced [ovarian reserve](/treatments/ovarian-reserve)",
+        "Embryos that have been biopsied for [PGT](/treatments/pgt), where the zona is already breached",
       ],
     },
 
@@ -111,7 +111,7 @@ export function laserAhmedabad(): CityTreatmentView {
 
     faqHeading: "Laser Hatching in Ahmedabad - Common Questions",
     faqs: [
-      { q: "How much does laser hatching cost in Ahmedabad?", a: "₹15,000 to ₹20,000 at all three Ahmedabad centres. It is performed inside an embryo transfer, so it is additional to the IVF cycle charge of ₹1,93,000 to ₹2,41,000 by age, or to the cost of a frozen embryo transfer cycle." },
+      { q: "How much does laser hatching cost in Ahmedabad?", a: "₹15,000 to ₹20,000 at all three Ahmedabad centres. It is performed inside an embryo transfer, so it is additional to the [IVF cycle](/treatments/ivf) charge of ₹1,93,000 to ₹2,41,000 by age, or to the cost of a frozen embryo transfer cycle." },
       { q: "Does assisted hatching improve the chance of pregnancy?", a: "In selected situations - frozen transfers, thick zona, older patients, previous failed transfers - there is reasonable evidence of benefit. Applied to every transfer regardless, the evidence does not support it. We would rather assess your embryo and tell you which group you are in." },
       { q: "Is the laser safe for the embryo?", a: "The pulse is very short, targeted at the zona rather than the cells, and delivered without anything touching the embryo. Performed by a trained embryologist on suitable equipment, it is considered safe. The risk comes from poor technique - an opening placed carelessly - which is why who does it matters." },
       { q: "Is hatching needed for every frozen transfer?", a: "Not automatically, although frozen transfers are where it is most often indicated, because vitrification and warming can harden the zona. The embryologist looks at the thawed embryo and decides. We do not add it to every FET as a matter of routine." },
@@ -167,7 +167,7 @@ export function laserMumbai(): CityTreatmentView {
     intro: [
       "An embryo cannot implant while it is still inside its shell. The zona pellucida has to thin and split so the blastocyst can expand out of it and attach to the endometrium, and that step happens around day 6 or 7 - usually after the embryo has been transferred, inside the uterus, where nobody can observe it.",
       "Where the zona is thickened or hardened, assisted hatching makes the escape easier. A laser pulse delivered through the microscope creates a small opening or thins a chosen point, without touching the embryo. It takes seconds and happens immediately before the transfer. We cover this in more depth here: [Risks and Benefits of laser assisted hatching in IVF](/blogs/risks-and-benefits-of-laser-assisted-hatching-in-ivf).",
-      "Where it genuinely helps is narrower than it is usually sold. Frozen embryos whose zona has hardened during vitrification and warming, older patients, embryos with a visibly thick zona, and couples whose good-quality embryos have repeatedly failed to implant. Outside those groups, it adds ₹15,000 to ₹20,000 to the bill for a benefit the evidence does not support. In **Mumbai** the procedure is performed at our Ghatkopar laboratory, where all our embryology is based. See our [Laser Hatching](/treatments/laser-hatching) page for the full picture. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
+      "Where it genuinely helps is narrower than it is usually sold. Frozen embryos whose zona has hardened during vitrification and warming, older patients, embryos with a visibly thick zona, and couples whose good-quality embryos have repeatedly failed to implant. Outside those groups, it adds ₹15,000 to ₹20,000 to the bill for a benefit the evidence does not support. In **Mumbai** the procedure is performed at our [Ghatkopar](/locations/mumbai/ghatkopar) laboratory, where all our embryology is based. See our [Laser Hatching](/treatments/laser-hatching) page for the full picture. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -200,7 +200,7 @@ export function laserMumbai(): CityTreatmentView {
         "A thick or irregular zona pellucida on inspection",
         "Women over 37",
         "Two or more failed transfers of good-quality embryos",
-        "Reduced ovarian reserve with a raised basal FSH",
+        "Reduced [ovarian reserve](/treatments/ovarian-reserve) with a raised basal FSH",
         "Embryos cultured in conditions known to harden the zona",
       ],
     },
@@ -233,7 +233,7 @@ export function laserMumbai(): CityTreatmentView {
 
     faqHeading: "Laser Hatching in Mumbai - Questions We Are Asked",
     faqs: [
-      { q: "What does laser hatching cost in Mumbai?", a: "₹15,000 to ₹20,000 at Ghatkopar, Thane, Vile Parle, Borivali and Vashi. It is performed during an embryo transfer, so it is in addition to the IVF cycle charge or the cost of a frozen transfer cycle." },
+      { q: "What does laser hatching cost in Mumbai?", a: "₹15,000 to ₹20,000 at Ghatkopar, Thane, [Vile Parle](/locations/mumbai/vile-parle), [Borivali](/locations/mumbai/borivali) and [Vashi](/locations/mumbai/vashi). It is performed during an embryo transfer, so it is in addition to the [IVF cycle](/treatments/ivf) charge or the cost of a frozen transfer cycle." },
       { q: "Our embryos were good but did not implant. Will hatching fix it?", a: "It might, if a hardened zona was the obstacle - but that is one possible cause among several. Endometrial receptivity, an undiagnosed polyp or adhesion, hydrosalpinx, and embryo genetics all cause the same picture. We would rather investigate properly than add a technique and hope." },
       { q: "Is hatching done on fresh or frozen transfers?", a: "Both are possible, but the indication is much stronger in frozen cycles because the zona can harden during vitrification and warming. Most of our assisted hatching is therefore in FET cycles." },
       { q: "Does the laser damage the embryo?", a: "Used correctly, no. The pulse is extremely brief, aimed at the shell rather than the cells, and the laser does not touch the embryo. The technique depends on the embryologist placing the opening correctly, which is why all our hatching is done by the Ghatkopar team." },
@@ -322,7 +322,7 @@ export function laserSurat(): CityTreatmentView {
         "A thick or hardened zona pellucida on inspection",
         "Maternal age over 37",
         "Previous failed transfers of good-quality embryos",
-        "Markers of reduced ovarian reserve",
+        "Markers of reduced [ovarian reserve](/treatments/ovarian-reserve)",
       ],
     },
 
@@ -354,7 +354,7 @@ export function laserSurat(): CityTreatmentView {
 
     faqHeading: "Laser Hatching in Surat - Common Questions",
     faqs: [
-      { q: "What does laser hatching cost in Surat?", a: "₹15,000 to ₹20,000 at Lal Darwaja, the same as our Ahmedabad and Mumbai centres. Because it is performed at the point of transfer, it is additional to the IVF cycle or frozen transfer cycle it forms part of." },
+      { q: "What does laser hatching cost in Surat?", a: "₹15,000 to ₹20,000 at Lal Darwaja, the same as our Ahmedabad and Mumbai centres. Because it is performed at the point of transfer, it is additional to the [IVF cycle](/treatments/ivf) or frozen transfer cycle it forms part of." },
       { q: "Is laser hatching available in Surat?", a: "Yes, at Lal Darwaja, using the institute's own equipment and protocol. There is no clinical or financial reason to travel for it - and the whole transfer cycle runs here anyway." },
       { q: "Will it help us after two failed transfers?", a: "It may, if the embryos were good and a hardened zona was the obstacle. But two failed transfers of good embryos also warrants a hysteroscopy, an assessment of the endometrium, and a conversation about embryo genetics. We would do that work rather than simply add hatching to the next attempt." },
       { q: "Does it hurt the embryo?", a: "No. The laser is non-contact, the pulse lasts a fraction of a second, and it is aimed at the shell rather than at the cells. Safety depends on technique and on where the opening is placed, which is why it is done by our embryology team rather than as a routine button-press." },
