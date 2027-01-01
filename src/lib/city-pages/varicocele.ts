@@ -40,7 +40,7 @@ export function varicoceleAhmedabad(): CityTreatmentView {
     intro: [
       "A varicocele is a collection of dilated veins in the scrotum, rather like varicose veins in the leg. Around fifteen per cent of all men have one and most of them father children without ever knowing it exists. Among men attending for infertility the proportion is considerably higher, which is what links the two - but having a varicocele does not by itself mean it is the reason you are not conceiving.",
       "The mechanism is temperature. Pooled blood warms the testis slightly, and sperm production is sensitive to even small sustained rises. That shows up as reduced count, reduced motility and poorer morphology, and sometimes as raised DNA fragmentation. The effect is greater with larger, clinically palpable varicoceles - which is precisely why grade matters and why a small one found incidentally on an ultrasound is usually not the explanation. If you want to read further: [Breaking free from varicocele pain: 3 Innovative ways to find relief](/blogs/breaking-free-from-varicocele-pain-3-innovative-ways-to-find-relief).",
-      "We assess it by examination first, with the man standing, and confirm with scrotal ultrasound. Then we look at what it is doing to the semen parameters, and we factor in your partner's age and ovarian reserve. Treatment takes about three to six months to show its effect on the sample, and that delay is the honest centre of the decision: it is time well spent at 28 and frequently time you do not have at 39. We explain it in full on our [Varicocele Treatment](/treatments/varicocele) page. You can see each centre, with maps, on our [Ahmedabad page](/locations/ahmedabad).",
+      "We assess it by examination first, with the man standing, and confirm with scrotal ultrasound. Then we look at what it is doing to the semen parameters, and we factor in your partner's age and [ovarian reserve](/treatments/ovarian-reserve). Treatment takes about three to six months to show its effect on the sample, and that delay is the honest centre of the decision: it is time well spent at 28 and frequently time you do not have at 39. We explain it in full on our [Varicocele Treatment](/treatments/varicocele) page. You can see each centre, with maps, on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -75,7 +75,7 @@ export function varicoceleAhmedabad(): CityTreatmentView {
         "A female partner young enough to afford the three to six month wait",
         "Persistent scrotal aching attributable to the varicocele",
         "Adolescents with a varicocele and demonstrably reduced testicular growth",
-        "Raised sperm DNA fragmentation alongside a palpable varicocele",
+        "Raised [sperm DNA fragmentation](/treatments/male-infertility) alongside a palpable varicocele",
       ],
     },
 
@@ -86,7 +86,7 @@ export function varicoceleAhmedabad(): CityTreatmentView {
         { title: "Clinical examination", body: "Examined standing and with a Valsalva manoeuvre, which is how varicoceles are graded. Testicular volume is measured on both sides." },
         { title: "Scrotal ultrasound", body: "Confirms the diagnosis, measures vein diameter and reflux, and documents any difference in testicular size." },
         { title: "Semen analysis and correlation", body: "Count, motility, morphology and, where indicated, DNA fragmentation - to establish whether the varicocele is actually doing anything." },
-        { title: "The decision", body: "Weighed against your partner's age and reserve. Where time is short, proceeding directly to IVF with ICSI is often the better route." },
+        { title: "The decision", body: "Weighed against your partner's age and reserve. Where time is short, proceeding directly to IVF with [ICSI](/treatments/icsi) is often the better route." },
         { title: "Treatment and reassessment", body: "Where treatment is chosen, the sample is reassessed at three to four months, since sperm take about seventy-four days to develop." },
       ],
     },
@@ -102,7 +102,7 @@ export function varicoceleAhmedabad(): CityTreatmentView {
       { q: "Does a varicocele always cause infertility?", a: "No. About fifteen per cent of men have one and most father children without difficulty. It becomes relevant when it is clinically palpable and the semen parameters are abnormal. A small varicocele found incidentally on ultrasound, with a normal semen report, is not the explanation for infertility and treating it will not help." },
       { q: "Will treatment improve my sperm count?", a: "In appropriately selected men - palpable varicocele, abnormal parameters - a meaningful proportion see improvement in count and motility, and some go on to conceive naturally. It is not universal, and we will not promise it. In men with normal parameters, or with only a subclinical varicocele, the evidence does not support it." },
       { q: "How long before we see a change?", a: "Three to six months, because sperm take around seventy-four days to develop and the testis needs time to recover. A retest before three months tells you very little. That delay is the main reason the decision depends on your partner's age." },
-      { q: "Should we treat the varicocele or go straight to IVF?", a: "It depends mainly on her age and ovarian reserve. If she is in her late twenties, treating first and allowing six months to a year is reasonable and may avoid IVF altogether. If she is approaching forty, the months cost more than the potential improvement is worth, and IVF with ICSI directly is usually the better decision." },
+      { q: "Should we treat the varicocele or go straight to IVF?", a: "It depends mainly on her age and ovarian reserve. If she is in her late twenties, treating first and allowing six months to a year is reasonable and may avoid [IVF](/treatments/ivf) altogether. If she is approaching forty, the months cost more than the potential improvement is worth, and IVF with ICSI directly is usually the better decision." },
       { q: "Is it painful?", a: "Most varicoceles cause no symptoms at all. Some cause a dull dragging ache, worse after standing for long periods or at the end of the day. Persistent pain is itself a reason to treat, independent of any fertility consideration." },
       { q: "Can a varicocele come back?", a: "Recurrence is possible, and the rate depends on the technique used. If parameters improve and then deteriorate again, we would re-examine and re-image rather than assume the original treatment holds indefinitely." },
     ],
@@ -155,7 +155,7 @@ export function varicoceleMumbai(): CityTreatmentView {
     intro: [
       "Varicoceles are among the most over-treated findings in male infertility. They are common, easy to see on an ultrasound, and the operation is straightforward - which means a great many men have one treated without anybody establishing that it was the problem. That is why our assessment starts with the examination rather than the scan report.",
       "What makes a varicocele clinically relevant is that it can be felt, and that the semen parameters are abnormal alongside it. The mechanism is temperature: pooled venous blood warms the testis, and sperm production is sensitive to small sustained rises in heat. That reduces count and motility, worsens morphology and can raise DNA fragmentation. A subclinical varicocele with a normal semen report is not doing any of that. Related reading: [Understanding varicocele: How serious is the diagnosis?](/blogs/understanding-varicocele-how-serious-is-the-diagnosis).",
-      "The second half of the decision is time. Treatment takes three to six months to show its effect, and then conception takes however long it takes. For a couple in their late twenties that is a reasonable investment and may avoid IVF entirely. For a woman approaching forty with declining reserve, it is usually the wrong trade, and going directly to IVF with ICSI - which works around the sperm problem rather than correcting it - is the better plan. We make that decision with both partners present. Full detail sits on our [Varicocele Treatment](/treatments/varicocele) page. Addresses and timings for all our centres are on the [Mumbai page](/locations/mumbai).",
+      "The second half of the decision is time. Treatment takes three to six months to show its effect, and then conception takes however long it takes. For a couple in their late twenties that is a reasonable investment and may avoid [IVF](/treatments/ivf) entirely. For a woman approaching forty with declining reserve, it is usually the wrong trade, and going directly to IVF with [ICSI](/treatments/icsi) - which works around the sperm problem rather than correcting it - is the better plan. We make that decision with both partners present. Full detail sits on our [Varicocele Treatment](/treatments/varicocele) page. Addresses and timings for all our centres are on the [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -187,7 +187,7 @@ export function varicoceleMumbai(): CityTreatmentView {
         "A varicocele palpable on clinical examination",
         "Abnormal semen parameters - count, motility or morphology",
         "At least a year of infertility without a dominant female factor",
-        "A partner whose age and ovarian reserve allow six months or more",
+        "A partner whose age and [ovarian reserve](/treatments/ovarian-reserve) allow six months or more",
         "Persistent scrotal pain attributable to the varicocele",
         "Reduced testicular volume on the affected side",
       ],
@@ -218,7 +218,7 @@ export function varicoceleMumbai(): CityTreatmentView {
       { q: "How long is the recovery?", a: "Varicocele treatment is a day procedure and most men return to desk work within a few days, avoiding heavy lifting and strenuous activity for two to three weeks. The fertility effect, if it comes, is at three to six months - the recovery and the benefit are on quite different timescales." },
       { q: "Does a varicocele affect testosterone?", a: "It can. Some men with a significant varicocele have lower testosterone, and treatment sometimes improves it. That is a secondary consideration in a fertility assessment, but it is worth measuring, particularly if there are symptoms of low testosterone alongside." },
       { q: "We are both 38. Should we still treat it?", a: "Probably not first. At 38 her ovarian reserve is the limiting factor and six months spent waiting for a semen parameter to improve is six months of declining egg quality. In that situation IVF with ICSI, which works around the sperm problem immediately, is usually the better decision - and we will tell you that even though it is the less surgical answer." },
-      { q: "Where is the assessment done?", a: "Examination, ultrasound and semen analysis can be arranged at Ghatkopar, Thane, Vile Parle, Borivali or Vashi. Any IVF cycle that follows runs at Ghatkopar, where the embryology laboratory is." },
+      { q: "Where is the assessment done?", a: "Examination, ultrasound and semen analysis can be arranged at Ghatkopar, Thane, [Vile Parle](/locations/mumbai/vile-parle), [Borivali](/locations/mumbai/borivali) or [Vashi](/locations/mumbai/vashi). Any IVF cycle that follows runs at Ghatkopar, where the embryology laboratory is." },
     ],
 
     cta: {
@@ -315,7 +315,7 @@ export function varicoceleSurat(): CityTreatmentView {
         { title: "Doppler ultrasound", body: "Confirms vein diameter and reflux and documents any size difference between the testes." },
         { title: "Semen analysis", body: "Count, motility and morphology, with DNA fragmentation where the history suggests it." },
         { title: "Partner assessment", body: "AMH, antral follicle count and age, because the time available is half of the decision." },
-        { title: "Treat or proceed", body: "Treatment with reassessment at three to four months, or straight to IVF with ICSI where time is short." },
+        { title: "Treat or proceed", body: "Treatment with reassessment at three to four months, or straight to IVF with [ICSI](/treatments/icsi) where time is short." },
       ],
     },
 
@@ -331,7 +331,7 @@ export function varicoceleSurat(): CityTreatmentView {
       { q: "Will it improve my sperm count?", a: "In men with a palpable varicocele and abnormal parameters, a meaningful proportion improve - but not all, and not predictably. The improvement appears at three to six months. In men with normal parameters or a subclinical varicocele, treatment has not been shown to help fertility." },
       { q: "I work long hours in a hot environment. Does that make it worse?", a: "It compounds the same mechanism. A varicocele raises scrotal temperature and so does sustained occupational heat - together the effect on sperm production is greater than either alone. Reducing heat exposure is worth doing regardless of whether the varicocele is treated." },
       { q: "How long is the recovery?", a: "It is a day procedure. Most men are back to light work within a few days and avoid heavy lifting for two to three weeks. The effect on the semen report, if there is one, comes months later - the two timescales are quite different." },
-      { q: "Should we just do IVF instead?", a: "If your partner's reserve is falling or she is in her late thirties, often yes - ICSI works around a poor sample immediately, where varicocele treatment asks you to wait six months for an uncertain improvement. If she is younger, treating first is reasonable and may avoid IVF altogether." },
+      { q: "Should we just do IVF instead?", a: "If your partner's reserve is falling or she is in her late thirties, often yes - ICSI works around a poor sample immediately, where varicocele treatment asks you to wait six months for an uncertain improvement. If she is younger, treating first is reasonable and may avoid [IVF](/treatments/ivf) altogether." },
       { q: "Can it be assessed in Surat?", a: "Yes - examination, Doppler ultrasound, semen analysis and your partner's assessment all run at Lal Darwaja. The clinical grading is the key step and there is no reason it should happen anywhere else." },
     ],
 

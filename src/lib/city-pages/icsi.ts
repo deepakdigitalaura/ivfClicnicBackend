@@ -48,7 +48,7 @@ export function icsiAhmedabad(): CityTreatmentView {
     intro: [
       "In conventional IVF the eggs and the prepared sperm are placed together in a dish and fertilisation is left to happen on its own. ICSI replaces that with a single deliberate act: one selected sperm is picked up in a glass needle finer than a hair and injected directly into the centre of one egg, under a microscope, by an embryologist. Everything else about the cycle - the stimulation, the egg collection, the transfer - stays the same.",
       "The reason to do it is almost always the semen report. When the count is low, motility is poor, morphology is abnormal, or DNA fragmentation is high, leaving fertilisation to chance wastes the eggs that were collected. ICSI is also used where sperm has been retrieved surgically, where a previous IVF cycle fertilised poorly or not at all, and in cycles where the embryos will be biopsied for genetic testing. We cover this in more depth here: [PICSI, IMSI, MACS & Spindle View ICSI: Which Technique, and When](/blogs/picsi-imsi-macs-spindle-view-icsi-compared).",
-      "On cost, the sheet is unambiguous and worth reading carefully: ICSI is listed at ₹30,000 and marked as included in the IVF charge at Paldi, Sindhu Bhavan Road and Nikol. So if your **Ahmedabad** cycle needs ICSI, the IVF figure you were quoted is the figure you pay. That is not universal - a low headline IVF price with ICSI billed separately is a common way for a quote to grow after you have committed. If you are comparing the **best ICSI centre in Ahmedabad**, the fee structure and the laboratory behind it are the two things worth asking about. See our [ICSI](/treatments/icsi) page for the full picture. Every Bavishi centre in the city is listed on our [Ahmedabad page](/locations/ahmedabad).",
+      "On cost, the sheet is unambiguous and worth reading carefully: ICSI is listed at ₹30,000 and marked as included in the [IVF](/treatments/ivf) charge at [Paldi](/locations/ahmedabad/paldi), [Sindhu Bhavan Road](/locations/ahmedabad/sindhu-bhavan-road) and [Nikol](/locations/ahmedabad/nikol). So if your **Ahmedabad** cycle needs ICSI, the IVF figure you were quoted is the figure you pay. That is not universal - a low headline IVF price with ICSI billed separately is a common way for a quote to grow after you have committed. If you are comparing the **best ICSI centre in Ahmedabad**, the fee structure and the laboratory behind it are the two things worth asking about. See our [ICSI](/treatments/icsi) page for the full picture. Every Bavishi centre in the city is listed on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -95,7 +95,7 @@ export function icsiAhmedabad(): CityTreatmentView {
         "Low sperm count (oligospermia), where too few sperm reach the egg unaided",
         "Poor motility (asthenospermia), where the sperm cannot complete the journey",
         "Abnormal morphology, where few sperm are structurally capable of fertilising",
-        "High sperm DNA fragmentation on a specialised test",
+        "High [sperm DNA fragmentation](/treatments/male-infertility) on a specialised test",
         "Sperm retrieved surgically through PESA, TESA, TESE or micro-TESE",
         "Failed or very low fertilisation in a previous conventional IVF cycle",
         "Cycles where embryos will be biopsied for PGT, which requires ICSI",
@@ -110,7 +110,7 @@ export function icsiAhmedabad(): CityTreatmentView {
       steps: [
         { title: "Stimulation and monitoring", body: "Nine to twelve days of injections with scans, exactly as in a standard IVF cycle, to bring a cohort of follicles to maturity." },
         { title: "Egg collection and sperm preparation", body: "Eggs are collected under sedation. The semen sample is produced or surgically retrieved the same morning, then washed and assessed." },
-        { title: "Selecting the sperm", body: "The embryologist examines the prepared sample at high magnification and selects individual sperm on motility and shape. Where indicated, PICSI, IMSI or spindle-view selection refines this further." },
+        { title: "Selecting the sperm", body: "The embryologist examines the prepared sample at high magnification and selects individual sperm on motility and shape. Where indicated, [PICSI](/treatments/picsi), [IMSI](/treatments/imsi) or spindle-view selection refines this further." },
         { title: "The injection", body: "Each mature egg is held steady and a single sperm is injected into its cytoplasm. This is done one egg at a time, by hand, on a micromanipulation rig." },
         { title: "Fertilisation check and culture", body: "Fertilisation is confirmed the next morning. Embryos are cultured to day 3 or day 5 before transfer or freezing." },
       ],
@@ -220,7 +220,7 @@ export function icsiMumbai(): CityTreatmentView {
     intro: [
       "Most couples who end up at an ICSI page arrived through a semen report. The numbers on it - count, motility, morphology, sometimes DNA fragmentation - are what decide whether fertilisation can be left to happen in a dish or has to be performed deliberately, one egg and one sperm at a time, under a micromanipulator.",
       "Two things about ICSI in **Mumbai** are worth being blunt about. The first is that it is not an upgrade: injecting sperm into eggs that would have fertilised anyway does not produce better embryos, so a clinic that applies ICSI to every cycle is not being more thorough. The second is the bill. On our cost sheet ICSI is ₹30,000 and marked as included in the IVF charge at all five Mumbai centres - so a cycle that turns out to need it costs what you were quoted. If you want to read further: [IVF vs ICSI: Why We Use ICSI for All Patients — and the Male Partner's Role](/blogs/ivf-vs-icsi-why-we-use-icsi-and-the-male-partners-role).",
-      "Consultation, scans and monitoring run at Ghatkopar, Thane, Vile Parle, Borivali and Vashi. The embryology work - the injection itself, the fertilisation check and the culture - is centralised at the Ghatkopar laboratory, which is the right way round: you travel locally for the many short visits and the delicate work stays in one controlled unit. Couples comparing the **best ICSI centre in Mumbai** should ask where the embryology is actually done, because the address you visit and the laboratory that handles your eggs are not always the same place. We explain it in full on our [ICSI](/treatments/icsi) page. You can see each centre, with maps, on our [Mumbai page](/locations/mumbai).",
+      "Consultation, scans and monitoring run at [Ghatkopar](/locations/mumbai/ghatkopar), [Thane](/locations/mumbai/thane), [Vile Parle](/locations/mumbai/vile-parle), [Borivali](/locations/mumbai/borivali) and [Vashi](/locations/mumbai/vashi). The embryology work - the injection itself, the fertilisation check and the culture - is centralised at the Ghatkopar laboratory, which is the right way round: you travel locally for the many short visits and the delicate work stays in one controlled unit. Couples comparing the **best ICSI centre in Mumbai** should ask where the embryology is actually done, because the address you visit and the laboratory that handles your eggs are not always the same place. We explain it in full on our [ICSI](/treatments/icsi) page. You can see each centre, with maps, on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -243,7 +243,7 @@ export function icsiMumbai(): CityTreatmentView {
         },
         {
           title: "Selection techniques available when indicated",
-          body: "Where the sample warrants it, PICSI, IMSI and spindle-view ICSI refine which sperm is chosen and how the egg is entered. They are offered on the report, not sold as a premium tier.",
+          body: "Where the sample warrants it, [PICSI](/treatments/picsi), [IMSI](/treatments/imsi) and spindle-view ICSI refine which sperm is chosen and how the egg is entered. They are offered on the report, not sold as a premium tier.",
         },
         {
           title: "Surgical sperm is handled in house",
@@ -391,7 +391,7 @@ export function icsiSurat(): CityTreatmentView {
     intro: [
       "ICSI exists for one reason: some sperm cannot fertilise an egg unaided, however many of them are placed beside it. Rather than hope, an embryologist selects a single sperm, draws it into a needle a fraction of the width of a human hair, and injects it into the egg's cytoplasm. One egg, one sperm, one deliberate act, repeated for every mature egg collected.",
       "In **Surat** the question we are asked most is not what ICSI is but whether it is worth going to Ahmedabad for. For the ICSI decision itself, no. The indication comes from your semen analysis, and the price is identical: ₹30,000 on the cost sheet, included in the IVF charge at Lal Darwaja just as at Paldi. Three weeks of travel buys you nothing except fares and time away from work. Related reading: [ICSI vs IVF: Do you actually need ICSI or is it being upsold to you?](/blogs/icsi-vs-ivf-do-you-actually-need-icsi-or-is-it-being-upsold-to-you).",
-      "What we will tell you honestly is that ICSI belongs inside an IVF cycle, so the conversation is never only about the injection. It is about whether IVF is the right route at all, whether your sample needs a selection technique such as PICSI or IMSI on top, and whether anything about the male side should be investigated before a cycle is booked. If you are looking for the **best ICSI centre in Surat**, those are the questions to take into the first consultation. Full detail sits on our [ICSI](/treatments/icsi) page. Addresses and timings for all our centres are on the [Surat page](/locations/surat).",
+      "What we will tell you honestly is that ICSI belongs inside an [IVF cycle](/treatments/ivf), so the conversation is never only about the injection. It is about whether IVF is the right route at all, whether your sample needs a selection technique such as [PICSI](/treatments/picsi) or [IMSI](/treatments/imsi) on top, and whether anything about the male side should be investigated before a cycle is booked. If you are looking for the **best ICSI centre in Surat**, those are the questions to take into the first consultation. Full detail sits on our [ICSI](/treatments/icsi) page. Addresses and timings for all our centres are on the [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -418,7 +418,7 @@ export function icsiSurat(): CityTreatmentView {
         },
         {
           title: "Straight advice about the male side",
-          body: "ICSI gets around a poor sample; it does not explain it. Where a varicocele, an infection or a hormonal cause is treatable, we would rather investigate it first than inject around it for three cycles.",
+          body: "ICSI gets around a poor sample; it does not explain it. Where a [varicocele](/treatments/varicocele), an infection or a hormonal cause is treatable, we would rather investigate it first than inject around it for three cycles.",
         },
       ],
     },
@@ -439,7 +439,7 @@ export function icsiSurat(): CityTreatmentView {
         "Poor motility, where sperm cannot reach or enter the egg",
         "Abnormal morphology on strict criteria",
         "High DNA fragmentation on a specialised sperm test",
-        "Sperm retrieved surgically in azoospermia",
+        "Sperm retrieved surgically in [azoospermia](/treatments/azoospermia)",
         "Previous poor or failed fertilisation in conventional IVF",
         "Cycles in which embryos will be genetically tested",
       ],

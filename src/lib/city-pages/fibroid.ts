@@ -77,7 +77,7 @@ export function fibroidAhmedabad(): CityTreatmentView {
         { title: "Position decides, not size", body: "A 2 cm submucosal fibroid affects implantation more than an 8 cm subserosal one. The classification comes first and it changes the recommendation completely." },
         { title: "The cavity is checked properly", body: "Where it matters, saline infusion sonography or hysteroscopy is used rather than relying on a standard scan, which cannot always distinguish a fibroid indenting the cavity from one lying next to it." },
         { title: "Most fibroids are left alone", body: "Removing a fibroid that was never affecting your fertility costs you an operation, a scar in the uterine wall and several months of waiting before you can try." },
-        { title: "Other causes are looked for in parallel", body: "A fibroid found on a scan is often incidental. Tubal patency, ovulation, ovarian reserve and a semen analysis are assessed alongside rather than after." },
+        { title: "Other causes are looked for in parallel", body: "A fibroid found on a scan is often incidental. Tubal patency, ovulation, [ovarian reserve](/treatments/ovarian-reserve) and a semen analysis are assessed alongside rather than after." },
       ],
     },
     whyBfi: {
@@ -140,7 +140,7 @@ export function fibroidAhmedabad(): CityTreatmentView {
       { q: "Will I need a caesarean after fibroid surgery?", a: "Often, where the surgery entered the full thickness of the uterine wall. It is not automatic and depends on the operation performed. It is worth knowing before consenting to surgery rather than discovering it in the third trimester." },
       { q: "Can fibroids be treated with medicine?", a: "Medication controls symptoms - particularly heavy bleeding - and can shrink fibroids temporarily. It is often the right first step for a woman in Ahmedabad who came in about her periods rather than about fertility. It does not remove them, and the effect generally reverses when treatment stops. Most hormonal options also prevent pregnancy, so they suit a woman managing bleeding rather than one trying to conceive." },
       { q: "Do fibroids grow back after removal?", a: "New fibroids can develop, and roughly a quarter of women have a recurrence over several years - which is why the follow-up scans matter and why they can be done at whichever of the three Ahmedabad centres is nearest. It is another reason to be selective about operating: a fibroid removed unnecessarily may simply be replaced by another one." },
-      { q: "Where should I have a fibroid assessed in Ahmedabad?", a: "Consultation and the initial scan run at Paldi, Sindhu Bhavan Road and Nikol. What actually decides the advice, though, is a cavity assessment - saline infusion sonography or hysteroscopy - and that is done at Paldi. It is a short outpatient test and it is the step most commonly skipped before a myomectomy is recommended, which is why we do it before giving an opinion on whether removal would help your fertility rather than afterwards." },
+      { q: "Where should I have a fibroid assessed in Ahmedabad?", a: "Consultation and the initial scan run at Paldi, [Sindhu Bhavan Road](/locations/ahmedabad/sindhu-bhavan-road) and [Nikol](/locations/ahmedabad/nikol). What actually decides the advice, though, is a cavity assessment - saline infusion sonography or hysteroscopy - and that is done at Paldi. It is a short outpatient test and it is the step most commonly skipped before a myomectomy is recommended, which is why we do it before giving an opinion on whether removal would help your fertility rather than afterwards." },
     ],
 
     cta: {
@@ -209,7 +209,7 @@ export function fibroidMumbai(): CityTreatmentView {
     intro: [
       "Most women who come to our **Mumbai** centres about fibroids have already been offered surgery. That is not a criticism of the clinicians who offered it: a [fibroid](/treatments/female-infertility) is visible, measurable and removable, and when a couple is not conceiving it is a satisfying thing to act on. But a fibroid being present is not evidence that it is the cause, and myomectomy is not a small undertaking - it means an operation, a scar in the uterine muscle, three to six months of waiting before trying again, and often a recommendation for caesarean delivery later.",
       "The test that settles it is a cavity assessment. Saline infusion sonography or hysteroscopy shows definitively whether the fibroid is distorting the inside of the uterus, and that single finding separates the fibroids that genuinely reduce implantation from those sitting harmlessly in or on the uterine wall. It is a short outpatient procedure. It is also, in our experience, the step most often skipped before a myomectomy is recommended. Related reading: [Fibroids in young women and Teenagers: Early Symptoms and Myths](/blogs/fibroids-in-young-women-and-teenagers-early-symptoms-and-myths).",
-      "So the [Mumbai](/locations/mumbai) consultation is deliberately a second look. What is the fibroid's position, has the cavity been imaged properly, and what else in the fertility picture has been examined? In a meaningful proportion of cases the cavity is clear, the real factor is elsewhere - tubal, ovulatory, male, or age-related - and the right move is fertility treatment with the fibroid left where it is. Where surgery is genuinely indicated, we say so and explain exactly what it buys. Consultations and scans run at Ghatkopar, Thane, Vile Parle, Borivali and Vashi, with laboratory and hysteroscopy work at Ghatkopar.",
+      "So the [Mumbai](/locations/mumbai) consultation is deliberately a second look. What is the fibroid's position, has the cavity been imaged properly, and what else in the fertility picture has been examined? In a meaningful proportion of cases the cavity is clear, the real factor is elsewhere - tubal, ovulatory, male, or age-related - and the right move is fertility treatment with the fibroid left where it is. Where surgery is genuinely indicated, we say so and explain exactly what it buys. Consultations and scans run at [Ghatkopar](/locations/mumbai/ghatkopar), [Thane](/locations/mumbai/thane), [Vile Parle](/locations/mumbai/vile-parle), [Borivali](/locations/mumbai/borivali) and [Vashi](/locations/mumbai/vashi), with laboratory and hysteroscopy work at Ghatkopar.",
     ],
 
     areasServed: {
@@ -222,7 +222,7 @@ export function fibroidMumbai(): CityTreatmentView {
       heading: "How the Myomectomy Decision Is Reviewed",
       cards: [
         { title: "The cavity is imaged before any operation is agreed", body: "Saline infusion sonography or hysteroscopy, not a standard scan. It is the finding that determines whether this fibroid has any bearing on implantation at all." },
-        { title: "The rest of the work-up is completed first", body: "Tubes, ovulation, ovarian reserve and a semen analysis. A fibroid is often the most visible finding rather than the operative one." },
+        { title: "The rest of the work-up is completed first", body: "Tubes, ovulation, [ovarian reserve](/treatments/ovarian-reserve) and a semen analysis. A fibroid is often the most visible finding rather than the operative one." },
         { title: "What surgery actually costs is spelled out", body: "Three to six months before trying again, a uterine scar, and frequently a caesarean recommendation. Those are real costs and they belong in the decision." },
         { title: "Where surgery is right, we say so", body: "A submucosal fibroid distorting the cavity should come out, and correcting it improves implantation enough to justify the wait. The recommendation follows the finding, not the reverse." },
       ],
@@ -255,7 +255,7 @@ export function fibroidMumbai(): CityTreatmentView {
         "Repeat myomectomy suggested after a previous one",
         "A fibroid found incidentally with normal periods and no symptoms",
         "Heavy bleeding with anaemia, where surgery may be justified on that basis alone",
-        "IVF planned with a fibroid whose relation to the cavity is unknown",
+        "[IVF](/treatments/ivf) planned with a fibroid whose relation to the cavity is unknown",
       ],
     },
 
@@ -414,7 +414,7 @@ export function fibroidSurat(): CityTreatmentView {
         { title: "Transvaginal ultrasound", body: "Every fibroid located, measured and described by position - submucosal, intramural or subserosal - rather than reported only as a size." },
         { title: "Cavity assessment where needed", body: "Saline infusion sonography or hysteroscopy when the scan cannot settle whether the cavity is involved." },
         { title: "Treating the anaemia", body: "Iron replacement started immediately where indicated, alongside medical control of the bleeding. This does not wait for the fertility decision." },
-        { title: "The fertility assessment", body: "Tubal patency, ovarian reserve, ovulation and a semen analysis, so the fibroid is judged in the context of everything else." },
+        { title: "The fertility assessment", body: "Tubal patency, [ovarian reserve](/treatments/ovarian-reserve), ovulation and a semen analysis, so the fibroid is judged in the context of everything else." },
         { title: "Two separate recommendations", body: "One for the bleeding, one for the fertility. They sometimes point to the same action and frequently do not." },
       ],
     },

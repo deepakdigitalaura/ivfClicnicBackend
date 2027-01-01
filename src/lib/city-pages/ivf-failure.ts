@@ -66,9 +66,9 @@ export function failureAhmedabad(): CityTreatmentView {
     why: {
       heading: "Why Have the Review Done at Bavishi Fertility Institute",
       cards: [
-        { title: "We read the embryology, not the summary", body: "The fertilisation rate, the day-3 cell numbers and the blastocyst conversion tell you where the cycle broke. A discharge letter rarely does." },
+        { title: "We read the embryology, not the summary", body: "The fertilisation rate, the day-3 cell numbers and the [blastocyst](/treatments/blastocyst-transfer) conversion tell you where the cycle broke. A discharge letter rarely does." },
         { title: "The uterus gets looked at properly", body: "A normal scan does not exclude a polyp, adhesions, a septum or chronic endometritis. Where the history points there, hysteroscopy is the test that settles it." },
-        { title: "The male side is re-examined", body: "A semen analysis from eighteen months ago is not current information. DNA fragmentation, infection and varicocele are all worth re-checking after a failed cycle." },
+        { title: "The male side is re-examined", body: "A semen analysis from eighteen months ago is not current information. DNA fragmentation, infection and [varicocele](/treatments/varicocele) are all worth re-checking after a failed cycle." },
         { title: "Second opinions on cycles done elsewhere", body: "You do not need to have been our patient. Bring the file from wherever the cycle was done and we will go through it honestly, including where we would have done the same thing." },
       ],
     },
@@ -86,7 +86,7 @@ export function failureAhmedabad(): CityTreatmentView {
         "Two or more failed transfers of good-quality embryos",
         "Fertilisation failure or an unexpectedly low fertilisation rate",
         "Embryos that consistently arrest before blastocyst",
-        "A poor egg yield that does not match your ovarian reserve",
+        "A poor egg yield that does not match your [ovarian reserve](/treatments/ovarian-reserve)",
         "Biochemical pregnancies or early losses after transfer",
         "A thin or unresponsive endometrium on previous cycles",
         "Any cycle you were not given a clear explanation for",
@@ -177,7 +177,7 @@ export function failureMumbai(): CityTreatmentView {
     intro: [
       "**Mumbai** has no shortage of IVF clinics, and one consequence is that couples arrive here having had two or three cycles at two or three different places, with a folder nobody has ever read end to end. That folder is usually the most valuable thing in the room, because the answer to why the cycles failed is generally in it.",
       "What we look for is where in the chain the cycle broke. A poor egg yield points at the stimulation protocol or at ovarian reserve. Good eggs with poor fertilisation points at the sperm or at the injection. Good fertilisation with arrested embryos points at egg or sperm quality rather than at the uterus. Good blastocysts that do not implant points at the endometrium - and at chronic endometritis, polyps or adhesions that a routine scan does not show. If you want to read further: [Understanding the reasons for IVF failure](/blogs/understanding-the-reasons-for-ivf-failure).",
-      "The investigation that follows is targeted at what the record suggests. The female work-up is ₹15,000 to ₹18,000, the male work-up ₹5,000 to ₹12,000, and hysteroscopy, where the cavity needs direct inspection, ₹32,000 to ₹42,000. Endometrial infection screening by DICE and GeneXpert is part of the work-up where the history points that way. All five [Mumbai](/locations/mumbai) centres run the consultation; procedures are done at Ghatkopar. We explain it in full on our [failed IVF review](/treatments/ivf-failure) page.",
+      "The investigation that follows is targeted at what the record suggests. The female work-up is ₹15,000 to ₹18,000, the male work-up ₹5,000 to ₹12,000, and hysteroscopy, where the cavity needs direct inspection, ₹32,000 to ₹42,000. Endometrial infection screening by DICE and GeneXpert is part of the work-up where the history points that way. All five [Mumbai](/locations/mumbai) centres run the consultation; procedures are done at [Ghatkopar](/locations/mumbai/ghatkopar). We explain it in full on our [failed IVF review](/treatments/ivf-failure) page.",
     ],
 
     areasServed: {
@@ -192,7 +192,7 @@ export function failureMumbai(): CityTreatmentView {
         { title: "Every record, not just the last one", body: "Where cycles were done at different clinics, the pattern across them is often more informative than any single cycle. We ask for all of it." },
         { title: "We will tell you if nothing was wrong", body: "Sometimes the protocol was right, the laboratory was fine, and the cycle was unlucky. Saying so is more useful than inventing a change to justify a consultation." },
         { title: "Endometrial causes are taken seriously", body: "Chronic endometritis and tubercular endometritis are under-investigated causes of repeated implantation failure in India, and both are treatable." },
-        { title: "The male side gets re-tested", body: "An old semen analysis is not current information. DNA fragmentation, infection and varicocele are worth looking at again after failure." },
+        { title: "The male side gets re-tested", body: "An old semen analysis is not current information. DNA fragmentation, infection and [varicocele](/treatments/varicocele) are worth looking at again after failure." },
       ],
     },
 
@@ -208,7 +208,7 @@ export function failureMumbai(): CityTreatmentView {
       items: [
         "Two or more good embryos transferred without a pregnancy",
         "Fertilisation failure, or a fertilisation rate well below expectation",
-        "Embryos that stop developing before blastocyst, cycle after cycle",
+        "Embryos that stop developing before [blastocyst](/treatments/blastocyst-transfer), cycle after cycle",
         "An egg yield that does not match your AMH and antral follicle count",
         "Repeated biochemical pregnancies or early losses",
         "A persistently thin endometrium",
@@ -331,7 +331,7 @@ export function failureSurat(): CityTreatmentView {
       items: [
         "Two or more good-quality embryos transferred with no pregnancy",
         "Fertilisation failure or an unexpectedly low fertilisation rate",
-        "Embryos repeatedly arresting before blastocyst",
+        "Embryos repeatedly arresting before [blastocyst](/treatments/blastocyst-transfer)",
         "An egg yield that does not match your reserve",
         "Early losses or biochemical pregnancies after transfer",
         "A thin endometrium on previous cycles",

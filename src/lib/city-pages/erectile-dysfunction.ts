@@ -56,7 +56,7 @@ export function edAhmedabad(): CityTreatmentView {
         { title: "It can be the first cardiac warning", body: "The penile arteries are small and narrow before the coronary ones. ED often precedes heart disease by several years, so we check blood pressure, sugar and lipids rather than only writing a prescription." },
         { title: "Medication is a common culprit", body: "Antihypertensives, antidepressants, finasteride and several other common drugs cause ED. Reviewing what you are taking is often the single most useful step." },
         { title: "Testosterone is worth measuring", body: "Low testosterone causes reduced desire alongside erectile difficulty. It is a simple morning blood test and it changes the treatment entirely." },
-        { title: "Timed intercourse makes it worse", body: "Being told to have sex on specific days turns it into a performance. We recognise this pattern and work around it, including by using IUI with a home-collected sample." },
+        { title: "Timed intercourse makes it worse", body: "Being told to have sex on specific days turns it into a performance. We recognise this pattern and work around it, including by using [IUI](/treatments/iui) with a home-collected sample." },
       ],
     },
 
@@ -106,7 +106,7 @@ export function edAhmedabad(): CityTreatmentView {
       { q: "Could it be my medication?", a: "Very possibly. Several widely prescribed drugs cause ED - particularly beta blockers and thiazide diuretics for blood pressure, SSRI antidepressants, and finasteride. If the problem started within a few months of a new prescription, that is the first thing we look at. Never stop a prescribed drug yourself; we will discuss an alternative with your prescriber." },
       { q: "Should I be worried about my heart?", a: "It is worth checking, not worth panicking about. The arteries supplying the penis are narrower than the coronary arteries, so they show the effects of vascular disease earlier - which makes ED a genuine early marker. We check blood pressure, blood sugar and cholesterol as part of the standard assessment for exactly this reason." },
       { q: "The problem only happens during our fertility treatment. Is that real?", a: "It is extremely real and extremely common. Being instructed to have intercourse on particular days converts something spontaneous into a test, and the anxiety is self-reinforcing. We see it constantly. Managing it includes taking the pressure off the timed cycle itself - IUI with a sample collected at home on your own schedule removes the deadline entirely." },
-      { q: "Can we still conceive if the ED does not fully resolve?", a: "Yes. If a sample can be produced by any means, IUI or IVF can be used, and the sample can be collected at home and brought in. Where collection itself is impossible, sperm can be retrieved surgically. ED does not close the route to a pregnancy; it changes which route you take." },
+      { q: "Can we still conceive if the ED does not fully resolve?", a: "Yes. If a sample can be produced by any means, IUI or [IVF](/treatments/ivf) can be used, and the sample can be collected at home and brought in. Where collection itself is impossible, sperm can be retrieved surgically. ED does not close the route to a pregnancy; it changes which route you take." },
     ],
 
     cta: {
@@ -172,7 +172,7 @@ export function edMumbai(): CityTreatmentView {
         { title: "Blood pressure, sugar and lipids every time", body: "Because ED is an early vascular marker. Treating the symptom and missing the cardiovascular risk is the most consequential mistake made in this area." },
         { title: "Your medication list is reviewed", body: "Beta blockers, thiazides, SSRIs and finasteride are frequent causes. Changing a drug, in discussion with your prescriber, often resolves it." },
         { title: "Testosterone measured, not guessed", body: "A morning testosterone level, with LH, FSH and prolactin where indicated. Low testosterone needs different treatment and should not be assumed either way." },
-        { title: "We ask about the fertility context", body: "Timed intercourse creates ED in men who had none. If that is the pattern, removing the deadline - often by moving to IUI - is part of the treatment." },
+        { title: "We ask about the fertility context", body: "Timed intercourse creates ED in men who had none. If that is the pattern, removing the deadline - often by moving to [IUI](/treatments/iui) - is part of the treatment." },
       ],
     },
 
@@ -287,7 +287,7 @@ export function edSurat(): CityTreatmentView {
       cards: [
         { title: "Nothing is prescribed without a cause", body: "Blood pressure, HbA1c, lipids and a morning testosterone come first. If we cannot say why it is happening, we have not finished the assessment." },
         { title: "Tobacco is addressed directly", body: "Chewing tobacco and smoking both damage the vascular supply that erections depend on. It is uncomfortable to raise and it is one of the most reversible factors." },
-        { title: "The fertility context is part of it", body: "Where timed intercourse has created the problem, taking the deadline away - often by moving to IUI - is as much the treatment as anything prescribed." },
+        { title: "The fertility context is part of it", body: "Where timed intercourse has created the problem, taking the deadline away - often by moving to [IUI](/treatments/iui) - is as much the treatment as anything prescribed." },
         { title: "Private and unhurried", body: "A closed room, as long as it takes, and nothing recorded or discussed where anyone else can see it." },
       ],
     },
@@ -336,7 +336,7 @@ export function edSurat(): CityTreatmentView {
       { q: "Can I come alone?", a: "Yes. Most men do for the first visit. The consultation is one-to-one in a closed room, and nothing is discussed in a shared space. If you are being seen as part of a couple's fertility assessment, we can arrange a separate private slot for this." },
       { q: "I tried medicine from a shop and it did not work. What now?", a: "That is common, and it usually means the cause was never identified. Untargeted treatment fails when the problem is low testosterone, a prescription drug, uncontrolled diabetes, or predominantly psychological. We establish which it is and treat that - and we check your cardiovascular risk, which nobody selling over a counter will have done." },
       { q: "Does chewing tobacco affect it?", a: "Yes, directly. Erections depend on healthy blood vessels and nicotine in any form damages them. It is one of the clearest reversible factors we see here, and in men who stop, erectile function often improves measurably over a few months." },
-      { q: "Will it stop us having a baby?", a: "Not by itself. Sperm quality and erectile function are independent - your semen report may be entirely normal. The practical obstacle is that conception requires intercourse to happen, and where it is not happening reliably we can use IUI or IVF with a sample collected at home. The route changes; the destination does not." },
+      { q: "Will it stop us having a baby?", a: "Not by itself. Sperm quality and erectile function are independent - your semen report may be entirely normal. The practical obstacle is that conception requires intercourse to happen, and where it is not happening reliably we can use IUI or [IVF](/treatments/ivf) with a sample collected at home. The route changes; the destination does not." },
       { q: "It only happens on the days we are told to try. Is that normal?", a: "Very. An instruction to perform on a particular date turns something spontaneous into a test, and each failure raises the anxiety for the next attempt. We see this constantly in couples under fertility treatment. Part of the solution is removing the deadline - with IUI the sample is produced at home, on your own schedule, which for many men resolves it entirely." },
       { q: "Should I be checked for diabetes?", a: "Yes, and it is part of our standard assessment. Diabetes is one of the leading physical causes of ED, and in a meaningful number of men the erectile difficulty is what leads to the diagnosis. We check HbA1c or fasting glucose along with blood pressure and cholesterol at the first visit." },
     ],

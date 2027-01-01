@@ -58,7 +58,7 @@ export function ssrAhmedabad(): CityTreatmentView {
     why: {
       heading: "Why This Work Needs an Experienced Unit",
       cards: [
-        { title: "The diagnosis comes before the procedure", body: "Obstructive and non-obstructive azoospermia need different operations and carry very different odds. Hormone profile, examination, volume and genetic testing settle that first." },
+        { title: "The diagnosis comes before the procedure", body: "Obstructive and non-obstructive [azoospermia](/treatments/azoospermia) need different operations and carry very different odds. Hormone profile, examination, volume and genetic testing settle that first." },
         { title: "Retrieval and ICSI are coordinated", body: "Recovered sperm is often few and barely motile. It has to reach a waiting egg quickly, which means the andrology and embryology teams working to one timetable." },
         { title: "Micro-TESE is a microscope operation", body: "Finding isolated productive tubules in a testis that is largely not producing is painstaking work and the single biggest determinant of success in non-obstructive cases." },
         { title: "Freezing what is spare", body: "Where enough sperm is recovered, freezing it at ₹3,000 per device means a second cycle may not need another operation." },
@@ -112,7 +112,7 @@ export function ssrAhmedabad(): CityTreatmentView {
 
     faqHeading: "Sperm Retrieval in Ahmedabad - Common Questions",
     faqs: [
-      { q: "What does sperm retrieval cost in Ahmedabad?", a: "PESA, TESA and TESE are ₹25,000 and micro-TESE is ₹80,000 at all three Ahmedabad centres. These are in addition to the IVF cycle, which is ₹1,93,000 under 35, ₹2,17,000 from 35 to 40 and ₹2,41,000 over 40 with medicines and ICSI included. Freezing any surplus sperm is ₹3,000 per device." },
+      { q: "What does sperm retrieval cost in Ahmedabad?", a: "PESA, TESA and TESE are ₹25,000 and micro-TESE is ₹80,000 at all three Ahmedabad centres. These are in addition to the IVF cycle, which is ₹1,93,000 under 35, ₹2,17,000 from 35 to 40 and ₹2,41,000 over 40 with medicines and [ICSI](/treatments/icsi) included. Freezing any surplus sperm is ₹3,000 per device." },
       { q: "What is the difference between PESA, TESA, TESE and micro-TESE?", a: "PESA aspirates sperm from the epididymis with a fine needle and TESA from the testis - both are quick needle procedures suited to obstruction. TESE takes a small piece of testicular tissue. Micro-TESE uses an operating microscope to search the testis systematically for the few tubules still producing sperm, and is reserved for non-obstructive azoospermia where the simpler methods would usually fail." },
       { q: "What are the chances of finding sperm?", a: "In obstructive azoospermia, very high - the sperm is there and the problem is plumbing. In non-obstructive azoospermia it is considerably lower and depends on the cause, the hormone profile, testicular volume and genetic findings. We will give you a realistic figure for your own situation after the work-up rather than a general number." },
       { q: "Is the procedure painful?", a: "PESA and TESA are done under local anaesthesia or light sedation and most men describe soreness rather than pain afterwards. TESE and micro-TESE are more involved and are done under anaesthesia, with a few days of restricted activity. Nearly everyone goes home the same day." },
@@ -168,7 +168,7 @@ export function ssrMumbai(): CityTreatmentView {
     intro: [
       "The single most important thing after a diagnosis of azoospermia is working out which kind it is, because the two kinds have almost nothing in common except the report. Obstructive azoospermia means sperm is being made normally and cannot get out - a blockage, a previous vasectomy, or congenitally absent vas deferens. Non-obstructive azoospermia means the testis is producing little or nothing.",
       "In obstruction, retrieval is straightforward and the yield is usually good: PESA takes sperm from the epididymis with a fine needle, TESA from the testis. Both are short procedures and the sperm recovered is generally plentiful enough to freeze. In non-obstruction the position is harder - TESE samples tissue, and micro-TESE uses an operating microscope to search the testis tubule by tubule for the small pockets where production continues. If you want to read further: [TESE vs PESA vs Testicular Biopsy: Sperm Retrieval Compared](/blogs/tese-vs-pesa-vs-testicular-biopsy).",
-      "At our **Mumbai** centres PESA, TESA and TESE are ₹25,000 and micro-TESE is ₹80,000. All retrievals are performed at Ghatkopar and timed to your partner's egg collection, so sperm recovered in the morning is injected into eggs the same day. Where enough is found, freezing it at ₹3,000 per device can spare a second operation later. We explain it in full on our [surgical sperm retrieval](/treatments/surgical-sperm-retrieval) page. You can see each centre, with maps, on our [Mumbai page](/locations/mumbai).",
+      "At our **Mumbai** centres PESA, TESA and TESE are ₹25,000 and micro-TESE is ₹80,000. All retrievals are performed at [Ghatkopar](/locations/mumbai/ghatkopar) and timed to your partner's egg collection, so sperm recovered in the morning is injected into eggs the same day. Where enough is found, freezing it at ₹3,000 per device can spare a second operation later. We explain it in full on our [surgical sperm retrieval](/treatments/surgical-sperm-retrieval) page. You can see each centre, with maps, on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -197,12 +197,12 @@ export function ssrMumbai(): CityTreatmentView {
       heading: "When Retrieval Is the Right Route",
       intro: "Retrieval is indicated when no usable sperm can be obtained from the ejaculate:",
       items: [
-        "Obstructive azoospermia from any cause",
+        "Obstructive [azoospermia](/treatments/azoospermia) from any cause",
         "Previous vasectomy where reversal is not planned",
         "Congenital absence of the vas deferens",
         "Non-obstructive azoospermia after full endocrine and genetic work-up",
         "Retrograde or absent ejaculation not correctable medically",
-        "Severe oligospermia where the ejaculated sample yields nothing usable on the day",
+        "Severe [oligospermia](/treatments/oligospermia) where the ejaculated sample yields nothing usable on the day",
       ],
     },
 
@@ -238,7 +238,7 @@ export function ssrMumbai(): CityTreatmentView {
       { q: "My husband had a vasectomy. Is retrieval better than a reversal?", a: "Both are reasonable and the answer depends on circumstances. A reversal can restore natural conception and avoid IVF altogether, but it is a bigger operation with a success rate that falls with the years since the vasectomy, and the female partner's age matters too. PESA with ICSI is quicker and more predictable. We will go through both rather than assume IVF." },
       { q: "Will sperm definitely be found?", a: "In obstructive azoospermia, almost always. In non-obstructive azoospermia, no - and we will not pretend otherwise. The chance depends on the cause, the FSH level, testicular volume and genetic findings, and micro-TESE in experienced hands gives the best chance of the available options. You will get a realistic estimate before the procedure." },
       { q: "What if nothing is found on the day?", a: "This is discussed in advance, because it changes what happens to your partner's eggs. The options are freezing the eggs unfertilised, or using donor sperm if that has been agreed and consented beforehand. We plan for it rather than face it unprepared on the day." },
-      { q: "Is the procedure done at all five centres?", a: "Consultation and the work-up can be at Ghatkopar, Thane, Vile Parle, Borivali or Vashi. The retrieval itself and the ICSI that follows are performed at Ghatkopar, where the operating facilities and the embryology laboratory are." },
+      { q: "Is the procedure done at all five centres?", a: "Consultation and the work-up can be at Ghatkopar, Thane, [Vile Parle](/locations/mumbai/vile-parle), [Borivali](/locations/mumbai/borivali) or [Vashi](/locations/mumbai/vashi). The retrieval itself and the [ICSI](/treatments/icsi) that follows are performed at Ghatkopar, where the operating facilities and the embryology laboratory are." },
       { q: "How long is the recovery?", a: "PESA and TESA need a day or two of taking it easy. TESE and micro-TESE involve a small incision and a few days of restricted activity, with some scrotal swelling and discomfort. Nearly all men go home the same day." },
     ],
 
@@ -302,7 +302,7 @@ export function ssrSurat(): CityTreatmentView {
     why: {
       heading: "Why Begin the Work-Up in Surat",
       cards: [
-        { title: "The classification is the important step", body: "Obstructive and non-obstructive azoospermia need different operations and carry very different odds. That assessment can and should be done locally, before anyone travels anywhere." },
+        { title: "The classification is the important step", body: "Obstructive and non-obstructive [azoospermia](/treatments/azoospermia) need different operations and carry very different odds. That assessment can and should be done locally, before anyone travels anywhere." },
         { title: "Identical charges", body: "₹25,000 for PESA, TESA and TESE, ₹80,000 for micro-TESE - the same at Lal Darwaja, Paldi and Ghatkopar." },
         { title: "Genetics discussed properly", body: "Non-obstructive azoospermia warrants karyotype and Y-microdeletion testing, which affects both the odds and what you would want to know before conceiving a son." },
         { title: "Honest odds before you spend", body: "In non-obstructive cases, sperm is not always found. You will be given a realistic estimate and a plan for what happens if the day does not go well." },
@@ -355,7 +355,7 @@ export function ssrSurat(): CityTreatmentView {
 
     faqHeading: "Sperm Retrieval in Surat - Common Questions",
     faqs: [
-      { q: "What does sperm retrieval cost in Surat?", a: "PESA, TESA and TESE are ₹25,000 and micro-TESE ₹80,000 at Lal Darwaja - the same as our Ahmedabad and Mumbai centres. These are separate from the IVF cycle of ₹1,93,000 to ₹2,41,000 by age, which includes medicines and ICSI. Freezing recovered sperm is ₹3,000 per device." },
+      { q: "What does sperm retrieval cost in Surat?", a: "PESA, TESA and TESE are ₹25,000 and micro-TESE ₹80,000 at Lal Darwaja - the same as our Ahmedabad and Mumbai centres. These are separate from the IVF cycle of ₹1,93,000 to ₹2,41,000 by age, which includes medicines and [ICSI](/treatments/icsi). Freezing recovered sperm is ₹3,000 per device." },
       { q: "The report says no sperm. Is that definitely azoospermia?", a: "Not until it is confirmed. A single report can be misleading if the sample was incomplete, the abstinence period was wrong, or the laboratory did not centrifuge and examine the pellet properly. We repeat it before building any plan around the result." },
       { q: "Do we have to go to Ahmedabad for micro-TESE?", a: "The work-up and the classification are done here, and that is the part that decides everything. For micro-TESE specifically - which needs an operating microscope and a surgeon who performs it regularly - we will tell you honestly where it is best done and why, rather than referring by default or keeping it locally out of pride." },
       { q: "Will they find sperm?", a: "In obstruction, almost certainly. In non-obstructive azoospermia, not always - the chance depends on the cause, FSH, testicular volume and genetic findings. You will get a realistic estimate for your own case, and we agree in advance what happens to your partner's eggs if nothing is found." },

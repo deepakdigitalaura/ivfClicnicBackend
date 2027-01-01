@@ -45,7 +45,7 @@ export function picsiAhmedabad(): CityTreatmentView {
     intro: [
       "In a standard ICSI cycle the embryologist picks each sperm by eye: how it moves, how it is shaped, how it behaves under high magnification. That judgement is good, but it is a judgement about the outside of a cell whose most important contents - its DNA - cannot be seen.",
       "PICSI, physiological ICSI, adds a biological test to that choice. The prepared sperm are placed on a dish coated with hyaluronan, the same molecule that surrounds an egg in the body. Mature sperm with intact DNA bind to it; immature sperm and those with fragmented DNA largely do not. The embryologist then injects the sperm that bound, so the selection is made by the sperm's own biology rather than by appearance. Related reading: [PICSI, IMSI, MACS & Spindle View ICSI: Which Technique, and When](/blogs/picsi-imsi-macs-spindle-view-icsi-compared).",
-      "We offer it where there is a reason - raised DNA fragmentation, poor fertilisation or poor embryo quality in a previous cycle, or unexplained recurrent loss - and not as a routine upgrade. At our **Ahmedabad** centres the charge is ₹15,000 in addition to the IVF cycle, and the selection itself is performed in the Paldi embryology laboratory. Full detail sits on our [PICSI](/treatments/picsi) page. Addresses and timings for all our centres are on the [Ahmedabad page](/locations/ahmedabad).",
+      "We offer it where there is a reason - raised DNA fragmentation, poor fertilisation or poor embryo quality in a previous cycle, or unexplained recurrent loss - and not as a routine upgrade. At our **Ahmedabad** centres the charge is ₹15,000 in addition to the [IVF cycle](/treatments/ivf), and the selection itself is performed in the [Paldi](/locations/ahmedabad/paldi) embryology laboratory. Full detail sits on our [PICSI](/treatments/picsi) page. Addresses and timings for all our centres are on the [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -60,7 +60,7 @@ export function picsiAhmedabad(): CityTreatmentView {
         { title: "Offered on evidence, not by default", body: "PICSI is worth its cost in specific situations. Where your reports do not point to a sperm DNA problem, we will tell you it is unlikely to change your result." },
         { title: "The decision is made with the sample in hand", body: "Whether enough sperm bind to make PICSI useful is something the laboratory sees on the day. We plan for it in advance and confirm it at the bench." },
         { title: "Part of an established ICSI programme", body: "PICSI is a refinement of a technique our embryologists perform daily, in a Class 1000 laboratory the institute has run since 1998." },
-        { title: "The male side is investigated first", body: "High DNA fragmentation often has a cause - varicocele, infection, heat, smoking, long abstinence. Treating that can improve the sample itself, which is better than selecting around it." },
+        { title: "The male side is investigated first", body: "High DNA fragmentation often has a cause - [varicocele](/treatments/varicocele), infection, heat, smoking, long abstinence. Treating that can improve the sample itself, which is better than selecting around it." },
       ],
     },
 
@@ -74,7 +74,7 @@ export function picsiAhmedabad(): CityTreatmentView {
       heading: "When PICSI Is Worth Adding",
       intro: "We suggest PICSI where the problem is likely to be sperm DNA rather than sperm numbers:",
       items: [
-        "High sperm DNA fragmentation index on a specialised test",
+        "High [sperm DNA fragmentation](/treatments/male-infertility) index on a specialised test",
         "Poor fertilisation despite adequate counts in a previous ICSI cycle",
         "Repeatedly poor embryo quality with no female explanation",
         "Recurrent pregnancy loss where the male factor has not been excluded",
@@ -88,7 +88,7 @@ export function picsiAhmedabad(): CityTreatmentView {
       blurb: "PICSI changes one hour of the ICSI day. Nothing else about your cycle moves.",
       steps: [
         { title: "Decision before the cycle", body: "The DNA fragmentation result and the history of previous cycles are reviewed, and PICSI is added to the plan in writing with its cost." },
-        { title: "Sample preparation", body: "The semen sample is washed and concentrated on the morning of egg collection, exactly as for standard ICSI." },
+        { title: "Sample preparation", body: "The semen sample is washed and concentrated on the morning of egg collection, exactly as for standard [ICSI](/treatments/icsi)." },
         { title: "Hyaluronan binding", body: "The prepared sperm are placed on a hyaluronan-coated dish. Mature, DNA-intact sperm bind; the rest do not." },
         { title: "Selection and injection", body: "The embryologist picks bound sperm and injects one into each mature egg on the micromanipulation rig." },
         { title: "Fertilisation and culture", body: "Fertilisation is checked the next morning and embryos are cultured onward as in any ICSI cycle." },
@@ -116,7 +116,7 @@ export function picsiAhmedabad(): CityTreatmentView {
       { q: "Will PICSI improve our chances?", a: "Where sperm DNA fragmentation is the limiting factor, there is reasonable evidence it improves embryo quality and reduces miscarriage. Where the sperm DNA is normal, the published data do not show a benefit, and we would rather you kept the ₹15,000. The DNA fragmentation test is what makes that decision for us." },
       { q: "Do we need a DNA fragmentation test first?", a: "It is the most useful single test for this decision, and we usually recommend it before committing to PICSI. The alternative basis is a clear history - failed fertilisation, repeatedly poor embryos or recurrent loss with no female cause - which can justify it on its own." },
       { q: "What if very few sperm bind to the dish?", a: "That is itself a finding, and it tells us the sample is largely immature or DNA-damaged. The embryologist will use the best of what binds and, if there is not enough, will proceed with the usual high-magnification selection. We tell you what happened rather than leave it on the invoice." },
-      { q: "Can PICSI and IMSI be used together?", a: "They answer different questions - IMSI looks at sperm structure at very high magnification, PICSI tests binding ability - and in selected cases both are used. Each carries its own charge, PICSI at ₹15,000 and IMSI at ₹10,000 on top of IVF, so we would only combine them where there is a clear reason." },
+      { q: "Can PICSI and IMSI be used together?", a: "They answer different questions - [IMSI](/treatments/imsi) looks at sperm structure at very high magnification, PICSI tests binding ability - and in selected cases both are used. Each carries its own charge, PICSI at ₹15,000 and IMSI at ₹10,000 on top of IVF, so we would only combine them where there is a clear reason." },
     ],
 
     cta: {
@@ -167,7 +167,7 @@ export function picsiMumbai(): CityTreatmentView {
     intro: [
       "A sperm that swims well and looks right can still carry fragmented DNA. That is the uncomfortable fact behind a particular pattern couples describe to us: eggs fertilise, embryos form, and then everything stalls - poor blastocyst development, failed transfers, or an early loss that keeps repeating. The female investigation comes back normal each time.",
       "PICSI addresses that specific pattern. Hyaluronan is the substance surrounding an egg in the body, and only mature sperm with largely intact DNA carry the receptor needed to bind it. By offering the prepared sample a hyaluronan-coated surface first, the laboratory lets the sperm demonstrate a property that cannot be judged visually, and injects only those that pass. We cover this in more depth here: [PICSI, IMSI, MACS & Spindle View ICSI: Which Technique, and When](/blogs/picsi-imsi-macs-spindle-view-icsi-compared).",
-      "In **Mumbai** the selection is performed at our Ghatkopar embryology laboratory, where all our micromanipulation is centralised; consultations and monitoring run at Ghatkopar, Thane, Vile Parle, Borivali or Vashi. The charge is ₹15,000 above the IVF cycle. We recommend it on the strength of a DNA fragmentation result or a clear cycle history, and we will say plainly when neither supports it. See our [PICSI](/treatments/picsi) page for the full picture. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
+      "In **Mumbai** the selection is performed at our [Ghatkopar](/locations/mumbai/ghatkopar) embryology laboratory, where all our micromanipulation is centralised; consultations and monitoring run at Ghatkopar, [Thane](/locations/mumbai/thane), [Vile Parle](/locations/mumbai/vile-parle), [Borivali](/locations/mumbai/borivali) or [Vashi](/locations/mumbai/vashi). The charge is ₹15,000 above the [IVF cycle](/treatments/ivf). We recommend it on the strength of a DNA fragmentation result or a clear cycle history, and we will say plainly when neither supports it. See our [PICSI](/treatments/picsi) page for the full picture. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -182,7 +182,7 @@ export function picsiMumbai(): CityTreatmentView {
         { title: "It answers a question no scan can", body: "Repeated good embryos that do not implant, or losses with a normal female work-up, often point at sperm DNA. PICSI is a direct response to that, not a general upgrade." },
         { title: "One laboratory does every case", body: "Centralising micromanipulation at Ghatkopar means the embryologists performing hyaluronan selection do it regularly rather than occasionally." },
         { title: "Priced plainly and separately", body: "₹15,000 above the IVF charge, stated before the cycle. You will not find it appearing on an invoice you did not agree to." },
-        { title: "We look for a treatable cause first", body: "Fragmentation is often driven by a varicocele, an infection, heat exposure or smoking. Fixing the cause improves the sample for every future cycle; PICSI only works around it in this one." },
+        { title: "We look for a treatable cause first", body: "Fragmentation is often driven by a [varicocele](/treatments/varicocele), an infection, heat exposure or smoking. Fixing the cause improves the sample for every future cycle; PICSI only works around it in this one." },
       ],
     },
 
@@ -289,7 +289,7 @@ export function picsiSurat(): CityTreatmentView {
     intro: [
       "Most couples hear about PICSI after a cycle that did not behave as expected. The count was reasonable, fertilisation happened, and then the embryos were disappointing - or a pregnancy started and did not continue. When the female investigations come back clear twice over, attention turns to what is inside the sperm rather than how it looks.",
       "PICSI uses hyaluronan, the substance that surrounds an egg naturally. Sperm that are mature and carry largely undamaged DNA can bind to it; immature and damaged sperm mostly cannot. The embryologist injects only the sperm that bound, so the selection reflects a property of the cell rather than an impression of it. If you want to read further: [PICSI, IMSI, MACS & Spindle View ICSI: Which Technique, and When](/blogs/picsi-imsi-macs-spindle-view-icsi-compared).",
-      "At Lal Darwaja the charge is ₹15,000 on top of the IVF cycle - exactly what our Ahmedabad and Mumbai centres publish. We will recommend it where a DNA fragmentation report or a clear cycle history supports it, and we will tell you when it would be money spent for no likely gain. We explain it in full on our [PICSI](/treatments/picsi) page. You can see each centre, with maps, on our [Surat page](/locations/surat).",
+      "At Lal Darwaja the charge is ₹15,000 on top of the [IVF cycle](/treatments/ivf) - exactly what our Ahmedabad and Mumbai centres publish. We will recommend it where a DNA fragmentation report or a clear cycle history supports it, and we will tell you when it would be money spent for no likely gain. We explain it in full on our [PICSI](/treatments/picsi) page. You can see each centre, with maps, on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -303,7 +303,7 @@ export function picsiSurat(): CityTreatmentView {
       cards: [
         { title: "The same ₹15,000 as Ahmedabad", body: "No local premium and no saving from travelling - only fares and days off work added to an identical charge." },
         { title: "The test comes before the technique", body: "We would rather order a DNA fragmentation test than add ₹15,000 to a cycle on a hunch. The test costs a fraction of the technique." },
-        { title: "The cause is worth chasing", body: "In South Gujarat's industrial workforce, heat exposure and long shifts are real contributors to fragmentation, alongside varicocele and infection. Some of that is treatable." },
+        { title: "The cause is worth chasing", body: "In South Gujarat's industrial workforce, heat exposure and long shifts are real contributors to fragmentation, alongside [varicocele](/treatments/varicocele) and infection. Some of that is treatable." },
         { title: "Institute embryology protocol", body: "Lal Darwaja follows the institute's own micromanipulation protocols, under ART registration GJ/ST/ART/I.2/2024/28." },
       ],
     },
@@ -331,7 +331,7 @@ export function picsiSurat(): CityTreatmentView {
       blurb: "An extra hour in the laboratory on the day of egg collection - nothing else about the cycle changes.",
       steps: [
         { title: "Testing and the decision", body: "DNA fragmentation and the previous cycle history are reviewed, and PICSI is agreed in writing with its cost before stimulation." },
-        { title: "Sample washed and prepared", body: "On the morning of collection, the sample is processed in the andrology laboratory as it would be for any ICSI cycle." },
+        { title: "Sample washed and prepared", body: "On the morning of collection, the sample is processed in the andrology laboratory as it would be for any [ICSI](/treatments/icsi) cycle." },
         { title: "Hyaluronan binding", body: "The prepared sperm are offered a hyaluronan-coated dish; the mature, DNA-intact population binds." },
         { title: "Injection", body: "Bound sperm are selected and injected one per mature egg under the micromanipulator." },
         { title: "Onward as normal", body: "Fertilisation is confirmed the next morning, and culture and transfer follow the cycle plan." },
@@ -357,7 +357,7 @@ export function picsiSurat(): CityTreatmentView {
       { q: "What is the cost of PICSI in Surat?", a: "₹15,000 in addition to the IVF cycle at Lal Darwaja - the same figure our Ahmedabad and Mumbai centres publish. The IVF charge is ₹1,93,000 under 35, ₹2,17,000 from 35 to 40 and ₹2,41,000 over 40 with medicines, and standard ICSI is already included in it." },
       { q: "Do we have to go to Ahmedabad for PICSI?", a: "No. The charge is identical, the protocol is the institute's own, and the decision rests on your reports rather than your city. Travelling for an IVF cycle means repeated trips timed to your scans, which adds real cost for no clinical gain." },
       { q: "How is PICSI different from ICSI?", a: "Only in how the sperm is chosen. ICSI selects by movement and appearance; PICSI first tests whether the sperm can bind hyaluronan, which reflects maturity and DNA integrity, and injects only those that can. The injection itself is the same procedure." },
-      { q: "My husband works long shifts in a hot environment. Is that relevant?", a: "It can be. Sustained heat exposure is one of the recognised contributors to sperm DNA fragmentation, along with varicocele, infection, smoking and very long abstinence. Where a cause like that is found, addressing it can improve the sample itself - which helps every future cycle, not just this one." },
+      { q: "My husband works long shifts in a hot environment. Is that relevant?", a: "It can be. Sustained heat exposure is one of the recognised contributors to [sperm DNA fragmentation](/treatments/male-infertility), along with varicocele, infection, smoking and very long abstinence. Where a cause like that is found, addressing it can improve the sample itself - which helps every future cycle, not just this one." },
       { q: "Is a DNA fragmentation test necessary before PICSI?", a: "We strongly prefer it. The test is far cheaper than the technique and tells us whether the technique is likely to help. Without it we are relying on cycle history alone, which is sometimes enough but is weaker evidence." },
       { q: "Does PICSI improve the chance of a live birth?", a: "In couples with raised fragmentation, the evidence points to better embryo quality and a lower miscarriage rate. In couples with normal fragmentation, it has not been shown to help. We will give you the version that applies to your reports rather than the general claim." },
     ],

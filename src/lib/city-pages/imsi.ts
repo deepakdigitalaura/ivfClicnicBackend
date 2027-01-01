@@ -46,7 +46,7 @@ export function imsiAhmedabad(): CityTreatmentView {
     intro: [
       "At the magnification used for routine ICSI, a sperm either looks normal or it does not. What that view cannot resolve are small vacuoles - fluid-filled gaps within the sperm head - which have been linked to poorer embryo development and higher miscarriage rates. A sperm carrying them can look entirely acceptable at 400x.",
       "IMSI, intracytoplasmic morphologically selected sperm injection, examines the prepared sample at very high magnification using differential interference optics before anything is injected. The embryologist grades the heads in real time and chooses sperm without significant vacuolation. The injection that follows is ordinary ICSI; only the selection has changed. Related reading: [PICSI, IMSI, MACS & Spindle View ICSI: Which Technique, and When](/blogs/picsi-imsi-macs-spindle-view-icsi-compared).",
-      "It is slow, exacting work and it is not worth doing for everyone. We offer IMSI at our **Ahmedabad** centres where the morphology is severely abnormal on strict criteria, where previous cycles produced poor embryos despite adequate fertilisation, or alongside recurrent loss with no female explanation. The charge is ₹10,000 in addition to the IVF cycle, and the work is done in the Paldi embryology laboratory. Full detail sits on our [IMSI](/treatments/imsi) page. Addresses and timings for all our centres are on the [Ahmedabad page](/locations/ahmedabad).",
+      "It is slow, exacting work and it is not worth doing for everyone. We offer IMSI at our **Ahmedabad** centres where the morphology is severely abnormal on strict criteria, where previous cycles produced poor embryos despite adequate fertilisation, or alongside recurrent loss with no female explanation. The charge is ₹10,000 in addition to the [IVF cycle](/treatments/ivf), and the work is done in the [Paldi](/locations/ahmedabad/paldi) embryology laboratory. Full detail sits on our [IMSI](/treatments/imsi) page. Addresses and timings for all our centres are on the [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -60,7 +60,7 @@ export function imsiAhmedabad(): CityTreatmentView {
       cards: [
         { title: "A real indication, or we say no", body: "IMSI adds laboratory time and cost. Where the morphology is normal and previous embryos were good, it is very unlikely to change your outcome, and we will tell you that rather than take the ₹10,000." },
         { title: "The optics are only half of it", body: "High-magnification selection depends on an embryologist who can grade heads quickly and consistently while the eggs wait. That is experience, not equipment, and ours sits in a unit running since 1998." },
-        { title: "Clear about IMSI versus PICSI", body: "IMSI judges structure; PICSI tests binding ability as a proxy for DNA integrity. They are different answers to different findings, and we match the technique to your report rather than offering a package." },
+        { title: "Clear about IMSI versus PICSI", body: "IMSI judges structure; [PICSI](/treatments/picsi) tests binding ability as a proxy for DNA integrity. They are different answers to different findings, and we match the technique to your report rather than offering a package." },
         { title: "Inside a Class 1000 laboratory", body: "Extended time out of the incubator is the trade-off IMSI makes. A tightly controlled laboratory environment is what keeps that trade-off acceptable." },
       ],
     },
@@ -89,7 +89,7 @@ export function imsiAhmedabad(): CityTreatmentView {
       blurb: "IMSI lengthens the selection step on the day of egg collection. The rest of your cycle runs to the usual timetable.",
       steps: [
         { title: "Decision from the morphology report", body: "Strict-criteria morphology and previous cycle outcomes are reviewed, and IMSI is added to the plan in writing with its cost." },
-        { title: "Sample preparation", body: "The semen sample is washed and concentrated on the morning of egg collection, as for any ICSI cycle." },
+        { title: "Sample preparation", body: "The semen sample is washed and concentrated on the morning of egg collection, as for any [ICSI](/treatments/icsi) cycle." },
         { title: "High-magnification assessment", body: "The prepared sperm are examined under very high magnification optics, and the embryologist grades the heads for vacuoles and shape in real time." },
         { title: "Selection and injection", body: "The best-graded sperm are injected, one into each mature egg, on the micromanipulation rig." },
         { title: "Fertilisation and culture", body: "Fertilisation is confirmed the next morning and embryo culture proceeds exactly as it otherwise would." },
@@ -116,7 +116,7 @@ export function imsiAhmedabad(): CityTreatmentView {
       { q: "What is the difference between IMSI and ICSI?", a: "The injection is the same. IMSI changes the magnification at which the sperm is chosen - from the roughly 400x used in routine ICSI to a very much higher magnification that resolves vacuoles and fine detail in the sperm head. It is a selection technique layered onto ICSI, not a different procedure." },
       { q: "Should we choose IMSI or PICSI?", a: "They answer different questions. IMSI is for structural defects in the sperm head, picked up on strict-criteria morphology. PICSI is for suspected DNA fragmentation, picked up on a DNA fragmentation test. The reports decide, and sometimes neither is indicated. We will not sell you both as a bundle." },
       { q: "Does IMSI improve success rates?", a: "In men with severe morphological abnormality, there is evidence for better embryo quality and lower miscarriage. In men with normal morphology, the benefit has not been demonstrated. That is why the strict-criteria report matters more than the marketing." },
-      { q: "Is IMSI available at all three Ahmedabad centres?", a: "Consultation and monitoring run at Paldi, Sindhu Bhavan Road and Nikol. The high-magnification selection itself is performed in the Paldi embryology laboratory, where our micromanipulation equipment and the experienced embryologists are based." },
+      { q: "Is IMSI available at all three Ahmedabad centres?", a: "Consultation and monitoring run at Paldi, [Sindhu Bhavan Road](/locations/ahmedabad/sindhu-bhavan-road) and [Nikol](/locations/ahmedabad/nikol). The high-magnification selection itself is performed in the Paldi embryology laboratory, where our micromanipulation equipment and the experienced embryologists are based." },
       { q: "Does the longer selection harm the eggs?", a: "IMSI takes longer than routine selection, which means the eggs spend more time outside the incubator - that is the genuine trade-off and we do not pretend otherwise. It is managed with controlled warm stages and a tightly regulated laboratory environment, and it is one reason we only use IMSI where there is a reason to." },
     ],
 
@@ -168,7 +168,7 @@ export function imsiMumbai(): CityTreatmentView {
     intro: [
       "IMSI is one of the techniques couples are most often offered without being told what it is for. The simple version: routine ICSI selection happens at a magnification where a sperm head is a smooth oval shape, and IMSI raises that magnification until the structure inside the head becomes visible, including vacuoles that have been associated with poorer embryo development.",
       "That extra information is worth paying for when the morphology is severely abnormal, or when the last cycle fertilised normally and then produced disappointing embryos for no reason anyone could identify. It is worth considerably less when the strict-criteria report is adequate - in that case most of the sperm being examined would have passed anyway. We cover this in more depth here: [IMSI technique for IVF: Advanced sperm selection for better success](/blogs/imsi-technique-for-ivf-advanced-sperm-selection-for-better-success).",
-      "At our **Mumbai** centres IMSI is ₹10,000 on top of the IVF cycle, and like all our micromanipulation it is performed at the Ghatkopar embryology laboratory. Consultations and monitoring continue at whichever of Ghatkopar, Thane, Vile Parle, Borivali or Vashi suits you. See our [IMSI](/treatments/imsi) page for the full picture. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
+      "At our **Mumbai** centres IMSI is ₹10,000 on top of the [IVF cycle](/treatments/ivf), and like all our micromanipulation it is performed at the [Ghatkopar](/locations/mumbai/ghatkopar) embryology laboratory. Consultations and monitoring continue at whichever of Ghatkopar, [Thane](/locations/mumbai/thane), [Vile Parle](/locations/mumbai/vile-parle), [Borivali](/locations/mumbai/borivali) or [Vashi](/locations/mumbai/vashi) suits you. See our [IMSI](/treatments/imsi) page for the full picture. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -182,7 +182,7 @@ export function imsiMumbai(): CityTreatmentView {
       cards: [
         { title: "We quote the indication, not the technology", body: "If your morphology report does not support IMSI, we say so. The technique is only as useful as the finding that prompted it." },
         { title: "Performed by embryologists who do it often", body: "High-magnification grading is a skill that degrades without practice. Centralising it at Ghatkopar keeps it in the hands of the same experienced team." },
-        { title: "No bundling", body: "IMSI at ₹10,000 and PICSI at ₹15,000 are separate decisions driven by separate reports. You will not be offered them as one premium package." },
+        { title: "No bundling", body: "IMSI at ₹10,000 and [PICSI](/treatments/picsi) at ₹15,000 are separate decisions driven by separate reports. You will not be offered them as one premium package." },
         { title: "The trade-off is stated", body: "IMSI means longer out-of-incubator time for the eggs. We tell you that, because a technique with no downside usually means somebody is not describing it fully." },
       ],
     },
@@ -290,7 +290,7 @@ export function imsiSurat(): CityTreatmentView {
     intro: [
       "A semen report that reads 1 or 2 per cent normal forms on strict criteria unsettles most couples more than a low count does, and reasonably so. It means that almost every sperm in the sample has something structurally wrong with it, and that the embryologist choosing one for injection has very little to choose between.",
       "IMSI exists for exactly that situation. The prepared sample is examined at a magnification high enough to show detail inside the sperm head - particularly vacuoles, which are associated with weaker embryo development - and the sperm with the cleanest structure are selected. The injection itself is unchanged; it is the quality of the choice that improves. If you want to read further: [PICSI, IMSI, MACS & Spindle View ICSI: Which Technique, and When](/blogs/picsi-imsi-macs-spindle-view-icsi-compared).",
-      "At Lal Darwaja the charge is ₹10,000 on top of the IVF cycle, identical to our Ahmedabad and Mumbai centres. We would rather order a proper strict-criteria morphology assessment first than add the technique speculatively, and if the report does not justify it, we will say so. We explain it in full on our [IMSI](/treatments/imsi) page. You can see each centre, with maps, on our [Surat page](/locations/surat).",
+      "At Lal Darwaja the charge is ₹10,000 on top of the [IVF cycle](/treatments/ivf), identical to our Ahmedabad and Mumbai centres. We would rather order a proper strict-criteria morphology assessment first than add the technique speculatively, and if the report does not justify it, we will say so. We explain it in full on our [IMSI](/treatments/imsi) page. You can see each centre, with maps, on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -304,8 +304,8 @@ export function imsiSurat(): CityTreatmentView {
       cards: [
         { title: "No premium for the city", body: "₹10,000 above IVF at Lal Darwaja, the same as Paldi and Ghatkopar. Travelling to a larger city for this buys nothing but fares." },
         { title: "The report comes first", body: "A strict-criteria morphology assessment tells us whether IMSI is worth adding. Without it we would be charging you for a technique on a hunch." },
-        { title: "We check what caused the morphology", body: "Severe morphological abnormality can follow varicocele, infection, heat exposure or certain medications. Where a cause is treatable, treating it helps every future sample." },
-        { title: "One technique, chosen deliberately", body: "IMSI, PICSI and spindle-view ICSI answer different findings. We pick the one your reports support instead of adding all three to the estimate." },
+        { title: "We check what caused the morphology", body: "Severe morphological abnormality can follow [varicocele](/treatments/varicocele), infection, heat exposure or certain medications. Where a cause is treatable, treating it helps every future sample." },
+        { title: "One technique, chosen deliberately", body: "IMSI, [PICSI](/treatments/picsi) and spindle-view [ICSI](/treatments/icsi) answer different findings. We pick the one your reports support instead of adding all three to the estimate." },
       ],
     },
 
