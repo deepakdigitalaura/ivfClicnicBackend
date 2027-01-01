@@ -321,7 +321,7 @@ export function CityPage({ city, cmsBlogs, stats }: { city: City | ResolvedCity;
           items={cityReading}
           eyebrow="Blog"
           title={<>{city.name} <em className="font-display italic text-[color:var(--rose)]">Articles &amp; Guides</em></>}
-          subtitle={`Fertility guidance written for patients in ${city.name}, plus the CME programmes our doctors run across Gujarat.`}
+          subtitle={`Fertility guidance written for patients in ${city.name}, plus the CME programmes our doctors run ${city.region === "Gujarat" ? "across Gujarat" : "across the country"}.`}
         />
       ) : blogs.length > 0 && (
         <section className="container-px mx-auto max-w-[1400px] py-8 md:py-14">
