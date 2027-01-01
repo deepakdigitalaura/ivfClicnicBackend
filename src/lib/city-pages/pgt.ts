@@ -53,7 +53,7 @@ export function pgtAhmedabad(): CityTreatmentView {
     intro: [
       "Preimplantation genetic testing examines a few cells taken from an embryo at the blastocyst stage, before any embryo is transferred. The purpose is to avoid transferring an embryo that is already known to carry the problem being looked for - an abnormal chromosome count, an unbalanced inheritance from a parental translocation, or a specific inherited disease the family carries.",
       "There are three tests and they answer different questions. PGT-A counts chromosomes, and is used after repeated implantation failure or recurrent miscarriage, and in older patients where aneuploidy is the commonest reason a good-looking embryo does not implant. PGT-SR is for a parent who carries a structural rearrangement such as a balanced translocation. PGT-M looks for one named single-gene condition - thalassaemia, cystic fibrosis, spinal muscular atrophy and others - where the family history or carrier screening has already identified it.",
-      "PGT only exists inside an IVF cycle, requires ICSI, and requires embryos to be grown to blastocyst, biopsied and frozen while the laboratory reports. On the cost sheet PGT-A and PGT-SR are ₹90,000 and PGT-M is ₹1,30,000, in addition to the IVF cycle. It is the one item on our list where a couple can be genuinely surprised by the total, so we set it out before anything is booked.",
+      "PGT only exists inside an IVF cycle, requires ICSI, and requires embryos to be grown to blastocyst, biopsied and frozen while the laboratory reports. On the cost sheet PGT-A and PGT-SR are ₹90,000 and PGT-M is ₹1,30,000, in addition to the IVF cycle. It is the one item on our list where a couple can be genuinely surprised by the total, so we set it out before anything is booked. See our [PGT](/treatments/pgt) page for the full picture. Every Bavishi centre in the city is listed on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -64,7 +64,7 @@ export function pgtAhmedabad(): CityTreatmentView {
     },
 
     why: {
-      heading: "Why Have PGT Done With Us",
+      heading: "Why Have PGT Done at Bavishi Fertility Institute",
       cards: [
         {
           title: "We will tell you if you do not need it",
@@ -86,8 +86,8 @@ export function pgtAhmedabad(): CityTreatmentView {
     },
 
     centres,
-    centresHeading: "PGT and IVF Centres in Ahmedabad",
-    doctorsHeading: "PGT and Fertility Genetics Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "PGT and Fertility Genetics Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb:
       "Your consultant coordinates the cycle, the biopsy and the genetics reporting, so the transfer decision is made by people who have seen both the embryology and the genetic result.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "PGT"),
@@ -108,7 +108,7 @@ export function pgtAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "How a PGT Cycle Works",
+      heading: "The PGT Process at Bavishi Fertility Institute, Ahmedabad",
       blurb:
         "A PGT cycle is longer than a standard IVF cycle, because the embryos are frozen while the laboratory reports and transferred in a later month.",
       steps: [
@@ -130,7 +130,7 @@ export function pgtAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "What is usually discussed alongside genetic testing of embryos.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "pgt"),
     },
@@ -223,7 +223,7 @@ export function pgtMumbai(): CityTreatmentView {
     intro: [
       "Couples usually arrive at genetic testing after something has gone wrong more than once: two or three early losses, several good embryos transferred without a pregnancy, or a diagnosis in the family that nobody wants to pass on. PGT is the attempt to answer those situations before a transfer rather than after another loss.",
       "The three tests are not interchangeable. PGT-A counts chromosomes and is the one most often discussed after recurrent miscarriage or repeated implantation failure. PGT-SR is for a parent carrying a balanced translocation, where the question is whether this particular embryo inherited a balanced or unbalanced arrangement. PGT-M is built around one named mutation - thalassaemia and sickle cell disease are the commonest reasons in Western India - and needs the family's genetics worked out before the IVF cycle begins.",
-      "We are candid about who should not have PGT-A. In a woman in her early thirties with no history of loss and several good blastocysts, testing frequently removes embryos from the plan without improving the chance of a baby, and mosaic results create decisions nobody wanted. The charge is ₹90,000 for PGT-A or PGT-SR and ₹1,30,000 for PGT-M, on top of the IVF cycle - enough that the question of whether you need it deserves a proper answer.",
+      "We are candid about who should not have PGT-A. In a woman in her early thirties with no history of loss and several good blastocysts, testing frequently removes embryos from the plan without improving the chance of a baby, and mosaic results create decisions nobody wanted. The charge is ₹90,000 for PGT-A or PGT-SR and ₹1,30,000 for PGT-M, on top of the IVF cycle - enough that the question of whether you need it deserves a proper answer. We explain it in full on our [PGT](/treatments/pgt) page. You can see each centre, with maps, on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -234,7 +234,7 @@ export function pgtMumbai(): CityTreatmentView {
     },
 
     why: {
-      heading: "Why Mumbai Couples Choose Us for PGT",
+      heading: "Why Mumbai Couples Choose Bavishi Fertility Institute for PGT",
       cards: [
         {
           title: "Honest triage before a large bill",
@@ -256,8 +256,8 @@ export function pgtMumbai(): CityTreatmentView {
     },
 
     centres,
-    centresHeading: "PGT and IVF Centres in Mumbai, Thane and Navi Mumbai",
-    doctorsHeading: "PGT Specialists and Fertility Doctors in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "PGT Specialists and Fertility Doctors at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb:
       "The consultant who knows your history reads the genetic report alongside the embryology, so the transfer decision is made with both in view.",
     doctors: doctorsFor("mumbai", "Mumbai", "PGT"),
@@ -278,7 +278,7 @@ export function pgtMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The PGT Pathway, Start to Transfer",
+      heading: "The PGT Process at Bavishi Fertility Institute, Mumbai",
       blurb:
         "Expect two separate months: one for the stimulation and biopsy, a later one for the transfer of a tested embryo.",
       steps: [
@@ -300,7 +300,7 @@ export function pgtMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "The investigations and techniques that usually sit around a decision about PGT.",
       items: siblingsFor("mumbai", "Mumbai", "pgt"),
     },
@@ -391,9 +391,9 @@ export function pgtSurat(): CityTreatmentView {
 
     introHeading: "PGT for Couples in Surat and South Gujarat",
     intro: [
-      "Two situations bring most Surat couples to this page. The first is loss - two or three miscarriages, or several embryos transferred that never implanted. The second is a diagnosis in the family: thalassaemia carriage in particular is common across South Gujarat, and couples who have both been found to carry it want to know whether IVF can give them an unaffected child.",
-      "Preimplantation genetic testing answers whichever of those questions applies. PGT-A counts the chromosomes in each embryo. PGT-SR checks what a parental translocation has passed on. PGT-M looks for one specific gene fault already identified in your family. In every case a few cells are taken from the blastocyst, the embryo is frozen, and only an embryo with the result you need is transferred later.",
-      "The practical point for Surat is the sequence. The counselling, the carrier confirmation and the IVF cycle itself run at Lal Darwaja. The biopsy and the genetic analysis are specialist laboratory work handled within the institute, and the testing charge - ₹90,000 for PGT-A or PGT-SR, ₹1,30,000 for PGT-M - is identical to what our Ahmedabad and Mumbai centres publish. There is no local premium, and nothing to be gained by presenting at a bigger city's clinic instead.",
+      "Two situations bring most **Surat** couples to this page. The first is loss - two or three miscarriages, or several embryos transferred that never implanted. The second is a diagnosis in the family: thalassaemia carriage in particular is common across South Gujarat, and couples who have both been found to carry it want to know whether IVF can give them an unaffected child.",
+      "Preimplantation genetic testing answers whichever of those questions applies. [PGT](/treatments/pgt)-A counts the chromosomes in each embryo. PGT-SR checks what a parental translocation has passed on. PGT-M looks for one specific gene fault already identified in your family. In every case a few cells are taken from the blastocyst, the embryo is frozen, and only an embryo with the result you need is transferred later.",
+      "The practical point for [Surat](/locations/surat) is the sequence. The counselling, the carrier confirmation and the IVF cycle itself run at Lal Darwaja. The biopsy and the genetic analysis are specialist laboratory work handled within the institute, and the testing charge - ₹90,000 for PGT-A or PGT-SR, ₹1,30,000 for PGT-M - is identical to what our Ahmedabad and Mumbai centres publish. There is no local premium, and nothing to be gained by presenting at a bigger city's clinic instead.",
     ],
 
     areasServed: {
@@ -426,8 +426,8 @@ export function pgtSurat(): CityTreatmentView {
     },
 
     centres,
-    centresHeading: "Our Surat Centre for PGT and IVF",
-    doctorsHeading: "Fertility and Genetics Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Fertility and Genetics Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb:
       "The Lal Darwaja consultants run the counselling and the cycle, with the institute's embryology and genetics teams handling the biopsy and the reporting.",
     doctors: doctorsFor("surat", "Surat", "PGT"),
@@ -447,7 +447,7 @@ export function pgtSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "What a PGT Cycle Involves",
+      heading: "The PGT Process at Bavishi Fertility Institute, Surat",
       blurb:
         "Two months rather than one: the stimulation and biopsy in the first, the transfer of a tested embryo in the second.",
       steps: [
@@ -469,7 +469,7 @@ export function pgtSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "The routes most often considered alongside, or instead of, genetic testing of embryos.",
       items: siblingsFor("surat", "Surat", "pgt"),
     },

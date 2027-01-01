@@ -33,7 +33,7 @@ export function laserAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Laser Hatching in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "Laser Assisted Hatching in",
       h1Em: "Ahmedabad",
       lead:
@@ -45,7 +45,7 @@ export function laserAhmedabad(): CityTreatmentView {
     intro: [
       "Every embryo develops inside the zona pellucida, a glycoprotein shell. To implant it must thin that shell, expand, and escape it - a process called hatching. If the zona is unusually thick or has hardened, the embryo can be entirely healthy and still fail to get out, and nothing about the transfer itself would reveal that.",
       "Assisted hatching uses a short, precisely targeted laser pulse to thin or open the zona just before transfer. It is non-contact: the laser is delivered through the microscope optics and nothing touches the embryo. The opening is a few microns across, placed well away from the inner cell mass.",
-      "The honest position is that this helps a defined minority. Hardening is more common after vitrification and thawing, with advancing maternal age, and in embryos whose zona is visibly thick. In a young patient having a fresh transfer of a good embryo with a normal zona, there is no good evidence it adds anything. We charge ₹15,000 to ₹20,000 for it at our Ahmedabad centres and we recommend it where the embryo gives us a reason to.",
+      "The honest position is that this helps a defined minority. Hardening is more common after vitrification and thawing, with advancing maternal age, and in embryos whose zona is visibly thick. In a young patient having a fresh transfer of a good embryo with a normal zona, there is no good evidence it adds anything. We charge ₹15,000 to ₹20,000 for it at our **Ahmedabad** centres and we recommend it where the embryo gives us a reason to. Full detail sits on our [Laser Hatching](/treatments/laser-hatching) page. Addresses and timings for all our centres are on the [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -65,8 +65,8 @@ export function laserAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Where Laser Hatching Is Performed in Ahmedabad",
-    doctorsHeading: "IVF Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "IVF Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "The decision is taken by your consultant with the embryologist, on the embryo's appearance and your transfer history.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Laser Hatching"),
 
@@ -84,7 +84,7 @@ export function laserAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "How It Is Done",
+      heading: "The Laser Hatching Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "A matter of seconds in the laboratory, immediately before your transfer.",
       steps: [
         { title: "Assessment of the embryo", body: "The embryologist examines the zona thickness and uniformity of the embryo selected for transfer." },
@@ -104,7 +104,7 @@ export function laserAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "What else is considered around the transfer itself.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "laser-hatching"),
     },
@@ -155,7 +155,7 @@ export function laserMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Laser Hatching in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "Laser Assisted Hatching in",
       h1Em: "Mumbai",
       lead:
@@ -167,7 +167,7 @@ export function laserMumbai(): CityTreatmentView {
     intro: [
       "An embryo cannot implant while it is still inside its shell. The zona pellucida has to thin and split so the blastocyst can expand out of it and attach to the endometrium, and that step happens around day 6 or 7 - usually after the embryo has been transferred, inside the uterus, where nobody can observe it.",
       "Where the zona is thickened or hardened, assisted hatching makes the escape easier. A laser pulse delivered through the microscope creates a small opening or thins a chosen point, without touching the embryo. It takes seconds and happens immediately before the transfer.",
-      "Where it genuinely helps is narrower than it is usually sold. Frozen embryos whose zona has hardened during vitrification and warming, older patients, embryos with a visibly thick zona, and couples whose good-quality embryos have repeatedly failed to implant. Outside those groups, it adds ₹15,000 to ₹20,000 to the bill for a benefit the evidence does not support. In Mumbai the procedure is performed at our Ghatkopar laboratory, where all our embryology is based.",
+      "Where it genuinely helps is narrower than it is usually sold. Frozen embryos whose zona has hardened during vitrification and warming, older patients, embryos with a visibly thick zona, and couples whose good-quality embryos have repeatedly failed to implant. Outside those groups, it adds ₹15,000 to ₹20,000 to the bill for a benefit the evidence does not support. In **Mumbai** the procedure is performed at our Ghatkopar laboratory, where all our embryology is based. See our [Laser Hatching](/treatments/laser-hatching) page for the full picture. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -187,8 +187,8 @@ export function laserMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Our Mumbai Centres and Embryology Laboratory",
-    doctorsHeading: "IVF Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "IVF Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "Your consultant and the Ghatkopar embryologists decide on hatching together, from the embryo's appearance and your transfer history.",
     doctors: doctorsFor("mumbai", "Mumbai", "Laser Hatching"),
 
@@ -206,7 +206,7 @@ export function laserMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "What Happens at the Transfer",
+      heading: "The Laser Hatching Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Hatching adds seconds, not days. Your transfer appointment runs as normal.",
       steps: [
         { title: "Embryo selected and assessed", body: "The embryo for transfer is chosen and its zona examined for thickness and uniformity." },
@@ -226,7 +226,7 @@ export function laserMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "The other things we examine when good embryos do not implant.",
       items: siblingsFor("mumbai", "Mumbai", "laser-hatching"),
     },
@@ -289,7 +289,7 @@ export function laserSurat(): CityTreatmentView {
     intro: [
       "The last thing an embryo does before implanting is leave its shell. The zona pellucida thins, splits, and the blastocyst expands out of it to meet the endometrium. When the zona is thicker or tougher than usual, a perfectly capable embryo can be held inside it, and the cycle simply reads as a negative test with no explanation attached.",
       "Laser assisted hatching intervenes at that one point. Immediately before transfer, the embryologist aims a brief pulse through the microscope at a chosen spot on the shell, thinning it or making a small opening. Nothing touches the embryo and nothing is added to it. The transfer then proceeds as it otherwise would.",
-      "We use it where there is a reason - a frozen-thawed embryo, a visibly thick zona, maternal age over 37, or previous good embryos that failed to implant. At Lal Darwaja it is ₹15,000 to ₹20,000, the same as our other centres. For a young patient having a fresh transfer with a normal-looking zona, we would advise against paying for it.",
+      "We use it where there is a reason - a frozen-thawed embryo, a visibly thick zona, maternal age over 37, or previous good embryos that failed to implant. At Lal Darwaja it is ₹15,000 to ₹20,000, the same as our other centres. For a young patient having a fresh transfer with a normal-looking zona, we would advise against paying for it. We explain it in full on our [Laser Hatching](/treatments/laser-hatching) page. You can see each centre, with maps, on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -309,8 +309,8 @@ export function laserSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "Our Embryology Centre in Surat",
-    doctorsHeading: "IVF Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "IVF Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The Lal Darwaja consultants and embryology team review the embryo and your history before adding assisted hatching to a transfer.",
     doctors: doctorsFor("surat", "Surat", "Laser Hatching"),
 
@@ -327,7 +327,7 @@ export function laserSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "At Your Transfer Appointment",
+      heading: "The Laser Hatching Process at Bavishi Fertility Institute, Surat",
       blurb: "Hatching happens in the laboratory minutes before the embryo is transferred.",
       steps: [
         { title: "The embryo is assessed", body: "After thawing or on the day of a fresh transfer, the zona is examined for thickness." },
@@ -347,7 +347,7 @@ export function laserSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "What else we look at when transfers have not worked.",
       items: siblingsFor("surat", "Surat", "laser-hatching"),
     },

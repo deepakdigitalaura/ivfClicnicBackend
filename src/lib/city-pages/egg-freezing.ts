@@ -56,7 +56,7 @@ export function eggFreezingAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Egg Freezing in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "Egg Freezing and Fertility Preservation in",
       h1Em: "Ahmedabad",
       lead:
@@ -68,7 +68,7 @@ export function eggFreezingAhmedabad(): CityTreatmentView {
     intro: [
       "Egg freezing stops the clock on the eggs collected, not on the ovary. An egg frozen at thirty stays a thirty-year-old egg however long it is stored, which is the whole point. But a single frozen egg is not a baby: some do not survive thawing, some do not fertilise, some fertilise and do not develop. The chain of attrition is well documented, and it means the useful question is never 'can I freeze my eggs' but 'how many, at what age, for what realistic chance'.",
       "Broadly, published data suggests that a woman freezing in her early thirties needs somewhere in the region of fifteen to twenty mature eggs for a reasonable likelihood of one live birth, and that the number required rises steeply after thirty-five while the number obtainable per cycle falls. That combination is why age at freezing matters more than any other factor, and why we will tell a woman of twenty-nine with a good reserve that one cycle may be enough, and a woman of thirty-nine with a low count that two or three may still not reach a useful total.",
-      "Bavishi Fertility Institute has run in Ahmedabad since 1998, and the first egg freezing consultation here is largely arithmetic. AMH, antral follicle count and your age give an expected yield per cycle. From that we can say how many cycles are likely to be needed to reach a sensible target, what that means in time and cost, and - occasionally - that freezing is not the right use of your money. We would rather say that at the first visit than after the second cycle.",
+      "Bavishi Fertility Institute has run in **Ahmedabad** since 1998, and the first egg freezing consultation here is largely arithmetic. AMH, antral follicle count and your age give an expected yield per cycle. From that we can say how many cycles are likely to be needed to reach a sensible target, what that means in time and cost, and - occasionally - that freezing is not the right use of your money. We would rather say that at the first visit than after the second cycle. See our [Egg Freezing](/treatments/egg-freezing) page for the full picture. Every Bavishi centre in the city is listed on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -98,8 +98,8 @@ export function eggFreezingAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Egg Freezing Centres in Ahmedabad",
-    doctorsHeading: "Fertility Preservation Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Fertility Preservation Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "An egg freezing consultation is mostly about numbers and timing rather than treatment. The specialists here will give you the expected yield and the realistic chance before any cycle is booked.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Egg Freezing"),
 
@@ -119,7 +119,7 @@ export function eggFreezingAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Egg Freezing Process, Step by Step",
+      heading: "The Egg Freezing Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Work out the target, estimate the yield, then stimulate, collect and vitrify.",
       steps: [
         { title: "Reserve testing and the arithmetic", body: "AMH and a day 2 to 5 antral follicle count. These, with your age, give both the target number of eggs and the expected yield per cycle - the two figures the decision rests on." },
@@ -142,7 +142,7 @@ export function eggFreezingAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "What sits alongside fertility preservation, and what the stored eggs are eventually used for.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "cryopreservation"),
     },
@@ -214,7 +214,7 @@ export function eggFreezingMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Egg Freezing in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "Egg Freezing Cost and Treatment in",
       h1Em: "Mumbai",
       lead:
@@ -226,7 +226,7 @@ export function eggFreezingMumbai(): CityTreatmentView {
     intro: [
       "Egg freezing is quoted in three parts and comparing clinics on one of them is how people get caught out. There is the cycle itself - monitoring, egg collection, the laboratory work and vitrification. There is the medication, which varies substantially between women because the dose depends on your ovarian reserve. And there is storage, charged annually for as long as the eggs are kept. A headline price covering only the first of those is not comparable with one covering all three.",
       "The more useful number is cost per mature egg stored, and then cost per realistic chance of a baby. A cycle that produces eighteen mature eggs in a woman of thirty-one has achieved something close to a complete answer. The same cycle producing six eggs in a woman of thirty-eight has not, and a second and third cycle will be needed before the stored total means anything. That is why the reserve testing comes before the quote here, not after - the honest estimate depends on what your ovaries are likely to produce.",
-      "Practically, Mumbai makes this easier than most cities. Stimulation monitoring needs three or four short scans across about ten days, and those run at Ghatkopar, Thane, Vile Parle, Borivali or Vashi, whichever is nearest to you. Only the egg collection and the vitrification need the embryology laboratory at Ghatkopar - one visit rather than four across the city, which matters a great deal when you are fitting a cycle around work.",
+      "Practically, **Mumbai** makes this easier than most cities. Stimulation monitoring needs three or four short scans across about ten days, and those run at Ghatkopar, Thane, Vile Parle, Borivali or Vashi, whichever is nearest to you. Only the egg collection and the vitrification need the embryology laboratory at Ghatkopar - one visit rather than four across the city, which matters a great deal when you are fitting a cycle around work. We explain it in full on our [Egg Freezing](/treatments/egg-freezing) page. You can see each centre, with maps, on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -256,8 +256,8 @@ export function eggFreezingMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Egg Freezing Clinics Across Mumbai and Navi Mumbai",
-    doctorsHeading: "Egg Freezing Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Egg Freezing Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "The consultation covers the arithmetic as much as the medicine: expected yield, target number, number of cycles and the full cost of reaching it.",
     doctors: doctorsFor("mumbai", "Mumbai", "Egg Freezing"),
 
@@ -277,7 +277,7 @@ export function eggFreezingMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Egg Freezing Process in Mumbai, Step by Step",
+      heading: "The Egg Freezing Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Test, quote, stimulate near home, collect at Ghatkopar, store.",
       steps: [
         { title: "Reserve testing", body: "AMH and a day 2 to 5 antral follicle count at your nearest centre. These determine both the expected yield and the medication dose, and therefore the cost." },
@@ -300,7 +300,7 @@ export function eggFreezingMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "What sits alongside egg freezing, and what the eggs are eventually used for.",
       items: siblingsFor("mumbai", "Mumbai", "cryopreservation"),
     },
@@ -372,7 +372,7 @@ export function eggFreezingSurat(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Egg Freezing in Surat",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Lal Darwaja, Surat",
       h1: "Egg Freezing and Fertility Preservation in",
       h1Em: "Surat",
       lead:
@@ -383,8 +383,8 @@ export function eggFreezingSurat(): CityTreatmentView {
     introHeading: "Fertility Preservation in Surat - Before Cancer Treatment or Ovarian Surgery",
     intro: [
       "Chemotherapy and radiotherapy damage the ovary. How much depends on the agent, the dose and the woman's age, but for many regimens the loss is substantial and permanent, and for some it means menopause within months of treatment. Pelvic radiotherapy affects both the ovaries and the uterus. Ovarian surgery - particularly repeated surgery for endometriomas - removes healthy tissue along with the diseased part. In every one of those situations, the window to preserve fertility is before treatment starts, and it is usually narrow.",
-      "The obstacle is almost never medical. It is that nobody raises it. A woman of thirty diagnosed with breast cancer in Surat is understandably focused on the cancer, and the oncology team is focused on starting treatment. Fertility is often mentioned, if at all, after the first cycle of chemotherapy - by which point the opportunity has gone. An egg freezing cycle takes roughly two weeks, and modern random-start protocols mean it does not have to wait for the beginning of a menstrual cycle, so in most cases it can be fitted in without delaying oncology treatment meaningfully.",
-      "At Lal Darwaja we see both groups. Women planning ahead, where the conversation is about age, egg numbers and whether freezing is worth the cost. And women with a diagnosis and a start date, where the conversation is urgent and practical: can this be done in the time available, what can realistically be collected, and what the alternatives are if there is genuinely no time. Both deserve a straight answer quickly, and urgent preservation requests are seen without a wait.",
+      "The obstacle is almost never medical. It is that nobody raises it. A woman of thirty diagnosed with breast cancer in **Surat** is understandably focused on the cancer, and the oncology team is focused on starting treatment. Fertility is often mentioned, if at all, after the first cycle of chemotherapy - by which point the opportunity has gone. An [egg freezing](/treatments/egg-freezing) cycle takes roughly two weeks, and modern random-start protocols mean it does not have to wait for the beginning of a menstrual cycle, so in most cases it can be fitted in without delaying oncology treatment meaningfully.",
+      "At Lal Darwaja we see both groups. Women planning ahead, where the conversation is about age, egg numbers and whether freezing is worth the cost. And women with a diagnosis and a start date, where the conversation is urgent and practical: can this be done in the time available, what can realistically be collected, and what the alternatives are if there is genuinely no time. Both deserve a straight answer quickly, and urgent preservation requests are seen without a wait. Addresses and timings for all our centres are on the [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -414,8 +414,8 @@ export function eggFreezingSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "The Bavishi Centre in Surat",
-    doctorsHeading: "Fertility Preservation Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Fertility Preservation Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "Preservation cases are handled by the same team from assessment through collection, with direct coordination with the oncology or surgical team where treatment is already planned.",
     doctors: doctorsFor("surat", "Surat", "Egg Freezing"),
 
@@ -435,7 +435,7 @@ export function eggFreezingSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Fertility Preservation Process in Surat, Step by Step",
+      heading: "The Egg Freezing Process at Bavishi Fertility Institute, Surat",
       blurb: "Assess fast, start on any day, collect within about two weeks, store.",
       steps: [
         { title: "Urgent assessment", body: "For women with treatment already scheduled, the first appointment happens within days. AMH and antral follicle count are done at that visit so the plan can be made immediately." },
@@ -458,7 +458,7 @@ export function eggFreezingSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "What sits alongside preservation, and what the stored eggs are eventually used for.",
       items: siblingsFor("surat", "Surat", "cryopreservation"),
     },

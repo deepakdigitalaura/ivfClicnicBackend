@@ -29,7 +29,7 @@ export function edAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Erectile Dysfunction Treatment in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "Erectile Dysfunction Treatment in",
       h1Em: "Ahmedabad",
       lead:
@@ -41,7 +41,7 @@ export function edAhmedabad(): CityTreatmentView {
     intro: [
       "Erectile dysfunction means persistent difficulty achieving or maintaining an erection sufficient for intercourse. Occasional difficulty is normal and happens to every man; the word applies when it is consistent over months and is interfering with your relationship or with trying to conceive. It is extremely common and almost always treatable once somebody establishes why it is happening.",
       "The causes divide broadly into physical and psychological, and in most men both are present. The physical ones matter medically: erections depend on healthy blood vessels, so ED is often the earliest sign of cardiovascular disease, appearing years before chest pain. Diabetes, high blood pressure, raised cholesterol, low testosterone, thyroid disease, smoking and a long list of prescription medicines - blood pressure drugs and antidepressants in particular - all contribute. The psychological side, from performance anxiety to the specific pressure of timed intercourse during fertility treatment, is equally real and frequently the dominant factor in younger men.",
-      "In a fertility setting ED has a particular significance. It can make natural conception impossible even when the semen report is perfectly normal, and the pressure of scheduled intercourse around ovulation can create or worsen it. Many couples come to us having been told they have unexplained infertility when the actual obstacle is that intercourse is not happening reliably - something nobody asked about. We ask, in private, and we treat it.",
+      "In a fertility setting ED has a particular significance. It can make natural conception impossible even when the semen report is perfectly normal, and the pressure of scheduled intercourse around ovulation can create or worsen it. Many couples come to us having been told they have unexplained infertility when the actual obstacle is that intercourse is not happening reliably - something nobody asked about. We ask, in private, and we treat it. Full detail sits on our [Erectile Dysfunction Treatment](/treatments/erectile-dysfunction) page. Addresses and timings for all our centres are on the [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -61,8 +61,8 @@ export function edAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Male Sexual Health Consultations in Ahmedabad",
-    doctorsHeading: "Male Sexual Health and Fertility Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Male Sexual Health and Fertility Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "Consultations are private and unhurried. Nothing about a sexual history is discussed in a shared space.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Erectile Dysfunction Treatment"),
 
@@ -82,7 +82,7 @@ export function edAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "How the Assessment Runs",
+      heading: "The Erectile Dysfunction Treatment Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "History, examination, blood work and an honest discussion about what is driving it.",
       steps: [
         { title: "A private, detailed history", body: "Onset, whether morning erections persist, whether the difficulty is situational, relationship context, medications and recreational habits. The answers usually point to the cause before any test is run." },
@@ -94,7 +94,7 @@ export function edAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Routes to conception where erectile difficulty is part of the picture.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "erectile-dysfunction"),
     },
@@ -145,7 +145,7 @@ export function edMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Erectile Dysfunction Treatment in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "Erectile Dysfunction Treatment Across",
       h1Em: "Mumbai",
       lead:
@@ -157,7 +157,7 @@ export function edMumbai(): CityTreatmentView {
     intro: [
       "Erectile dysfunction is persistent difficulty achieving or keeping an erection adequate for intercourse. Occasional difficulty is universal and means nothing. The term applies when it has been consistent over months, and when it is affecting your relationship or your attempts to conceive. It is common, and in most men it is treatable - but only once somebody has established the cause.",
       "That last point is where most men in this city are let down. ED is heavily marketed to, and a great deal of what is sold involves no examination, no blood test and no medication review. The problem with that is not only that it often does not work; it is that erectile difficulty is one of the earliest markers of vascular disease. The arteries supplying the penis are narrower than the coronary arteries and show atherosclerosis sooner, which means ED frequently precedes a cardiac event by several years. A man sold a remedy without a blood pressure reading has been sold a missed diagnosis.",
-      "The causes worth looking for are specific: diabetes and insulin resistance, hypertension, dyslipidaemia, low testosterone, thyroid disease, smoking, and a long list of ordinary prescription drugs - beta blockers, thiazides, SSRIs, finasteride. Alongside those sit the psychological factors, which are not lesser causes: performance anxiety, relationship strain, and the particular pressure created by timed intercourse during fertility treatment. In most men both are operating, and treating only one is why treatment fails.",
+      "The causes worth looking for are specific: diabetes and insulin resistance, hypertension, dyslipidaemia, low testosterone, thyroid disease, smoking, and a long list of ordinary prescription drugs - beta blockers, thiazides, SSRIs, finasteride. Alongside those sit the psychological factors, which are not lesser causes: performance anxiety, relationship strain, and the particular pressure created by timed intercourse during fertility treatment. In most men both are operating, and treating only one is why treatment fails. See our [Erectile Dysfunction Treatment](/treatments/erectile-dysfunction) page for the full picture. Every Bavishi centre in the city is listed on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -177,8 +177,8 @@ export function edMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Male Sexual Health Centres Across Mumbai",
-    doctorsHeading: "Erectile Dysfunction and Male Fertility Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Erectile Dysfunction and Male Fertility Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "Private, unhurried consultations. You may attend alone or with your partner, and nothing is discussed in a shared space.",
     doctors: doctorsFor("mumbai", "Mumbai", "Erectile Dysfunction Treatment"),
 
@@ -198,7 +198,7 @@ export function edMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Assessment Pathway",
+      heading: "The Erectile Dysfunction Treatment Process at Bavishi Fertility Institute, Mumbai",
       blurb: "History, examination, blood work, medication review - then treatment aimed at the actual cause.",
       steps: [
         { title: "Private history", body: "Onset, situational pattern, morning erections, libido, relationship context, medications, alcohol and tobacco. This alone identifies the likely cause in most men." },
@@ -210,7 +210,7 @@ export function edMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "Where ED is part of an infertility picture, these are the routes that follow.",
       items: siblingsFor("mumbai", "Mumbai", "erectile-dysfunction"),
     },
@@ -272,8 +272,8 @@ export function edSurat(): CityTreatmentView {
     introHeading: "Erectile Dysfunction Treatment at Our Surat Centre",
     intro: [
       "Erectile dysfunction means persistent difficulty achieving or maintaining an erection sufficient for intercourse, over a period of months. Occasional difficulty is normal and universal. When it becomes consistent, it is a medical problem with a cause that can usually be found - and that is the part most men never get.",
-      "There is a great deal sold for this in Surat, much of it by people who never take a blood pressure reading. That matters for two reasons. The first is that untargeted treatment often simply does not work. The second is more serious: the arteries supplying the penis are narrower than the coronary arteries and show vascular disease earlier, so erectile difficulty is frequently the first sign of a cardiovascular problem, appearing years before any chest symptom. Treating the symptom and missing that is the costliest error in this field.",
-      "So we look for the actual cause. Diabetes and insulin resistance, hypertension, cholesterol, low testosterone, thyroid disease, smoking and tobacco use, and ordinary prescription drugs - blood pressure medicines and antidepressants above all. Alongside these the psychological contributors are genuine and often dominant, especially the performance pressure of timed intercourse during fertility treatment. In most men both sides are present, and treatment that addresses only one is why it fails.",
+      "There is a great deal sold for this in **Surat**, much of it by people who never take a blood pressure reading. That matters for two reasons. The first is that untargeted treatment often simply does not work. The second is more serious: the arteries supplying the penis are narrower than the coronary arteries and show vascular disease earlier, so erectile difficulty is frequently the first sign of a cardiovascular problem, appearing years before any chest symptom. Treating the symptom and missing that is the costliest error in this field.",
+      "So we look for the actual cause. Diabetes and insulin resistance, hypertension, cholesterol, low testosterone, thyroid disease, smoking and tobacco use, and ordinary prescription drugs - blood pressure medicines and antidepressants above all. Alongside these the psychological contributors are genuine and often dominant, especially the performance pressure of timed intercourse during fertility treatment. In most men both sides are present, and treatment that addresses only one is why it fails. We explain it in full on our [Erectile Dysfunction Treatment](/treatments/erectile-dysfunction) page. You can see each centre, with maps, on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -293,8 +293,8 @@ export function edSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "Our Male Sexual Health Centre in Surat",
-    doctorsHeading: "Male Sexual Health Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Male Sexual Health Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The Lal Darwaja team handles the consultation, with institute andrology support where the picture needs it.",
     doctors: doctorsFor("surat", "Surat", "Erectile Dysfunction Treatment"),
 
@@ -314,7 +314,7 @@ export function edSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "What the Visit Involves",
+      heading: "The Erectile Dysfunction Treatment Process at Bavishi Fertility Institute, Surat",
       blurb: "A private history, a cardiovascular check, blood work, and treatment aimed at the cause.",
       steps: [
         { title: "Private consultation", body: "Onset, pattern, morning erections, libido, relationship context, tobacco, alcohol and medication - in a closed room, taking as long as it needs." },
@@ -326,7 +326,7 @@ export function edSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "The conception routes available where erectile difficulty is part of the picture.",
       items: siblingsFor("surat", "Surat", "erectile-dysfunction"),
     },

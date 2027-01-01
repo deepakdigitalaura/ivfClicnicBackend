@@ -35,7 +35,7 @@ export function spindleAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Spindle View ICSI in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "Spindle View ICSI in",
       h1Em: "Ahmedabad",
       lead:
@@ -47,7 +47,7 @@ export function spindleAhmedabad(): CityTreatmentView {
     intro: [
       "Every mature egg contains a meiotic spindle: the fine scaffold of fibres holding its chromosomes in order, ready to complete division once fertilisation happens. It is invisible under an ordinary microscope. In conventional ICSI the embryologist positions the egg by the polar body and injects away from it, on the assumption that the spindle sits nearby - an assumption that is right most of the time and wrong often enough to matter.",
       "Polarised light optics make the spindle directly visible. The embryologist can see exactly where it lies, rotate the egg, and inject at a point that cannot disturb it. The same view also shows whether a spindle is present and well formed at all, which says something about the egg's maturity that appearance alone does not.",
-      "This matters most when eggs are few or hard-won - a poor responder with three eggs, a woman whose reserve is already low, or a cycle after previous unexplained fertilisation failure. At our Ahmedabad centres the charge is ₹10,000 on top of the IVF cycle, and the work is done in the Paldi embryology laboratory.",
+      "This matters most when eggs are few or hard-won - a poor responder with three eggs, a woman whose reserve is already low, or a cycle after previous unexplained fertilisation failure. At our **Ahmedabad** centres the charge is ₹10,000 on top of the IVF cycle, and the work is done in the Paldi embryology laboratory. See our [Spindle View ICSI](/treatments/spindle-view-icsi) page for the full picture. Every Bavishi centre in the city is listed on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -67,8 +67,8 @@ export function spindleAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Where Spindle View ICSI Is Performed in Ahmedabad",
-    doctorsHeading: "Fertility Specialists and Embryology Team in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Fertility Specialists and Embryology Team at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "Your consultant and the Paldi embryology team decide together whether spindle imaging is justified by your reserve and your cycle history.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Spindle View ICSI"),
 
@@ -86,7 +86,7 @@ export function spindleAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "How Spindle View Changes the Injection",
+      heading: "The Spindle View ICSI Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "The difference is confined to the minutes before each egg is injected.",
       steps: [
         { title: "Agreed in the cycle plan", body: "Spindle view is decided in advance, on the basis of reserve, age and previous fertilisation, and the cost is set out in your estimate." },
@@ -106,7 +106,7 @@ export function spindleAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "The techniques most often weighed alongside spindle imaging.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "spindle-view-icsi"),
     },
@@ -157,7 +157,7 @@ export function spindleMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Spindle View ICSI in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "Spindle View ICSI for Low-Yield Cycles in",
       h1Em: "Mumbai",
       lead:
@@ -169,7 +169,7 @@ export function spindleMumbai(): CityTreatmentView {
     intro: [
       "The value of this technique scales inversely with how many eggs you have. In a cycle yielding fifteen mature eggs, losing one to an unlucky needle placement is an irritation. In a cycle yielding three, it is a quarter of everything you have, and it may be the difference between an embryo to transfer and nothing at all.",
       "What polarised-light optics add is simple to state. The meiotic spindle - the apparatus holding the egg's chromosomes - becomes visible, so the embryologist knows precisely where it is instead of inferring it from the polar body. The egg is turned, the needle enters somewhere safe, and the spindle is left undisturbed. Nothing is injected into the egg that would not have been injected anyway.",
-      "We recommend it in Mumbai mainly for poor responders, women with low AMH, older patients and anyone whose previous cycle had unexplained fertilisation failure despite a reasonable sperm sample. It is ₹10,000 above the IVF cycle and is performed at our Ghatkopar embryology laboratory, where all our micromanipulation is centralised.",
+      "We recommend it in **Mumbai** mainly for poor responders, women with low AMH, older patients and anyone whose previous cycle had unexplained fertilisation failure despite a reasonable sperm sample. It is ₹10,000 above the IVF cycle and is performed at our Ghatkopar embryology laboratory, where all our micromanipulation is centralised. We explain it in full on our [Spindle View ICSI](/treatments/spindle-view-icsi) page. You can see each centre, with maps, on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -189,8 +189,8 @@ export function spindleMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Our Mumbai Centres and the Ghatkopar Laboratory",
-    doctorsHeading: "Fertility Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Fertility Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "The consultant who knows your response history decides this with the embryology team, usually at the point the stimulation plan is written.",
     doctors: doctorsFor("mumbai", "Mumbai", "Spindle View ICSI"),
 
@@ -208,7 +208,7 @@ export function spindleMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Technique, Step by Step",
+      heading: "The Spindle View ICSI Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Everything below happens at Ghatkopar on the day your eggs are collected.",
       steps: [
         { title: "Planned with the stimulation protocol", body: "If your reserve or history suggests a small yield, spindle view is written into the plan with its cost before the cycle starts." },
@@ -228,7 +228,7 @@ export function spindleMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "What else is considered when a cycle produces very few eggs.",
       items: siblingsFor("mumbai", "Mumbai", "spindle-view-icsi"),
     },
@@ -291,7 +291,7 @@ export function spindleSurat(): CityTreatmentView {
     intro: [
       "Couples arriving at this page have usually been given a difficult number: an AMH in the low range, an antral follicle count in single figures, or a previous cycle that produced three eggs. The question that follows is always the same - with so few eggs, what is being done to make sure none of them is wasted?",
       "Spindle view is one specific answer. Inside each mature egg sits the meiotic spindle, holding the chromosomes ready for division. It cannot be seen under ordinary light, so conventional ICSI injects at an angle calculated from the polar body's position - a reasonable estimate that is not always correct. Polarised-light optics show the spindle itself, so the egg can be turned and the needle placed with certainty.",
-      "At Lal Darwaja this is ₹10,000 on top of the IVF cycle, the same as our Ahmedabad and Mumbai centres publish. We suggest it where the expected egg yield is small or where a previous cycle fertilised poorly for no clear reason, and we will tell you when a good yield makes it unnecessary.",
+      "At Lal Darwaja this is ₹10,000 on top of the IVF cycle, the same as our Ahmedabad and Mumbai centres publish. We suggest it where the expected egg yield is small or where a previous cycle fertilised poorly for no clear reason, and we will tell you when a good yield makes it unnecessary. Full detail sits on our [Spindle View ICSI](/treatments/spindle-view-icsi) page. Addresses and timings for all our centres are on the [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -311,8 +311,8 @@ export function spindleSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "Our IVF Centre in Surat",
-    doctorsHeading: "Fertility Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Fertility Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The Lal Darwaja consultants plan the stimulation and decide, with the embryology team, whether spindle imaging is justified for your cycle.",
     doctors: doctorsFor("surat", "Surat", "Spindle View ICSI"),
 
@@ -329,7 +329,7 @@ export function spindleSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "How It Is Done at Lal Darwaja",
+      heading: "The Spindle View ICSI Process at Bavishi Fertility Institute, Surat",
       blurb: "A short additional step between egg collection and injection, inside the same day.",
       steps: [
         { title: "Decided with the protocol", body: "If a small yield is expected, spindle view is agreed and costed before stimulation begins." },
@@ -349,7 +349,7 @@ export function spindleSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "The options we weigh when the expected egg yield is small.",
       items: siblingsFor("surat", "Surat", "spindle-view-icsi"),
     },

@@ -46,7 +46,7 @@ export function ssrAhmedabad(): CityTreatmentView {
     intro: [
       "Azoospermia - no sperm in the ejaculate - affects around one in a hundred men, and the first thing worth saying is that it does not automatically mean no biological children. In a large proportion of cases sperm is still being produced, or is present in the epididymis, and simply cannot get out. Retrieving it surgically and injecting it directly into an egg is now routine work.",
       "Which procedure is right depends on why the sperm is absent. In obstructive azoospermia - a blockage, a previous vasectomy, absent vas deferens - sperm is usually present in good numbers just behind the obstruction, and PESA, a needle aspiration from the epididymis, or TESA, an aspiration from the testis, will recover it. In non-obstructive azoospermia, where production itself is impaired, the search is harder: TESE takes a small tissue sample, and micro-TESE uses an operating microscope to find the few seminiferous tubules still producing sperm.",
-      "At our Ahmedabad centres PESA, TESA and TESE are ₹25,000, and micro-TESE is ₹80,000. The retrieval is coordinated with your partner's egg collection so that whatever is recovered can be injected the same day, and surplus sperm can be frozen for later cycles at ₹3,000 per device.",
+      "At our **Ahmedabad** centres PESA, TESA and TESE are ₹25,000, and micro-TESE is ₹80,000. The retrieval is coordinated with your partner's egg collection so that whatever is recovered can be injected the same day, and surplus sperm can be frozen for later cycles at ₹3,000 per device. See our [surgical sperm retrieval](/treatments/surgical-sperm-retrieval) page for the full picture. Every Bavishi centre in the city is listed on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -66,8 +66,8 @@ export function ssrAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Where Sperm Retrieval Is Performed in Ahmedabad",
-    doctorsHeading: "Andrology and Male Infertility Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Andrology and Male Infertility Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "The retrieval, the embryology and your partner's cycle are planned by one team, because the timing between them is what makes the day work.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Surgical Sperm Retrieval"),
 
@@ -85,7 +85,7 @@ export function ssrAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "How the Procedure Works",
+      heading: "The Surgical Sperm Retrieval Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "A short day procedure, timed to your partner's egg collection.",
       steps: [
         { title: "Diagnosis first", body: "Repeat semen analysis, hormone profile, examination and, where indicated, karyotype and Y-chromosome microdeletion testing. These determine which procedure is appropriate." },
@@ -105,7 +105,7 @@ export function ssrAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "What goes alongside a retrieval, before and after.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "surgical-sperm-retrieval"),
     },
@@ -156,7 +156,7 @@ export function ssrMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Sperm Retrieval in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "Surgical Sperm Retrieval in",
       h1Em: "Mumbai",
       lead:
@@ -168,7 +168,7 @@ export function ssrMumbai(): CityTreatmentView {
     intro: [
       "The single most important thing after a diagnosis of azoospermia is working out which kind it is, because the two kinds have almost nothing in common except the report. Obstructive azoospermia means sperm is being made normally and cannot get out - a blockage, a previous vasectomy, or congenitally absent vas deferens. Non-obstructive azoospermia means the testis is producing little or nothing.",
       "In obstruction, retrieval is straightforward and the yield is usually good: PESA takes sperm from the epididymis with a fine needle, TESA from the testis. Both are short procedures and the sperm recovered is generally plentiful enough to freeze. In non-obstruction the position is harder - TESE samples tissue, and micro-TESE uses an operating microscope to search the testis tubule by tubule for the small pockets where production continues.",
-      "At our Mumbai centres PESA, TESA and TESE are ₹25,000 and micro-TESE is ₹80,000. All retrievals are performed at Ghatkopar and timed to your partner's egg collection, so sperm recovered in the morning is injected into eggs the same day. Where enough is found, freezing it at ₹3,000 per device can spare a second operation later.",
+      "At our **Mumbai** centres PESA, TESA and TESE are ₹25,000 and micro-TESE is ₹80,000. All retrievals are performed at Ghatkopar and timed to your partner's egg collection, so sperm recovered in the morning is injected into eggs the same day. Where enough is found, freezing it at ₹3,000 per device can spare a second operation later. We explain it in full on our [surgical sperm retrieval](/treatments/surgical-sperm-retrieval) page. You can see each centre, with maps, on our [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -188,8 +188,8 @@ export function ssrMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Our Mumbai Centres and Operating Unit",
-    doctorsHeading: "Andrology and Male Infertility Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Andrology and Male Infertility Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "Andrology, embryology and your partner's clinical team plan the day together, because everything here depends on timing.",
     doctors: doctorsFor("mumbai", "Mumbai", "Surgical Sperm Retrieval"),
 
@@ -207,7 +207,7 @@ export function ssrMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Day of the Retrieval",
+      heading: "The Surgical Sperm Retrieval Process at Bavishi Fertility Institute, Mumbai",
       blurb: "A short procedure at Ghatkopar, scheduled alongside your partner's egg collection.",
       steps: [
         { title: "Work-up and classification", body: "Repeat semen analysis, FSH, testosterone, examination, scrotal ultrasound and, in non-obstructive cases, karyotype and Y-microdeletion testing." },
@@ -227,7 +227,7 @@ export function ssrMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "The investigations and treatments that sit either side of a retrieval.",
       items: siblingsFor("mumbai", "Mumbai", "surgical-sperm-retrieval"),
     },
@@ -290,7 +290,7 @@ export function ssrSurat(): CityTreatmentView {
     intro: [
       "Men usually arrive at this page the week they received a semen report saying no sperm were seen. The first thing worth knowing is that the report itself is only the beginning: azoospermia needs confirming on a second, properly centrifuged sample, and then classifying, because obstructive and non-obstructive azoospermia are effectively different conditions.",
       "If the cause is obstruction - a blockage, a previous vasectomy, absent vas deferens - sperm is being made normally and is waiting behind the obstruction. A needle aspiration from the epididymis (PESA) or the testis (TESA) usually recovers plenty, and the outlook is good. If production itself is impaired, the search is harder, and micro-TESE under an operating microscope is the procedure that gives the best chance of finding the pockets where sperm is still being made.",
-      "The work-up - repeat analysis, hormone profile, examination, scrotal ultrasound and, where indicated, genetic testing - is done at Lal Darwaja. PESA, TESA and TESE are ₹25,000 and micro-TESE is ₹80,000, the same as our Ahmedabad and Mumbai centres, and the retrieval is coordinated with your partner's egg collection.",
+      "The work-up - repeat analysis, hormone profile, examination, scrotal ultrasound and, where indicated, genetic testing - is done at Lal Darwaja. PESA, TESA and TESE are ₹25,000 and micro-TESE is ₹80,000, the same as our Ahmedabad and Mumbai centres, and the retrieval is coordinated with your partner's egg collection. Full detail sits on our [surgical sperm retrieval](/treatments/surgical-sperm-retrieval) page. Addresses and timings for all our centres are on the [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -310,8 +310,8 @@ export function ssrSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "Our Surat Centre for Male Infertility",
-    doctorsHeading: "Male Infertility and Andrology Specialists in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Male Infertility and Andrology Specialists at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The Lal Darwaja team runs the work-up and the cycle, with the institute's andrology and embryology seniors involved in complex retrievals.",
     doctors: doctorsFor("surat", "Surat", "Surgical Sperm Retrieval"),
 
@@ -328,7 +328,7 @@ export function ssrSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "From Diagnosis to Retrieval",
+      heading: "The Surgical Sperm Retrieval Process at Bavishi Fertility Institute, Surat",
       blurb: "The assessment matters more than the operation, and it comes first.",
       steps: [
         { title: "Confirm the azoospermia", body: "A repeat sample, properly centrifuged and examined, before anything else is planned." },
@@ -348,7 +348,7 @@ export function ssrSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "What comes before and after a retrieval, depending on the diagnosis.",
       items: siblingsFor("surat", "Surat", "surgical-sperm-retrieval"),
     },

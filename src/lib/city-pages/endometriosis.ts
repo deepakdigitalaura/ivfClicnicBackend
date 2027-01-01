@@ -50,7 +50,7 @@ export function endoAhmedabad(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Endometriosis Treatment in Ahmedabad",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Since 1998",
       h1: "Endometriosis Treatment in",
       h1Em: "Ahmedabad",
       lead:
@@ -61,8 +61,8 @@ export function endoAhmedabad(): CityTreatmentView {
     introHeading: "What Is Endometriosis, and How Is It Diagnosed in Ahmedabad?",
     intro: [
       "Endometriosis is tissue similar to the lining of the womb growing where it should not - on the ovaries, the pelvic peritoneum, the ligaments behind the uterus, sometimes the bowel. It bleeds with every cycle, and because that blood has nowhere to go it causes inflammation, scarring and adhesions. The result is pain that is worse around the period, pain during intercourse, and in a substantial proportion of women, difficulty conceiving.",
-      "The reason it goes undiagnosed for years is that severe period pain is normalised. Women are told that bad periods run in the family, given painkillers, and only investigated when they fail to conceive. By then the disease has often progressed from superficial deposits to endometriomas on the ovary and adhesions that distort the tubes. A woman in Ahmedabad who has been missing two days of work every month since she was nineteen should have been scanned years before anyone asked her about fertility.",
-      "Bavishi Fertility Institute has worked in Ahmedabad since 1998, and endometriosis here is managed as one problem with two separate questions: what to do about the pain, and what to do about the fertility. The answers are not always the same, and the order in which they are tackled matters. Deciding the fertility plan before operating - not after - is the part most often got wrong, because ovarian surgery permanently costs egg reserve and that cost has to be weighed before the decision, not discovered afterwards.",
+      "The reason it goes undiagnosed for years is that severe period pain is normalised. Women are told that bad periods run in the family, given painkillers, and only investigated when they fail to conceive. By then the disease has often progressed from superficial deposits to endometriomas on the ovary and adhesions that distort the tubes. A woman in **Ahmedabad** who has been missing two days of work every month since she was nineteen should have been scanned years before anyone asked her about fertility.",
+      "Bavishi Fertility Institute has worked in Ahmedabad since 1998, and endometriosis here is managed as one problem with two separate questions: what to do about the pain, and what to do about the fertility. The answers are not always the same, and the order in which they are tackled matters. Deciding the fertility plan before operating - not after - is the part most often got wrong, because ovarian surgery permanently costs egg reserve and that cost has to be weighed before the decision, not discovered afterwards. Couples looking for the **best endometriosis specialist in Ahmedabad** are usually looking for exactly that judgement - someone who decides the fertility plan before the operating list, not after it. We explain it in full on our [Endometriosis Treatment](/treatments/endometriosis) page. You can see each centre, with maps, on our [Ahmedabad page](/locations/ahmedabad).",
     ],
 
     areasServed: {
@@ -92,8 +92,8 @@ export function endoAhmedabad(): CityTreatmentView {
     },
 
     centres: centresFor("ahmedabad", f.labCentreSlug),
-    centresHeading: "Endometriosis and Fertility Centres in Ahmedabad",
-    doctorsHeading: "Endometriosis Specialists in Ahmedabad",
+    centresHeading: "Bavishi Fertility Institute Centres in Ahmedabad",
+    doctorsHeading: "Endometriosis Specialists at Bavishi Fertility Institute, Ahmedabad",
     doctorsBlurb: "Endometriosis sits across gynaecology, pain management and reproductive medicine. The consultation covers all three, so the plan does not treat the pain at the cost of the fertility or the reverse.",
     doctors: doctorsFor("ahmedabad", "Ahmedabad", "Endometriosis Treatment"),
 
@@ -113,7 +113,7 @@ export function endoAhmedabad(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Endometriosis Treatment Process, Step by Step",
+      heading: "The Endometriosis Treatment Process at Bavishi Fertility Institute, Ahmedabad",
       blurb: "Confirm, stage, measure the reserve, then decide pain and fertility in the right order.",
       steps: [
         { title: "History taken seriously", body: "When the pain started, where it sits, what it stops you doing, and whether it has changed. The pattern over years is diagnostic in a way a single scan is not." },
@@ -142,7 +142,7 @@ export function endoAhmedabad(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Ahmedabad",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Ahmedabad",
       blurb: "What endometriosis care commonly leads to once the staging is known.",
       items: siblingsFor("ahmedabad", "Ahmedabad", "endometriosis"),
     },
@@ -214,7 +214,7 @@ export function endoMumbai(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Endometriosis Treatment in Mumbai",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Five centres across Mumbai",
       h1: "Endometriosis Treatment in",
       h1Em: "Mumbai",
       lead:
@@ -224,9 +224,9 @@ export function endoMumbai(): CityTreatmentView {
 
     introHeading: "Endometriosis Treatment in Mumbai - Surgery, IVF and the Order of Decisions",
     intro: [
-      "Endometriosis in Mumbai is usually diagnosed earlier than elsewhere, and treated more often. Access to laparoscopic surgery is good, and a woman with painful periods and an ovarian cyst is likely to be offered an operation within a year or two of presenting. That is a genuine advantage over the seven-to-ten-year delay seen in smaller cities - but it creates a different problem, which is the one most of our Mumbai referrals arrive with.",
+      "Endometriosis in **Mumbai** is usually diagnosed earlier than elsewhere, and treated more often. Access to laparoscopic surgery is good, and a woman with painful periods and an ovarian cyst is likely to be offered an operation within a year or two of presenting. That is a genuine advantage over the seven-to-ten-year delay seen in smaller cities - but it creates a different problem, which is the one most of our Mumbai referrals arrive with.",
       "The problem is repeat surgery. Endometriosis recurs: roughly a fifth to a half of women have symptoms again within five years of a first operation. The instinct is to operate again. For pain, that is often reasonable. For fertility, it frequently is not - every ovarian cystectomy removes normal ovarian tissue along with the endometrioma, and a woman on her second or third operation can find her AMH has fallen far enough to change what IVF can realistically achieve. The damage is cumulative and it is not reversible.",
-      "So the sequence here is: measure first, decide second, operate only if the decision calls for it. AMH, antral follicle count, a detailed scan to map the disease, and a clear statement of which problem we are solving - pain or conception. Consultations and scans run at Ghatkopar, Thane, Vile Parle, Borivali or Vashi so that a tracking cycle or a pre-operative work-up does not turn into four cross-city trips, with only the embryology laboratory centralised at Ghatkopar.",
+      "So the sequence here is: measure first, decide second, operate only if the decision calls for it. AMH, antral follicle count, a detailed scan to map the disease, and a clear statement of which problem we are solving - pain or conception. Consultations and scans run at Ghatkopar, Thane, Vile Parle, Borivali or Vashi so that a tracking cycle or a pre-operative work-up does not turn into four cross-city trips, with only the embryology laboratory centralised at Ghatkopar. Full detail sits on our [Endometriosis Treatment](/treatments/endometriosis) page. Addresses and timings for all our centres are on the [Mumbai page](/locations/mumbai).",
     ],
 
     areasServed: {
@@ -256,8 +256,8 @@ export function endoMumbai(): CityTreatmentView {
     },
 
     centres: centresFor("mumbai", f.labCentreSlug),
-    centresHeading: "Endometriosis Clinics Across Mumbai and Navi Mumbai",
-    doctorsHeading: "Endometriosis Specialists in Mumbai",
+    centresHeading: "Bavishi Fertility Institute Centres in Mumbai",
+    doctorsHeading: "Endometriosis Specialists at Bavishi Fertility Institute, Mumbai",
     doctorsBlurb: "Previous operation notes are read before any new plan is made. What was found, what was removed and how much ovary was taken changes the recommendation more than any new scan does.",
     doctors: doctorsFor("mumbai", "Mumbai", "Endometriosis Treatment"),
 
@@ -277,7 +277,7 @@ export function endoMumbai(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Endometriosis Treatment Process in Mumbai, Step by Step",
+      heading: "The Endometriosis Treatment Process at Bavishi Fertility Institute, Mumbai",
       blurb: "Read the history, map the disease, measure the reserve, then choose between surgery and IVF on evidence.",
       steps: [
         { title: "Reviewing previous surgery", body: "Operation notes and histopathology from any earlier laparoscopy. What was found, what was excised, and whether ovarian tissue was removed - this is the single most useful document you can bring." },
@@ -290,7 +290,7 @@ export function endoMumbai(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Mumbai",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Mumbai",
       blurb: "Where endometriosis care leads once the surgery-or-IVF question is settled.",
       items: siblingsFor("mumbai", "Mumbai", "endometriosis"),
     },
@@ -361,7 +361,7 @@ export function endoSurat(): CityTreatmentView {
     },
 
     hero: {
-      eyebrow: "Endometriosis Treatment in Surat",
+      eyebrow: "Bavishi Fertility Institute \u00b7 Lal Darwaja, Surat",
       h1: "Endometriosis Treatment in",
       h1Em: "Surat",
       lead:
@@ -371,9 +371,9 @@ export function endoSurat(): CityTreatmentView {
 
     introHeading: "Endometriosis Treatment in Surat - From Period Pain to Diagnosis",
     intro: [
-      "Almost every woman who comes to the Surat centre with endometriosis comes because of pain. Periods that need a day in bed, pain that begins before the bleeding does, pain during intercourse that has never been mentioned to anyone. Most have been told at some point that bad periods run in the family. Some have been taking painkillers since their late teens. The fertility question usually arrives later, and often only because a scan found a cyst.",
+      "Almost every woman who comes to the **Surat** centre with [endometriosis](/treatments/endometriosis) comes because of pain. Periods that need a day in bed, pain that begins before the bleeding does, pain during intercourse that has never been mentioned to anyone. Most have been told at some point that bad periods run in the family. Some have been taking painkillers since their late teens. The fertility question usually arrives later, and often only because a scan found a cyst.",
       "That order is the problem. Endometriosis is progressive: superficial deposits become endometriomas, endometriomas cause adhesions, adhesions distort the tubes. Each year of being told the pain is normal is a year in which the disease advances and the eventual fertility options narrow. A woman of twenty-four with severe dysmenorrhoea deserves a proper scan, not reassurance.",
-      "At Lal Darwaja the assessment starts with the pain history and a detailed transvaginal ultrasound - a longer, more targeted scan than a routine pelvic one, looking specifically for endometriomas, nodules behind the uterus and the signs of adhesion. If a cyst is found, AMH and antral follicle count follow immediately, because the decision about surgery depends entirely on how much ovarian reserve there is to lose. Pain relief and fertility are then planned as two separate questions, in whichever order your life actually requires.",
+      "At Lal Darwaja the assessment starts with the pain history and a detailed transvaginal ultrasound - a longer, more targeted scan than a routine pelvic one, looking specifically for endometriomas, nodules behind the uterus and the signs of adhesion. If a cyst is found, AMH and antral follicle count follow immediately, because the decision about surgery depends entirely on how much ovarian reserve there is to lose. Pain relief and fertility are then planned as two separate questions, in whichever order your life actually requires. Every Bavishi centre in the city is listed on our [Surat page](/locations/surat).",
     ],
 
     areasServed: {
@@ -403,8 +403,8 @@ export function endoSurat(): CityTreatmentView {
     },
 
     centres: centresFor("surat", f.labCentreSlug),
-    centresHeading: "The Bavishi Centre in Surat",
-    doctorsHeading: "Endometriosis Doctors in Surat",
+    centresHeading: "Bavishi Fertility Institute Centres in Surat",
+    doctorsHeading: "Endometriosis Doctors at Bavishi Fertility Institute, Surat",
     doctorsBlurb: "The same team handles the diagnosis, the pain plan and any eventual fertility treatment, so the staging and the reserve figures stay with one set of hands rather than being repeated at each referral.",
     doctors: doctorsFor("surat", "Surat", "Endometriosis Treatment"),
 
@@ -424,7 +424,7 @@ export function endoSurat(): CityTreatmentView {
     },
 
     process: {
-      heading: "The Endometriosis Treatment Process in Surat, Step by Step",
+      heading: "The Endometriosis Treatment Process at Bavishi Fertility Institute, Surat",
       blurb: "Take the pain seriously, scan properly, measure the reserve, then plan pain and fertility separately.",
       steps: [
         { title: "A full pain history", body: "When it started, where it sits, what it prevents, how it has changed. This history alone identifies most cases long before any imaging." },
@@ -437,7 +437,7 @@ export function endoSurat(): CityTreatmentView {
     },
 
     siblings: {
-      heading: "Related Treatments in Surat",
+      heading: "Other Fertility Treatments at Bavishi Fertility Institute, Surat",
       blurb: "What follows an endometriosis diagnosis when natural conception is not happening.",
       items: siblingsFor("surat", "Surat", "endometriosis"),
     },

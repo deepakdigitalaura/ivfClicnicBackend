@@ -30,6 +30,7 @@ import { GoogleReviews } from "@/components/location-sections";
 import { ReadingCarousel } from "@/components/reading-carousel";
 import { CalculatorCrossLinks } from "@/components/calculator-cross-links";
 import { readingForTreatmentCity } from "@/lib/location-reading";
+import { Rich } from "@/components/rich-copy";
 import { getReviews } from "@/lib/reviews";
 import type { CityTreatmentView, CitySectionKey } from "@/lib/city-ivf";
 import {
@@ -725,7 +726,7 @@ export function CityTreatmentPage({ view }: { view: CityTreatmentView }) {
         </Reveal>
         {v.intro.map((p, i) => (
           <Reveal key={i} delay={i * 0.05}>
-            <p className="text-lg leading-relaxed text-muted-foreground">{p}</p>
+            <p className="text-lg leading-relaxed text-muted-foreground"><Rich text={p} /></p>
           </Reveal>
         ))}
       </div>
