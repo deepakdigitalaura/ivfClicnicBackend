@@ -21,7 +21,14 @@ export async function generateMetadata(
   const c = clippings.find((x) => x.slug === slug);
   if (!c) return {};
 
-  const title = `${c.headline} — ${c.publication} | Bavishi Fertility Institute`;
+  /* The brand suffix costs 30 characters and Google cuts it off anyway on a
+   * news headline, which is already long. Keep it only where the whole title
+   * still fits in the ~60 characters Google shows; otherwise the headline and
+   * the publication — the two things a reader is actually looking for — get
+   * the space instead. Shorter clippings are unchanged. */
+  const titleBase = `${c.headline} — ${c.publication}`;
+  const titleFull = `${titleBase} | Bavishi Fertility Institute`;
+  const title = titleFull.length <= 60 ? titleFull : titleBase;
   return withPageSeoOverride(pressHref(c.slug), {
     title,
     description: c.summary,

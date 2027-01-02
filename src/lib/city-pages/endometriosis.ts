@@ -46,7 +46,7 @@ export function endoAhmedabad(): CityTreatmentView {
     meta: {
       title: "Endometriosis Treatment in Ahmedabad | Pain & Fertility Care",
       description:
-        "Endometriosis treatment in Ahmedabad at Bavishi Fertility Institute. Diagnosed without years of delay, staged properly, and treated with your fertility plan decided before any surgery.",
+        "Endometriosis treatment in Ahmedabad. Diagnosed without years of delay, staged properly, with your fertility plan decided before any surgery.",
     },
 
     hero: {
@@ -210,7 +210,7 @@ export function endoMumbai(): CityTreatmentView {
     meta: {
       title: "Endometriosis Treatment in Mumbai | Surgery or IVF Decision",
       description:
-        "Endometriosis treatment in Mumbai across five Bavishi centres. For women who have already had one laparoscopy - whether a second operation or IVF is the better next step, decided on the numbers.",
+        "Endometriosis treatment in Mumbai. Already had one laparoscopy? Whether a second operation or IVF is the better next step, decided on the numbers.",
     },
 
     hero: {
@@ -355,9 +355,9 @@ export function endoSurat(): CityTreatmentView {
     ],
 
     meta: {
-      title: "Endometriosis Treatment in Surat | Severe Period Pain & Cysts",
+      title: "Endometriosis Treatment in Surat | Period Pain & Cysts",
       description:
-        "Endometriosis treatment in Surat at Lal Darwaja. Severe period pain investigated rather than normalised, chocolate cysts assessed properly, and fertility protected before any surgery.",
+        "Endometriosis treatment in Surat. Severe period pain investigated rather than normalised, chocolate cysts assessed, fertility protected before surgery.",
     },
 
     hero: {

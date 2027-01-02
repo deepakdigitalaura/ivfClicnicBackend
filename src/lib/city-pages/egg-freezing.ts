@@ -52,7 +52,7 @@ export function eggFreezingAhmedabad(): CityTreatmentView {
     meta: {
       title: "Egg Freezing in Ahmedabad | Fertility Preservation & Costs",
       description:
-        "Egg freezing in Ahmedabad at Bavishi Fertility Institute. How many eggs you actually need at your age, what the realistic chance of a baby is, and whether it is worth doing now.",
+        "Egg freezing in Ahmedabad. How many eggs you actually need at your age, the realistic chance of a baby, and whether it is worth doing now.",
     },
 
     hero: {
@@ -210,7 +210,7 @@ export function eggFreezingMumbai(): CityTreatmentView {
     meta: {
       title: "Egg Freezing Cost in Mumbai | What You Pay and What You Get",
       description:
-        "Egg freezing in Mumbai across five Bavishi centres. What the cycle, the medication and the annual storage actually cost, and what number of eggs that money needs to buy.",
+        "Egg freezing in Mumbai across five Bavishi centres. What the cycle, medication and annual storage cost — and how many eggs that money must buy.",
     },
 
     hero: {
@@ -366,7 +366,7 @@ export function eggFreezingSurat(): CityTreatmentView {
     ],
 
     meta: {
-      title: "Egg Freezing in Surat | Fertility Preservation Before Treatment",
+      title: "Egg Freezing in Surat | Fertility Preservation",
       description:
         "Egg freezing and fertility preservation in Surat at Lal Darwaja - including urgent preservation before chemotherapy, radiotherapy or ovarian surgery.",
     },

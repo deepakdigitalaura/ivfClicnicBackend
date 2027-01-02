@@ -51,7 +51,7 @@ export function lowAmhAhmedabad(): CityTreatmentView {
     meta: {
       title: "Low AMH Treatment in Ahmedabad | Poor Ovarian Reserve Care",
       description:
-        "Low AMH and poor ovarian reserve treatment in Ahmedabad. What the number actually means, why no medicine raises it, and how to plan treatment while the eggs you have are still usable.",
+        "Low AMH and poor ovarian reserve in Ahmedabad. What the number means, why no medicine raises it, and how to plan while your eggs are still usable.",
     },
 
     hero: {
@@ -198,7 +198,7 @@ export function lowAmhMumbai(): CityTreatmentView {
     meta: {
       title: "Low AMH Treatment in Mumbai | IVF With Poor Ovarian Reserve",
       description:
-        "Low AMH and poor ovarian reserve treatment in Mumbai. Protocols built for poor responders, egg accumulation across cycles, and an honest view of what each attempt can achieve.",
+        "Low AMH and poor ovarian reserve in Mumbai. Protocols built for poor responders, egg accumulation across cycles, and what each attempt can achieve.",
     },
 
     hero: {
@@ -343,7 +343,7 @@ export function lowAmhSurat(): CityTreatmentView {
     ],
 
     meta: {
-      title: "Low AMH Treatment in Surat | Poor Ovarian Reserve & Fertility",
+      title: "Low AMH Treatment in Surat | Poor Ovarian Reserve",
       description:
         "Low AMH treatment in Surat at Lal Darwaja. An honest answer on whether any medicine raises AMH, what the number really means, and how to use the time you have.",
     },

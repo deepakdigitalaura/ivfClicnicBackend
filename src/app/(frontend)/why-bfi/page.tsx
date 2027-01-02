@@ -10,7 +10,7 @@ const PATH = "/why-bfi";
 
 export async function generateMetadata(): Promise<Metadata> {
   const data = await getWhyBfiPage();
-  const title = data.metaTitle || "Why Choose Bavishi Fertility Institute | Best IVF Clinic in India";
+  const title = data.metaTitle || "Why Choose Bavishi Fertility Institute | IVF in India";
   const description = data.metaDescription ||
     "25+ years of pioneering IVF in India. 30,000+ successful pregnancies. Class 1000 labs, OHSS-free clinic, ethical practice — discover why families trust Bavishi Fertility Institute.";
   return withPageSeoOverride(PATH, {

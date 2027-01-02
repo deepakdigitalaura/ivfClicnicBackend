@@ -25,7 +25,21 @@ export async function generateMetadata(
   const { slug } = await params;
   const d = await getDoctor(slug);
   if (!d) return {};
-  const title = d.metaTitle || `${d.name} — ${d.specialty} | Bavishi Fertility Institute`;
+  /* The name and the specialty are what a patient searches for, so neither is
+   * ever shortened; it is the brand suffix that gives way. The longest form
+   * that still fits in the ~60 characters Google displays wins. Two doctors
+   * (Deepali Pandya, Parnnika Agarwal) have a specialty line long enough that
+   * no suffix fits — their titles used to run to 95 characters, with the
+   * whole tail cut off. A CMS metaTitle still overrides all of this. */
+  const titleBase = `${d.name} — ${d.specialty}`;
+  const titleOptions = [
+    `${titleBase} | Bavishi Fertility Institute`,
+    `${titleBase} | Bavishi Fertility`,
+    `${titleBase} | Bavishi`,
+    titleBase,
+  ];
+  const title =
+    d.metaTitle || titleOptions.find((t) => t.length <= 60) || titleBase;
   const description = d.metaDescription || d.shortBio;
   return withPageSeoOverride(`/doctors/${d.slug}`, {
     title,

@@ -10,7 +10,7 @@ const PATH = "/treatments/female-infertility";
 
 export async function generateMetadata(): Promise<Metadata> {
   const data = await getCategoryHub("female-infertility");
-  const title = data.metaTitle || "Female Infertility Treatments — Personalised Pathways to Motherhood";
+  const title = data.metaTitle || "Female Infertility Treatment — Personalised Pathways";
   const description = data.metaDescription ||
     "Specialised treatment for PCOS, endometriosis, low ovarian reserve, fibroids, and more. Personalised fertility pathways by Bavishi Fertility Institute's expert gynaecologists.";
   return withPageSeoOverride(PATH, {
