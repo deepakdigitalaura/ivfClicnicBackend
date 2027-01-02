@@ -300,6 +300,40 @@ export function CityPage({ city, cmsBlogs, stats }: { city: City | ResolvedCity;
         <ContactInfo centres={centres} withMap title={ed("sectionLabels.contactTitle", sl.contactTitle || `Contact our ${em(city.name + " centres")}`)} subtitle={ed("sectionLabels.contactSubtitle", sl.contactSubtitle || "Call, WhatsApp or visit — whichever is easiest for you.")} />
       )}
 
+      {/* Areas we serve.
+          Every centre already carries a `nearby` list (locations.ts calls it
+          "areas served (local SEO)") and the centre pages render it, but the
+          city hub never did — on /locations/ahmedabad those neighbourhood
+          names appeared only buried inside an FAQ answer. This section puts
+          them on the page as plain text, which is what "IVF in
+          <neighbourhood>" searches and AI answer engines actually read.
+          Existing data only; no new claims. A centre with no `nearby` list is
+          skipped, and the whole section disappears if none has one. */}
+      {centres.some((c) => c.nearby.length > 0) && (
+        <section className="container-px mx-auto max-w-[1400px] py-8 md:py-14">
+          <SectionHead
+            center
+            eyebrow="Areas we serve"
+            title={<>Patients we care for across <em className="font-display italic text-[color:var(--rose)]">{city.name}</em></>}
+          />
+          <Stagger className="mt-9 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {centres.filter((c) => c.nearby.length > 0).map((c) => (
+              <StaggerItem key={c.slug}>
+                <div className="flex h-full flex-col rounded-3xl border border-border/70 bg-card p-6 shadow-soft">
+                  <h3 className="flex items-center gap-2 text-base font-semibold text-[color:var(--plum)]">
+                    <MapPin className="h-4 w-4 shrink-0 text-[color:var(--rose)]" />
+                    {c.name}
+                  </h3>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                    {c.nearby.join(" · ")}
+                  </p>
+                </div>
+              </StaggerItem>
+            ))}
+          </Stagger>
+        </section>
+      )}
+
       {/* FAQ */}
       {city.faqs.length > 0 && (
         <section className="container-px mx-auto max-w-3xl px-0 py-8 md:py-14">
