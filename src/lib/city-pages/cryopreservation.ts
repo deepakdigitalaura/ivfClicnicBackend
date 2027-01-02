@@ -47,7 +47,7 @@ export function cryoAhmedabad(): CityTreatmentView {
     meta: {
       title: "Cryopreservation in Ahmedabad | Embryo & Sperm Freezing",
       description:
-        "Cryopreservation in Ahmedabad at Bavishi Fertility Institute. Embryo and sperm freezing, how vitrification works, and exactly what you are consenting to when something is stored.",
+        "Cryopreservation in Ahmedabad. Embryo and sperm freezing, how vitrification works, and exactly what you are consenting to when something is stored.",
     },
 
     hero: {
@@ -203,7 +203,7 @@ export function cryoMumbai(): CityTreatmentView {
     ],
 
     meta: {
-      title: "Cryopreservation in Mumbai | Embryo & Sperm Freezing, Storage",
+      title: "Cryopreservation in Mumbai | Embryo & Sperm Freezing",
       description:
         "Cryopreservation in Mumbai. Embryo and sperm freezing at the Ghatkopar laboratory, what storage involves, and how samples are handled across five centres.",
     },
@@ -361,7 +361,7 @@ export function cryoSurat(): CityTreatmentView {
     ],
 
     meta: {
-      title: "Cryopreservation in Surat | Sperm & Embryo Freezing at Lal Darwaja",
+      title: "Cryopreservation in Surat | Sperm & Embryo Freezing",
       description:
         "Cryopreservation in Surat at Lal Darwaja. Sperm freezing for men working away or before cancer treatment, embryo freezing, and how storage and consent work.",
     },

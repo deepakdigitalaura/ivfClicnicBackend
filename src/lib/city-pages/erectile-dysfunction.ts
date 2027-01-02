@@ -25,7 +25,7 @@ export function edAhmedabad(): CityTreatmentView {
     meta: {
       title: "Erectile Dysfunction Treatment in Ahmedabad | Bavishi",
       description:
-        "Erectile dysfunction treatment in Ahmedabad. Assessed as a medical problem with real causes - cardiovascular, hormonal, medication or psychological - in private.",
+        "Erectile dysfunction treatment in Ahmedabad. Assessed as a medical problem with real causes — cardiovascular, hormonal or medication — in private.",
     },
 
     hero: {

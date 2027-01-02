@@ -143,7 +143,7 @@ export function asthenoMumbai(): CityTreatmentView {
     meta: {
       title: "Low Sperm Motility Treatment in Mumbai | Asthenospermia",
       description:
-        "Asthenospermia treatment in Mumbai. Samples produced and assessed on site at five centres, with the washed motile count reported - the number that decides treatment.",
+        "Asthenospermia treatment in Mumbai. Samples produced and assessed on site at five centres, with the washed motile count — the number that decides treatment.",
     },
 
     hero: {

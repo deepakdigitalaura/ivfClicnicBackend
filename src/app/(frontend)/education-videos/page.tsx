@@ -10,7 +10,7 @@ const PATH = "/education-videos";
 
 export async function generateMetadata(): Promise<Metadata> {
   return withPageSeoOverride(PATH, {
-    title: "Fertility Education Videos — IVF, PCOS, Male Infertility & More | Bavishi Fertility Institute",
+    title: "Fertility Education Videos — IVF, PCOS & Male Infertility",
     description:
       "Expert fertility education videos from Bavishi specialists — IVF, egg freezing, male infertility, embryo transfer and more.",
     alternates: { canonical: PATH },

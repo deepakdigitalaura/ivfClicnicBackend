@@ -44,7 +44,7 @@ export function ovarianRejuvAhmedabad(): CityTreatmentView {
     ],
 
     meta: {
-      title: "Ovarian Rejuvenation in Ahmedabad | Honest Evidence & Options",
+      title: "Ovarian Rejuvenation in Ahmedabad | The Honest Evidence",
       description:
         "Ovarian rejuvenation in Ahmedabad. What ovarian PRP can and cannot do for low AMH, what the evidence actually shows, and who it is reasonable to offer it to.",
     },
@@ -204,7 +204,7 @@ export function ovarianRejuvMumbai(): CityTreatmentView {
     meta: {
       title: "Ovarian Rejuvenation in Mumbai | What It Can and Cannot Do",
       description:
-        "Ovarian rejuvenation in Mumbai. An honest assessment of ovarian PRP for poor responders, how to judge the claims being made, and what to do instead if it is not right for you.",
+        "Ovarian rejuvenation in Mumbai. An honest assessment of ovarian PRP for poor responders, how to judge the claims, and what to do if it is not for you.",
     },
 
     hero: {
@@ -360,7 +360,7 @@ export function ovarianRejuvSurat(): CityTreatmentView {
     ],
 
     meta: {
-      title: "Ovarian Rejuvenation in Surat | Low AMH, PRP and the Evidence",
+      title: "Ovarian Rejuvenation in Surat | Low AMH & PRP Evidence",
       description:
         "Ovarian rejuvenation in Surat at Lal Darwaja. What ovarian PRP is, why no supplement rejuvenates an ovary, and what genuinely helps when reserve is low.",
     },

@@ -50,9 +50,9 @@ export function naturalAhmedabad(): CityTreatmentView {
     ],
 
     meta: {
-      title: "How to Conceive Naturally | Natural Fertility Care in Ahmedabad",
+      title: "How to Conceive Naturally | Fertility Care in Ahmedabad",
       description:
-        "How to conceive naturally - timing, the fertile window and what genuinely improves your chances, plus honest guidance on when a clinic in Ahmedabad is actually needed.",
+        "How to conceive naturally — timing, the fertile window and what genuinely improves your chances, plus when a clinic in Ahmedabad is actually needed.",
     },
 
     hero: {
@@ -210,7 +210,7 @@ export function naturalMumbai(): CityTreatmentView {
     meta: {
       title: "How to Get Pregnant Naturally | When to Stop Waiting, Mumbai",
       description:
-        "How to conceive naturally and when a year of trying is too long to wait. Age-based guidance on seeking help, from Bavishi Fertility Institute's five Mumbai centres.",
+        "How to conceive naturally, and when a year of trying is too long to wait. Age-based guidance from Bavishi Fertility Institute’s five Mumbai centres.",
     },
 
     hero: {
@@ -368,7 +368,7 @@ export function naturalSurat(): CityTreatmentView {
     meta: {
       title: "How to Conceive Naturally | Basic Fertility Tests in Surat",
       description:
-        "How to conceive naturally, and the basic tests both partners should have before assuming nothing is wrong. Natural fertility guidance from Bavishi Fertility Institute, Surat.",
+        "How to conceive naturally, and the basic tests both partners should have before assuming anything is wrong. Natural fertility guidance in Surat.",
     },
 
     hero: {

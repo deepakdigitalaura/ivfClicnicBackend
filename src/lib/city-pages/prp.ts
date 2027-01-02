@@ -53,7 +53,7 @@ export function prpAhmedabad(): CityTreatmentView {
     meta: {
       title: "PRP Treatment in Ahmedabad | Thin Endometrium & Implantation",
       description:
-        "PRP treatment for infertility in Ahmedabad. What intrauterine PRP does for a thin uterine lining, who it is genuinely for, and why it is not offered to everyone.",
+        "PRP treatment for infertility in Ahmedabad. What intrauterine PRP does for a thin uterine lining, who it is for, and why it is not offered to everyone.",
     },
 
     hero: {
@@ -212,7 +212,7 @@ export function prpMumbai(): CityTreatmentView {
     meta: {
       title: "PRP Treatment in Mumbai | Recurrent Implantation Failure",
       description:
-        "PRP treatment in Mumbai across five Bavishi centres. Where PRP fits in a recurrent implantation failure work-up, and the questions that should be answered before it is offered.",
+        "PRP treatment in Mumbai. Where PRP fits in a recurrent implantation failure work-up, and the questions that should be answered before it is offered.",
     },
 
     hero: {

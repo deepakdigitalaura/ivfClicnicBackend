@@ -64,7 +64,7 @@ export function pcosAhmedabad(): CityTreatmentView {
     meta: {
       title: "PCOS Treatment in Ahmedabad | Ovulation, Cycles & Fertility",
       description:
-        "PCOS treatment in Ahmedabad at Bavishi Fertility Institute. Diagnosis done properly, ovulation restored with the simplest effective step, and IVF only when it is genuinely needed.",
+        "PCOS treatment in Ahmedabad. Diagnosis done properly, ovulation restored with the simplest effective step, and IVF only when it is genuinely needed.",
     },
 
     hero: {
@@ -211,7 +211,7 @@ export function pcosMumbai(): CityTreatmentView {
     meta: {
       title: "PCOS Treatment in Mumbai | PCOS Doctors & Ovulation Care",
       description:
-        "PCOS treatment in Mumbai across five Bavishi centres. For women whose tablets have not worked - a proper reassessment, tracked ovulation, and scan visits planned around the commute.",
+        "PCOS treatment in Mumbai. For women whose tablets have not worked — a proper reassessment, tracked ovulation, and scans planned around the commute.",
     },
 
     hero: {
@@ -358,7 +358,7 @@ export function pcosSurat(): CityTreatmentView {
     meta: {
       title: "PCOS Treatment in Surat | Irregular Periods & Fertility",
       description:
-        "PCOS and PCOD treatment in Surat at Lal Darwaja. Irregular cycles investigated properly, ovulation restored safely, and stimulation planned so that over-response is avoided.",
+        "PCOS and PCOD treatment in Surat. Irregular cycles investigated properly, ovulation restored safely, and stimulation planned to avoid over-response.",
     },
 
     hero: {

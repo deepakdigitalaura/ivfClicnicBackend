@@ -44,9 +44,9 @@ export function fibroidAhmedabad(): CityTreatmentView {
     ],
 
     meta: {
-      title: "Fibroid Treatment in Ahmedabad | Which Fibroids Affect Fertility",
+      title: "Fibroid Treatment in Ahmedabad | Fibroids & Fertility",
       description:
-        "Fibroid treatment in Ahmedabad at Bavishi Fertility Institute. Which fibroids actually affect fertility, which can safely be left alone, and when surgery is genuinely worth it.",
+        "Fibroid treatment in Ahmedabad. Which fibroids actually affect fertility, which can safely be left alone, and when surgery is genuinely worth it.",
     },
 
     hero: {
@@ -193,7 +193,7 @@ export function fibroidMumbai(): CityTreatmentView {
     meta: {
       title: "Fibroid Treatment in Mumbai | Myomectomy or IVF First?",
       description:
-        "Fibroid treatment in Mumbai across five Bavishi centres. If you have been offered a myomectomy, a second look at whether the fibroid is actually the reason you are not conceiving.",
+        "Fibroid treatment in Mumbai. Offered a myomectomy? A second look at whether the fibroid is really the reason you are not conceiving.",
     },
 
     hero: {
@@ -338,9 +338,9 @@ export function fibroidSurat(): CityTreatmentView {
     ],
 
     meta: {
-      title: "Fibroid Treatment in Surat | Heavy Bleeding, Anaemia & Fertility",
+      title: "Fibroid Treatment in Surat | Heavy Bleeding & Fertility",
       description:
-        "Fibroid treatment in Surat at Lal Darwaja. Heavy periods and anaemia treated properly, the fibroid classified before any surgery, and fertility assessed at the same visit.",
+        "Fibroid treatment in Surat. Heavy periods and anaemia treated properly, the fibroid classified before surgery, fertility assessed at the same visit.",
     },
 
     hero: {
