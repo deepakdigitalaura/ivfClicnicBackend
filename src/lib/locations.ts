@@ -192,7 +192,7 @@ export const CENTRES: Centre[] = [
       "Pharmacy & sample collection",
     ],
     doctors: ["himanshu-bavishi", "falguni-bavishi", "parth-bavishi", "janki-bavishi"],
-    treatments: ["ivf", "icsi", "iui", "male-infertility", "female-infertility", "fertility-preservation"],
+    treatments: ["ivf", "icsi", "iui", "male-infertility", "female-infertility", "fertility-preservation", "surrogacy"],
     faqs: [
       { q: "Where is the Bavishi Fertility Institute Paldi IVF centre?", a: "It is at Paldi Cross Roads — opposite Manjulal Municipal Garden, next to Adani CNG & Orion Complex, Paldi, Ahmedabad – 380007. This is Bavishi Fertility Institute's head office and flagship lab, established in 1998." },
       { q: "Is Bavishi hospital Paldi the same as Bavishi Fertility Institute?", a: "Yes. Bavishi hospital Paldi, Bavishi fertility clinic Paldi and Bavishi Fertility Institute Paldi all refer to the same centre at Paldi Cross Roads. It is the institute's head office and flagship IVF laboratory in Ahmedabad, and has operated from this address since 1998." },
