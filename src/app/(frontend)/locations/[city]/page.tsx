@@ -69,7 +69,7 @@ export async function generateMetadata(
      * NOTE: a pageSeo document in the CMS overrides both of these. Surat has
      * one, so changing this default alone will not change that page. */
     const place = c.name || centre.area;
-    const title = c.metaTitle || `Best IVF Centre in ${place} — Bavishi Fertility Institute`;
+    const title = c.metaTitle || `IVF Centre in ${place} — Bavishi Fertility Institute`;
     const description = c.metaDescription || `Looking for the best IVF centre in ${place}? Bavishi Fertility Institute offers IVF, ICSI and IUI with senior doctors since 1998 and an on-site Class 1000 embryology lab.`;
     return withPageSeoOverride(`/locations/${c.slug}`, {
       title,
@@ -80,7 +80,7 @@ export async function generateMetadata(
   }
 
   const count = centresForCity(c.slug).length || (await getPublishedCentresForCity(c.slug)).length;
-  const title = c.metaTitle || `Best IVF Centre in ${c.name} — Bavishi Fertility Institute`;
+  const title = c.metaTitle || `IVF Centre in ${c.name} — Bavishi Fertility Institute`;
   const description = c.metaDescription || `Looking for the best IVF centre in ${c.name}? Bavishi Fertility Institute offers IVF, ICSI & IUI across ${count} ${count === 1 ? "centre" : "centres"} with Class 1000 labs and senior doctors since 1998.`;
   return withPageSeoOverride(`/locations/${c.slug}`, {
     title,

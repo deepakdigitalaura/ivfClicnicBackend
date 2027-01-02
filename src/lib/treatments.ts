@@ -3043,7 +3043,7 @@ export const pcos = defineTreatment({
   alternateName: "Polyendocrine Metabolic Ovarian Syndrome",
   reviewerSlug: "falguni-bavishi",
   meta: {
-    title: "PMOS-PCOS (Polyendocrine Metabolic Ovarian Syndrome) Treatment & Fertility — Bavishi Fertility Institute",
+    title: "PCOS Treatment & Fertility — Bavishi Fertility Institute",
     description:
       "PMOS-PCOS and fertility — symptoms, diagnosis and treatment, from lifestyle and ovulation induction to IUI and IVF. One of the most treatable causes.",
     ogImage: "/assets/conditions/pcos.png",
@@ -3057,8 +3057,8 @@ export const pcos = defineTreatment({
   },
   hero: {
     eyebrow: "Female Infertility",
-    h1: "PMOS-PCOS",
-    h1Em: "& Fertility",
+    h1: "PCOS",
+    h1Em: "Treatment & Fertility",
     tagline:
       "Polycystic ovary syndrome — now recognised as PMOS-PCOS — is the commonest hormonal cause of infertility, and one of the most treatable. With the right plan, most women with PMOS-PCOS go on to conceive.",
     badges: ["Hormone Specialists", "Ovulation Induction", "Since 1998", "IUI · IVF"],

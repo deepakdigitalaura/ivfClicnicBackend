@@ -46,7 +46,7 @@ export async function generateMetadata(
    * whole snippet on a postal address the reader did not search for.
    * Centres that need locality keywords of their own set metaDescription
    * in src/lib/locations.ts. */
-  const title = c.metaTitle || `Best IVF Centre in ${place} — Bavishi Fertility`;
+  const title = c.metaTitle || `IVF Centre in ${place} — Bavishi Fertility`;
   const description = c.metaDescription || `IVF, ICSI and IUI at our ${place} centre, with senior doctors since 1998 and Class 1000 lab standards. Book a consultation.`;
   return withPageSeoOverride(`/locations/${c.citySlug}/${c.slug}`, {
     title,
