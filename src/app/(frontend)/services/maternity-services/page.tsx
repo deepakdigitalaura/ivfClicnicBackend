@@ -3,7 +3,7 @@ import { MaternityServicesHub } from "./hub";
 import { PageSeoSchema } from "@/components/page-seo-schema";
 import { withPageSeoOverride } from "@/lib/page-seo";
 import { JsonLd } from "@/components/json-ld";
-import { breadcrumbSchema } from "@/lib/seo";
+import { breadcrumbSchema, faqSchema } from "@/lib/seo";
 import { WOMENS_HEALTH_SERVICES } from "@/lib/womens-health";
 import { getService, getPublishedServiceSlugs, getCategoryHub } from "@/lib/payload";
 
@@ -64,7 +64,7 @@ export default async function Page() {
       <JsonLd graph={[breadcrumbSchema([
           { name: "Home", url: "/" },
           { name: "Maternity Services", url: "/services/maternity-services" },
-      ])]} />
+      ]), ...(data.faqs?.length ? [faqSchema(data.faqs)] : [])]} />
       <PageSeoSchema path={PATH} />
       <MaternityServicesHub data={data} extraCards={extraCards} />
     </>

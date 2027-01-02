@@ -3,7 +3,7 @@ import { MaleInfertilityHub } from "./hub";
 import { PageSeoSchema } from "@/components/page-seo-schema";
 import { withPageSeoOverride } from "@/lib/page-seo";
 import { JsonLd } from "@/components/json-ld";
-import { breadcrumbSchema } from "@/lib/seo";
+import { breadcrumbSchema, faqSchema } from "@/lib/seo";
 import { getCategoryHub } from "@/lib/payload";
 
 const PATH = "/treatments/male-infertility";
@@ -36,7 +36,7 @@ export default async function Page() {
           { name: "Home", url: "/" },
           { name: "Treatments", url: "/treatments" },
           { name: "Male Infertility", url: "/treatments/male-infertility" },
-      ])]} />
+      ]), ...(data.faqs?.length ? [faqSchema(data.faqs)] : [])]} />
       <PageSeoSchema path={PATH} />
       <MaleInfertilityHub data={data} />
     </>

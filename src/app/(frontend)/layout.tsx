@@ -31,6 +31,28 @@ export const metadata: Metadata = {
     type: "website",
     images: [OG_IMAGE],
   },
+  /* Sitewide indexing defaults. Without these Google applies a 160-char
+   * snippet cap and a thumbnail-sized image preview. max-image-preview:large
+   * is what qualifies pages for large image thumbnails in mobile results and
+   * for image-rich AI Overview / AI-assistant citations; max-snippet:-1 lets
+   * Google quote a full answer paragraph. Any page that needs to be excluded
+   * sets its own `robots` in generateMetadata, which overrides this. */
+  robots: {
+    index: true,
+    follow: true,
+    /* Repeated on the generic `robots` tag as well as googleBot, because
+     * Bingbot and the AI crawlers read `robots` and ignore `googlebot`. */
+    "max-image-preview": "large",
+    "max-snippet": -1,
+    "max-video-preview": -1,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   twitter: {
     card: "summary_large_image",
     title: "Bavishi Fertility Centre — India's Trusted IVF Experts",

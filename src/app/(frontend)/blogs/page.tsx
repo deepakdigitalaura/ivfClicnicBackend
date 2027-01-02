@@ -45,10 +45,22 @@ export async function generateMetadata(
   if (page > 1) params.set("page", String(page));
   const query = params.toString();
   const canonicalPath = query ? `${PATH}?${query}` : PATH;
+  /* Category-filtered views (/blogs?category=male-infertility and the 30-odd
+   * others) are re-cuts of posts that are already indexed individually, and
+   * they were self-canonicalling, so Google was free to index every one of
+   * them as a separate thin listing page. noindex,follow keeps them crawlable
+   * (the post links are still followed) without competing in the index.
+   * Numbered pages (?page=2...) stay indexable and self-canonical — that is
+   * Google's documented handling of a paginated series and it is how older
+   * posts stay discoverable. */
+  const isFilteredView = Boolean(category);
   return withPageSeoOverride(PATH, {
     title: page > 1 ? `${metaTitle} — Page ${page}` : metaTitle,
     description: metaDescription,
     alternates: { canonical: canonicalPath },
+    ...(isFilteredView
+      ? { robots: { index: false, follow: true, googleBot: { index: false, follow: true } } }
+      : {}),
     openGraph: {
       title: hub?.seo?.ogTitle || FALLBACK.seo.ogTitle,
       description: hub?.seo?.ogDescription || FALLBACK.seo.ogDescription,

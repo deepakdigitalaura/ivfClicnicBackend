@@ -9,17 +9,19 @@ import { getPressClippings } from "@/lib/press-sanity";
 import { CALCULATOR_SLUGS } from "@/lib/calculators";
 import { allCityTreatmentSlugs } from "@/lib/city-treatment";
 import { getSitemapConfig, getSanityPublishedBlogSlugs } from "@/sanity/lib/fetch";
+import { STATIC_ROUTES } from "@/lib/static-routes.generated";
 
+/* Paths that have NO page.tsx of their own — they are served by a dynamic
+ * route (the policy pages all come from /[slug]) so the generator cannot see
+ * them. Every page that DOES have a file on disk is picked up automatically
+ * by STATIC_ROUTES (scripts/gen-static-routes.mjs) — do not add those here. */
 const STATIC_PATHS = [
-  "/", "/about-bfi", "/contact", "/doctors", "/blogs", "/press", "/awards",
-  "/locations", "/calculators", "/camps", "/cme", "/education-videos", "/testimonial-videos",
-  "/suraksha-kavach", "/why-bfi", "/services/maternity-services",
   "/privacy-policy", "/refund-policy", "/terms-of-service", "/cookie-policy",
 ];
 
 export async function getSitemapEntries(): Promise<MetadataRoute.Sitemap> {
   const base = SITE.url;
-  const paths = new Set<string>(STATIC_PATHS);
+  const paths = new Set<string>([...STATIC_ROUTES, ...STATIC_PATHS]);
 
   for (const ref of Object.values(TREATMENTS_REGISTRY)) {
     if (ref.href.startsWith("/") && !ref.href.includes("#")) paths.add(ref.href);
