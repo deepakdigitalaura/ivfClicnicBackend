@@ -60,14 +60,34 @@ const FALLBACK = fallbackData as unknown as Record<string, ReviewData>;
  * Resolution order: real verified Google data → illustrative fallback → null.
  * The returned object's `verified` flag tells components/schema which it is.
  */
+/* ---------- Display-name policy (HI-D01) ----------
+ * A five-star Thane review signed "James Bond" was live on /locations/mumbai/thane
+ * and in the #clinic-thane schema, labelled "Google - 3 months ago". It is most
+ * likely a real review left under a joke display name, but on a medical page it
+ * reads as invented social proof, so it is filtered out here rather than only
+ * deleted from the cache - a later sync would otherwise pull it straight back in.
+ * Names are matched whole and case-insensitively, so a real patient called, say,
+ * Bond Patel is unaffected. Add to this list, do not invent heuristics: a rule
+ * like "reject single-word names" would drop genuine reviewers. */
+const IMPLAUSIBLE_AUTHORS = new Set(["james bond"]);
+
+const publishable = (r: Review) => !IMPLAUSIBLE_AUTHORS.has(r.author.trim().toLowerCase());
+
+const withPublishableReviews = (d: ReviewData): ReviewData => {
+  const reviews = d.reviews.filter(publishable);
+  // The aggregate is Google's own total for the listing, not a count of the
+  // sample we cache, so it is left untouched when a display name is filtered.
+  return reviews.length === d.reviews.length ? d : { ...d, reviews };
+};
+
 export function getReviews(key?: string): ReviewData | null {
   if (!key) return null;
   const real = REVIEWS_STORE[key];
   if (real && ((real.aggregate?.reviewCount ?? 0) > 0 || real.reviews.length > 0)) {
-    return { ...real, verified: true };
+    return withPublishableReviews({ ...real, verified: true });
   }
   const fb = FALLBACK[key];
-  if (fb && fb.reviews.length > 0) return { ...fb, verified: false };
+  if (fb && fb.reviews.length > 0) return withPublishableReviews({ ...fb, verified: false });
   return null;
 }
 
@@ -119,18 +139,25 @@ export function reviewSchema(r: Review): Record<string, unknown> {
 
 /** Convenience: the review-related nodes to merge into a clinic's schema.
  * Emits ONLY for verified Google data — fallback/dummy reviews never produce
- * structured data (avoids Google's fake-review policy violations). */
+ * structured data (avoids Google's fake-review policy violations).
+ *
+ * aggregateRating ONLY. The nested `review[]` array was removed on 2 Jan 2027:
+ * GSC URL Inspection reported /locations/ahmedabad as Rich results FAIL with 26
+ * "Review has multiple aggregate ratings" errors, and /locations/surat with 12.
+ * The cause was every #clinic-* node carrying both an aggregateRating and a
+ * review[] whose Review items had no itemReviewed, so Google read each review as
+ * a second rating for the same clinic. Emitting the aggregate alone is the lower
+ * risk of the two fixes (the other being an explicit itemReviewed on every
+ * Review). Nothing is lost in the SERP either way: Google does not show review
+ * snippets for self-serving LocalBusiness reviews. The reviews themselves stay
+ * on the page as ordinary HTML, which is what patients actually read.
+ *
+ * `reviewSchema` is kept for a page that reviews something OTHER than itself,
+ * where a Review node is eligible and must carry its own itemReviewed. */
 export function reviewNodes(data: ReviewData | null | undefined): {
   aggregateRating?: Record<string, unknown>;
-  review?: Record<string, unknown>[];
 } {
   if (!isVerified(data)) return {};
   const agg = aggregateRatingSchema(data.aggregate);
-  // Per-review verified overrides the batch flag (staff-typed manual entries
-  // never feed structured data, even inside an otherwise-verified batch).
-  const verifiedReviews = data.reviews.filter((r) => r.verified !== false);
-  return {
-    ...(agg ? { aggregateRating: agg } : {}),
-    ...(verifiedReviews.length ? { review: verifiedReviews.map(reviewSchema) } : {}),
-  };
+  return agg ? { aggregateRating: agg } : {};
 }
