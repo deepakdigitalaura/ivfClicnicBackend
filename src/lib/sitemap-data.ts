@@ -17,6 +17,10 @@ import { STATIC_ROUTES } from "@/lib/static-routes.generated";
  * by STATIC_ROUTES (scripts/gen-static-routes.mjs) — do not add those here. */
 const STATIC_PATHS = [
   "/privacy-policy", "/refund-policy", "/terms-of-service", "/cookie-policy",
+  /* The HTML sitemap. Served by /[slug] like the policy pages, so the route
+   * generator cannot see it. It returns 200, self-canonicals and was picking
+   * up Search Console impressions while absent from sitemap.xml. */
+  "/sitemap",
 ];
 
 export async function getSitemapEntries(): Promise<MetadataRoute.Sitemap> {
