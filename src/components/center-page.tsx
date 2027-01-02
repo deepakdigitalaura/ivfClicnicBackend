@@ -125,7 +125,7 @@ export function CenterPage({ centre, cmsBlogs, stats }: { centre: Centre | Resol
             <Reveal><Eyebrow>{sameAsCity ? centre.area : `${city?.name} · ${centre.area}`}{centre.isHeadOffice ? " · Head Office" : ""}</Eyebrow></Reveal>
             <Reveal delay={0.05}>
               <h1 className="mt-5 text-4xl font-medium leading-[1.05] text-[color:var(--plum)] md:text-5xl lg:text-[3.5rem] text-balance">
-                {ed("sectionLabels.heroTitle", sl.heroTitle || `Best IVF Centre in ${em(areaCity)}`)}
+                {ed("sectionLabels.heroTitle", sl.heroTitle || `IVF Centre in ${em(areaCity)}`)}
               </h1>
             </Reveal>
             <Reveal delay={0.12}>

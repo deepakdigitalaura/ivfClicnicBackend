@@ -34,7 +34,7 @@ export function ivfAhmedabad(): CityTreatmentView {
     ],
 
     meta: {
-      title: "Best IVF Centre in Ahmedabad | Fertility Hospital | Bavishi",
+      title: "IVF Treatment in Ahmedabad | IVF Centre | Bavishi Fertility",
       description:
         "IVF treatment in Ahmedabad at 3 Bavishi centres — Paldi, Sindhu Bhavan Road, Nikol. Cost from ₹1,93,000 with medicines. ART-registered since 1998.",
     },
@@ -219,7 +219,7 @@ export function ivfMumbai(): CityTreatmentView {
     ],
 
     meta: {
-      title: "Best IVF Centre in Mumbai | Fertility Clinic | Bavishi",
+      title: "IVF Treatment in Mumbai | IVF Centre | Bavishi Fertility",
       description:
         "IVF treatment in Mumbai at 5 Bavishi fertility centres — Ghatkopar, Vile Parle, Borivali, Thane, Vashi. Cost from ₹1,93,000 with medicines included.",
     },
@@ -405,7 +405,7 @@ export function ivfSurat(): CityTreatmentView {
     ],
 
     meta: {
-      title: "Best IVF Centre in Surat | IVF Hospital & Fertility Clinic",
+      title: "IVF Treatment in Surat | IVF Centre | Bavishi Fertility",
       description:
         "IVF treatment in Surat at our ART-registered Lal Darwaja fertility centre. Cost from ₹1,93,000 with medicines. Serving Athwa, Adajan, Vesu, Piplod.",
     },

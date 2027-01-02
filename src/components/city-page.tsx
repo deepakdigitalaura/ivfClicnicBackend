@@ -105,7 +105,7 @@ export function CityPage({ city, cmsBlogs, stats }: { city: City | ResolvedCity;
             <Reveal><Eyebrow>{city.name} · {centres.length} {centres.length === 1 ? "Centre" : "Centres"}</Eyebrow></Reveal>
             <Reveal delay={0.05}>
               <h1 className="mt-5 text-4xl font-medium leading-[1.05] text-[color:var(--plum)] md:text-5xl lg:text-[3.5rem] text-balance">
-                {ed("sectionLabels.heroTitle", sl.heroTitle || `Best IVF Centre in ${em(city.name)}`)}
+                {ed("sectionLabels.heroTitle", sl.heroTitle || `IVF Centre in ${em(city.name)}`)}
               </h1>
             </Reveal>
             {city.intro[0] && (
@@ -138,9 +138,9 @@ export function CityPage({ city, cmsBlogs, stats }: { city: City | ResolvedCity;
                     </span>
                   </>
                 ) : editing ? (
-                  <EditableImage path="heroImage" src={city.heroImage} alt={`Best IVF centre in ${city.name} — Bavishi Fertility Institute`} className="absolute inset-0 h-full w-full object-cover" />
+                  <EditableImage path="heroImage" src={city.heroImage} alt={`IVF centre in ${city.name} — Bavishi Fertility Institute`} className="absolute inset-0 h-full w-full object-cover" />
                 ) : (
-                  <Image src={city.heroImage} alt={`Best IVF centre in ${city.name} — Bavishi Fertility Institute`} fill priority sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" />
+                  <Image src={city.heroImage} alt={`IVF centre in ${city.name} — Bavishi Fertility Institute`} fill priority sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" />
                 )}
               </div>
             </Reveal>

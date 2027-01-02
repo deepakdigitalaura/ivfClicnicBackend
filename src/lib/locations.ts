@@ -154,7 +154,7 @@ export const CENTRES: Centre[] = [
   {
     slug: "paldi",
     artRegNo: "GS/AHD/037",
-    metaTitle: "Best IVF Centre in Paldi, Ahmedabad — Bavishi Fertility",
+    metaTitle: "IVF Centre in Paldi, Ahmedabad — Bavishi Fertility Institute",
     metaDescription: "IVF, ICSI and IUI at our Paldi, Ahmedabad centre — the institute's head office and flagship Class 1000 lab, with senior doctors since 1998.",
     citySlug: "ahmedabad",
     name: "Paldi",
@@ -235,7 +235,7 @@ export const CENTRES: Centre[] = [
   {
     slug: "sindhu-bhavan-road",
     artRegNo: "GS/AHD/022",
-    metaTitle: "Best IVF Centre in Bodakdev & Sindhu Bhavan Road",
+    metaTitle: "IVF Centre in Bodakdev & Sindhu Bhavan Road, Ahmedabad",
     metaDescription: "IVF, ICSI and IUI at our Sindhu Bhavan Road centre in Bodakdev — serving Thaltej, Satellite, Vastrapur and Bopal, with senior doctors since 1998.",
     citySlug: "ahmedabad",
     name: "Sindhu Bhavan Road",
@@ -289,7 +289,7 @@ export const CENTRES: Centre[] = [
   {
     slug: "nikol",
     artRegNo: "GS/AHD/131",
-    metaTitle: "Best IVF Centre in Nikol, Ahmedabad — Bavishi Fertility",
+    metaTitle: "IVF Centre in Nikol, Ahmedabad — Bavishi Fertility Institute",
     metaDescription: "IVF, ICSI and IUI at our Nikol centre near Amar Jawan Circle — serving Nikol, Naroda, Vastral and Bapunagar, with senior doctors since 1998.",
     citySlug: "ahmedabad",
     name: "Nikol",
@@ -1395,7 +1395,7 @@ export function cityGraph(city: CityGraphInput): Record<string, unknown>[] {
       "@type": "MedicalWebPage",
       "@id": `${url}#webpage`,
       url,
-      name: `Best IVF Centre in ${city.name} — Bavishi Fertility Institute`,
+      name: `IVF Centre in ${city.name} — Bavishi Fertility Institute`,
       isPartOf: { "@id": WEBSITE_ID },
     },
     ...centresForCity(city.slug).map((c) => centerClinicSchema(c)),
