@@ -166,6 +166,7 @@ export const HUB_DEFAULTS: Record<HubSlug, CategoryHubData> = {
       { title: "Low Sperm Motility (Asthenospermia)", desc: "Improving and bypassing poor sperm motility with targeted therapies and advanced ART.", href: "/treatments/asthenospermia", icon: "Activity" },
       { title: "Zero Sperm Count (Azoospermia)", desc: "Sperm retrieval techniques and ICSI for men with no sperm in the ejaculate.", href: "/treatments/azoospermia", icon: "Microscope" },
       { title: "Surgical Sperm Retrieval (PESA / TESA / Micro-TESE)", desc: "Minimally invasive surgical procedures to retrieve sperm directly for use with ICSI.", href: "/treatments/surgical-sperm-retrieval", icon: "Target" },
+      { title: "Varicocele", desc: "Microsurgical repair of fertility-affecting varicocele, the most common correctable cause of male infertility.", href: "/treatments/varicocele", icon: "ShieldCheck" },
       { title: "Erectile Dysfunction", desc: "Confidential evaluation and treatment for ED with integrated fertility support.", href: "/treatments/erectile-dysfunction", icon: "HeartPulse" },
     ],
     cardsSectionTitle: "Male Infertility Conditions We Treat",
